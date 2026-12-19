@@ -1,5 +1,7 @@
 # DLS 27.020 · Lõi dự báo theo sự kiện
 
+[Bàn giao tĩnh](static-handoff-14.md) là tài liệu hiện hành cho giao diện nghiên cứu, mốc quyết định và tiêu chí kiểm chứng.
+
 Đây là bản triển khai nghiên cứu tách khỏi ứng dụng 1.1. Chưa chạy mã, phát lại, đo hiệu năng hoặc đối chiếu trận. Các quan sát lịch sử dưới đây thuộc giai đoạn xây dựng kho mô hình.
 
 **Cập nhật sau ff1a3d1** — [Phản ứng hai đội và tìm kiếm chiến thuật](tactics-14.md) mô tả mô hình hiện tại, các giả thiết và tiêu chí kiểm chứng. Phần dưới giữ lại mô tả phiên bản trước để đối chiếu, đặc biệt về regret, bề rộng tìm kiếm và cách xử lý đối thủ có bóng.

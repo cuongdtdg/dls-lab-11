@@ -1,5 +1,7 @@
 # Research-only decision architecture
 
+**Current entry point** — [Static handoff for model 14](static-handoff-14.md) records the current API, units, decision boundaries, assumptions, budget semantics and deferred verification. The earlier reports below are historical references.
+
 This directory contains static reviews and pure algorithm models for the proposed decision architecture.
 
 - `decision-architecture-review.md` audits DLS Lab 1.1 and compares external systems.

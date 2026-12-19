@@ -11,12 +11,64 @@ import {D2} from '../engine/core/scratch/DLS27-static-167/model.mjs'
 import {groups} from '../engine/core/scratch/DLS27-contact-167/load.mjs'
 
 const T=Math.trunc
+// Native lengths are integers. Public positions are native/Q, clocks are
+// integer simulation ticks. 391 is a censored ETA, never an arrival.
+export const LAST_TICK=390,NO_ETA=LAST_TICK+1,REVIEW=15,GROUND_Z=4119,CONTROL_SPEED=12549
+export const BUFFER_TICKS=105,MAX_POWER=30
+export const defaults=Object.freeze({maxDepth:3,maxCandidates:8,maxTransitions:160,maxWorldTicks:null,
+ horizon:LAST_TICK,halfLife:LAST_TICK,lookahead:180,inputDelay:2,assist:2,
+ uncertaintyTicks:0,riskBudget:2})
 export const pos=b=>[b[0]/Q,b[1]/Q]
 export const units=at=>at.map(x=>Math.round(x*Q))
 const pair=p=>[p.x,p.y]
 export const side=(s,id)=>id==null?'free':s.players[id].team===s.team?'ours':'opponent'
 
+// Require a decoded contact snapshot. Sync of consecutive source frames is
+// still the caller's responsibility. A contested observation is admissible
+// as a leaf, but must not issue commands.
+export function observationIssue(f){
+ if(!f?.ok||f.tier!=='contact'||f.phase!==1||!Buffer.isBuffer(f.head)||
+    f.head.length<39192-2064||f.players?.length!==22||!Number.isSafeInteger(f.tick))return 'contact-frame'
+ if(!Number.isInteger(f.selected)||!f.players[f.selected]?.active||!f.players[0]?.active||!f.players[11]?.active||
+    ![1,-1].includes(f.sign?.[0])||f.sign[1]!==-f.sign[0])return 'teams'
+ if(f.ground?.length!==2||!f.ground.every(x=>Number.isInteger(x)&&x>0&&x<=8192)||
+    f.ball?.length!==10||!f.ball.every(Number.isSafeInteger)||f.ball[9]<0)return 'physics'
+ if(!Array.isArray(f.owners)||new Set(f.owners).size!==f.owners.length||
+    f.owners.some(id=>!Number.isInteger(id)||!f.players[id]?.active))return 'owners'
+ const calibration=f.head.readInt32LE(216)
+ if(calibration&&[192,204].some(offset=>f.head[offset]===167)&&
+    (f.head[192]!==167||f.head[204]!==167||calibration>=f.head.readInt32LE(220)))return 'height-calibration'
+ const queues=readQueues(f)
+ if(Object.values(queues).some(q=>q.power>MAX_POWER||q.left>BUFFER_TICKS||
+    (q.held||q.left)&&q.power>0&&(q.aim< -1||q.aim>=16384)))return 'input-queue'
+ for(const [i,p] of f.players.entries()){
+  if(!p||p.id!==i||p.slot!==i%11||p.team!==Math.floor(i/11))return 'roster'
+  if(!p.active)continue
+  if(p.has!==f.owners.includes(i))return 'owners'
+  if(!Buffer.isBuffer(p.u)||p.u.length<512||!p.u.readUInt16LE(120)||
+     !Buffer.isBuffer(p.raw)||p.raw.length<12||typeof p.c!=='function'||
+     typeof p.w!=='function'||typeof p.s!=='function')return 'player-record'
+  if(f.enabled!==false&&(!Number.isInteger(p.D)||p.D<0||p.D>18))return 'order-history'
+ }
+ return null
+}
+
+export function settings(config={}){
+ const cfg={...defaults,...config}
+ for(const key of Object.keys(defaults)){
+  if(key==='maxWorldTicks'&&cfg[key]===null)continue
+  if(key==='riskBudget'){
+   if(!Number.isFinite(cfg[key])||cfg[key]<0||cfg[key]>2)throw RangeError(key)
+  }else if(!Number.isSafeInteger(cfg[key])||cfg[key]<(key==='assist'||key==='uncertaintyTicks'?0:1))
+   throw RangeError(key)
+ }
+ if(cfg.assist>2||cfg.lookahead>=LAST_TICK||cfg.inputDelay>LAST_TICK||
+    cfg.uncertaintyTicks>LAST_TICK)throw RangeError('prediction settings')
+ return Object.freeze(cfg)
+}
 export function initialState(f,config={}){
+ if(observationIssue(f))return null
+ const cfg=settings(config)
  const g=build(f),team=g.us,owner=f.owners.length===1?f.owners[0]:null
  const shapes=new Map(g.people.map(a=>[a.id,{r:a.r,drift:a.drift,v:a.v,valid:a.valid}]))
  const players=f.players.map(p=>{
@@ -47,15 +99,17 @@ export function initialState(f,config={}){
   queues:readQueues(f),possession:null,flight:null,
   controlReady:f.mask===f.touch&&(owner==null||f.players[owner].team!==team||owner===f.selected),
   terminal:false,history:[],corridor:[],contactEvent:null,
-  uncertaintyTicks:config.uncertaintyTicks??0,assist:config.assist??2,
-  inputDelay:config.inputDelay??2,lookahead:config.lookahead??180,
+  uncertaintyTicks:cfg.uncertaintyTicks,assist:cfg.assist,
+  inputDelay:cfg.inputDelay,lookahead:cfg.lookahead,
   contested:f.owners.length>1?f.owners.slice():[],handoff:null,
   lines:[0,1].map(i=>({line:f.head.readInt32LE(8+4*i),future:f.head.readInt32LE(16+4*i)})),
   observedPass:f.bp?.map(b=>({...b})),
   support:f.head.readInt32LE(25776)===9?{source:'gesture',slot:f.head.readInt8(25852),since:f.tick}:null,
-  roles:[],shape:'track',halfLife:config.halfLife??390}
+  roles:[],shape:'track',halfLife:cfg.halfLife,config:cfg}
  state.possession=state.contested.length?'contested':side(state,owner)
  if(state.contested.length)state.controlReady=false
+ state.blocked=state.contested.length?'multiple-owners':f.mask!==f.touch?'input-sync':
+  !state.controlReady?'selection-pending':null
  return refresh(state)
 }
 
@@ -74,6 +128,7 @@ export function fork(s){
 export function ownerOf(s,id){
  if(id!==s.owner){
   s.support=null;s.drive=null
+  if(id!=null&&s.players[id].team!==s.team)s.shape='track'
   // A carrier's previous task point is not the start of a dribble.
   s.carrierOrigin=id==null?null:pair(s.players[id])
   if(id!=null)for(const p of s.players)if(p.active)p.anchor=pair(p)
@@ -124,8 +179,8 @@ function move(p,override){
  p.old=[p.vx,p.vy];p.blend=0
  if(!p.delay){p.end=pair(p);p.vel=p.old}
  p.speed=T(Math.hypot(p.vx,p.vy))
- if(p.eta>0&&p.eta<390)p.eta--
- p.pred=project(p,15)
+ if(p.eta>0&&p.eta<LAST_TICK)p.eta--
+ p.pred=project(p,REVIEW)
 }
 export function forecastPose(p,t,immediate=false){
  const q={...p,orders:p.orders.slice()}
@@ -143,6 +198,12 @@ export function projectedXY(p){
 }
 
 export function advancePlayers(s,override){
+ // Only present on a private simulation clone. This counts full team
+ // updates in the event loop AND the incremental contact-time probes.
+ if(s.meter){
+  if(s.meter.tickLimit!=null&&s.meter.worldTicks>=s.meter.tickLimit)throw s.meter.stop
+  s.meter.worldTicks++
+ }
  // Retain the latest issued target until an event assigns another task.
  // Otherwise forecastPose at a carry boundary can revert to a plan that
  // predates the joystick update as soon as the delayed suffix ends.
@@ -266,7 +327,7 @@ function supportRuns(s,carrier,team){
 }
 
 export function pressureOrder(s,carrier){
- const lead=pair(forecastPose(carrier,15))
+ const lead=pair(forecastPose(carrier,REVIEW))
  return s.players.filter(p=>eligible(s,p)&&p.team!==carrier.team)
   .map(p=>({id:p.id,eta:etaAt(s,p,lead)}))
   .sort((a,b)=>a.eta-b.eta||a.id-b.id)
@@ -280,13 +341,13 @@ function mark(s,carrier,defenders){
  const threats=[]
  for(const p of s.players){
   if(p.team!==carrier.team||p.has||!eligible(s,p))continue
-  const future=forecastPose(p,15),at=pair(future)
+  const future=forecastPose(p,REVIEW),at=pair(future)
   const dx=goal[0]-at[0],dy=goal[1]-at[1],d=D2(dx,dy)||1
   const k=Math.min(1,16384/d)
   const cover=bounded([at[0]+dx*k,at[1]+dy*k])
   // Earliest ideal flat delivery at the top B speed. A screening
   // deadline, not a guarantee of which teammate will receive a pass.
-  const deadline=15+Math.ceil(D2(carrier.x-at[0],carrier.y-at[1])/16020)
+  const deadline=REVIEW+Math.ceil(D2(carrier.x-at[0],carrier.y-at[1])/16020)
   const edges=defenders.map(q=>({p:q,t:etaAt(s,q,cover)}))
    .filter(e=>e.t<=deadline)
    .sort((a,b)=>a.t-b.t||Number(b.p.marker===p.id)-Number(a.p.marker===p.id)||a.p.id-b.p.id)
@@ -362,13 +423,13 @@ export function react(s,ranks=[]){
     if(candidate?.id===p.id){
      p.eta=candidate.k
      const goal=candidate.order?.goal??candidate.point.slice(0,2)
-     const k=clamp(candidate.order?.solverTicks??candidate.k,1,390)
+     const k=clamp(candidate.order?.solverTicks??candidate.k,1,LAST_TICK)
      const run=meet(p,goal,k,!!candidate.order||p.id===s.selected)
      assign(p,'intercept',goal,4,candidate.order?Math.max(5930,run):run)
      if(candidate.order)p.orders.fill(p.plan)
      p.marker=null
     }else if(['carrier','intercept','helper','pressure'].includes(p.role)||p.task===4){
-     p.eta=390
+     p.eta=LAST_TICK
      assign(p,'recover',p.anchor,0,request(p,p.anchor,0))
      p.marker=null
     }

@@ -1,5 +1,7 @@
 # DLS 27.020 · Phản ứng hai đội trong forward model 14
 
+Mốc lịch sử 29160c0. Xem [bàn giao tĩnh](static-handoff-14.md) để đọc đúng thay đổi về mốc sau chuyền, điểm bóng, quan sát, hàm giá trị và ngân sách.
+
 Phần tiếp theo của [mô hình sự kiện](forward-model-14.md), tính từ mốc ff1a3d1. Đây là phân tích tĩnh và mã nghiên cứu độc lập. Chưa thực thi mã hoặc đánh giá hiệu quả. Ứng dụng 1.1 không dùng nhánh này.
 
 ## Vấn đề thực tế khi chọn hành động
