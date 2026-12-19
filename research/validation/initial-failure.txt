@@ -1,0 +1,40 @@
+✔ bad input, conflicting owners and input lag cannot authorize an action (7.9908ms)
+✔ contact clock, saturation, direction, lifetime and flat trajectory units (20.9572ms)
+✔ exact private motion equivalence on both signs and delayed poses (1147.404ms)
+✔ response sets, parent and sibling isolation, elapsed time, finite values, consistency of handoff (1265.2276ms)
+✖ one-ply independent interval backup, local regret and complete comparisons (60.2878ms)
+✔ world budget truncates only whole choices and recursive quotas never overrun (613.1099ms)
+✔ old and optimized one-ply rankings are identical on the panel (4666.8356ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8002.8903
+
+✖ failing tests:
+
+test at research\validation\invariants.test.mjs:96:1
+✖ one-ply independent interval backup, local regret and complete comparisons (60.2878ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+
+  + 'unavailable'
+  - 'predicted'
+
+      at TestContext.<anonymous> (file:///D:/codex/Projects/qldt/dls-lab-11/research/validation/invariants.test.mjs:100:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'unavailable',
+    expected: 'predicted',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,11226 @@
+{
+ "records": [
+  {
+   "name": "q1",
+   "t": 22538,
+   "id": 6,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 13,
+   "deg": 25,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 45,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 6,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -6071,
+       7005,
+       1441
+      ],
+      "clip": 672
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 6,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -6071,
+       7005,
+       1441
+      ],
+      "clip": 672
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 45,
+     "scenario": "screen",
+     "opening": 15,
+     "launch": {
+      "actor": 6,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -6073,
+       7007,
+       1438
+      ],
+      "clip": 672
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "screen",
+     "opening": 15,
+     "launch": {
+      "actor": 6,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -6073,
+       7007,
+       1438
+      ],
+      "clip": 672
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    8,
+    3254,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     -6546,
+     6309,
+     1259
+    ],
+    "clip": 1737
+   },
+   "old": {
+    "dt": 1,
+    "dir": 5.11962890625,
+    "speed": 0.005488923475550411,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 5.1416015625,
+    "speed": 0.006190718612535617,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q1",
+   "t": 24278,
+   "id": 4,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 19,
+   "deg": -12,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 51,
+     "scenario": "track",
+     "opening": 21,
+     "launch": {
+      "actor": 4,
+      "dt": 36,
+      "code": 5,
+      "v": [
+       2477,
+       11704,
+       6067
+      ],
+      "clip": 4196
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 51,
+     "scenario": "track",
+     "opening": 21,
+     "launch": {
+      "actor": 4,
+      "dt": 36,
+      "code": 5,
+      "v": [
+       2477,
+       11704,
+       6067
+      ],
+      "clip": 4196
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 51,
+     "scenario": "screen",
+     "opening": 21,
+     "launch": {
+      "actor": 4,
+      "dt": 36,
+      "code": 5,
+      "v": [
+       2477,
+       11704,
+       6067
+      ],
+      "clip": 4196
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 51,
+     "scenario": "screen",
+     "opening": 21,
+     "launch": {
+      "actor": 4,
+      "dt": 36,
+      "code": 5,
+      "v": [
+       2477,
+       11704,
+       6067
+      ],
+      "clip": 4196
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    570,
+    13
+   ],
+   "armed": 20,
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     2398,
+     11683,
+     5799
+    ],
+    "clip": 3750
+   },
+   "old": {
+    "dt": 1,
+    "dir": 0.3955078125,
+    "speed": 0.005183383750994142,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 0.3515625,
+    "speed": 0.004640600217042934,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q1",
+   "t": 24433,
+   "id": 8,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 24,
+   "deg": 3,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "contested",
+     "at": 40,
+     "scenario": "track",
+     "opening": 26
+    },
+    {
+     "event": "pass-flight",
+     "at": 56,
+     "scenario": "screen",
+     "opening": 26,
+     "launch": {
+      "actor": 8,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -664,
+       12835,
+       1967
+      ],
+      "clip": 731
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    1045,
+    13
+   ],
+   "armed": 25,
+   "hit": {
+    "dt": 56,
+    "code": 1,
+    "v": [
+     -1600,
+     12726,
+     2078
+    ],
+    "clip": 2675
+   },
+   "old": {
+    "dt": 15,
+    "dir": 4.15283203125,
+    "speed": 0.001004388436711745,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "q1",
+   "t": 24720,
+   "id": 10,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 11,
+   "deg": -36,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 43,
+     "scenario": "track",
+     "opening": 13,
+     "launch": {
+      "actor": 10,
+      "dt": 28,
+      "code": 1,
+      "v": [
+       6998,
+       5478,
+       1200
+      ],
+      "clip": 3923
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 43,
+     "scenario": "screen",
+     "opening": 13,
+     "launch": {
+      "actor": 10,
+      "dt": 28,
+      "code": 1,
+      "v": [
+       6998,
+       5478,
+       1200
+      ],
+      "clip": 3923
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    3257,
+    13
+   ],
+   "armed": 12,
+   "hit": {
+    "dt": 27,
+    "code": 1,
+    "v": [
+     2546,
+     8374,
+     1000
+    ],
+    "clip": 686
+   },
+   "old": {
+    "dt": 1,
+    "dir": 35.00244140625,
+    "speed": 0.005597726176225726,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 35.0244140625,
+    "speed": 0.004831566839710089,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q2",
+   "t": 26092,
+   "id": 9,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 13,
+   "deg": 205,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 9,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       5242,
+       -8226,
+       1153
+      ],
+      "clip": 699
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "screen",
+     "opening": 15,
+     "launch": {
+      "actor": 9,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       5242,
+       -8226,
+       1153
+      ],
+      "clip": 699
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    2606,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     6283,
+     -7058,
+     1246
+    ],
+    "clip": 698
+   },
+   "old": {
+    "dt": 1,
+    "dir": 0.7470703125,
+    "speed": 0.009042212619951195,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 9.1845703125,
+    "speed": 0.008879426229771115,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q2",
+   "t": 26225,
+   "id": 7,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 19,
+   "deg": 168,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 10,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 10,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 41,
+     "scenario": "track",
+     "opening": 21,
+     "launch": {
+      "actor": 7,
+      "dt": 36,
+      "code": 3,
+      "v": [
+       -2543,
+       -12011,
+       5996
+      ],
+      "clip": 743
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    26,
+    1207,
+    15
+   ],
+   "hit": {
+    "dt": 41,
+    "code": 3,
+    "v": [
+     -5295,
+     -10989,
+     5587
+    ],
+    "clip": 1207
+   },
+   "old": {
+    "dt": 5,
+    "dir": 13.73291015625,
+    "speed": 0.007784165850844127,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 5,
+    "dir": 13.77685546875,
+    "speed": 0.0075203954433309406,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "q2",
+   "t": 26818,
+   "id": 1,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 24,
+   "deg": 183,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 56,
+     "scenario": "track",
+     "opening": 26,
+     "launch": {
+      "actor": 1,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -2984,
+       -13067,
+       1632
+      ],
+      "clip": 2304
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 56,
+     "scenario": "track",
+     "opening": 26,
+     "launch": {
+      "actor": 1,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -2984,
+       -13067,
+       1632
+      ],
+      "clip": 2304
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 56,
+     "scenario": "screen",
+     "opening": 26,
+     "launch": {
+      "actor": 1,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -2984,
+       -13067,
+       1632
+      ],
+      "clip": 2304
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 56,
+     "scenario": "screen",
+     "opening": 26,
+     "launch": {
+      "actor": 1,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -2984,
+       -13067,
+       1632
+      ],
+      "clip": 2304
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    1928,
+    13
+   ],
+   "armed": 25,
+   "hit": {
+    "dt": 42,
+    "code": 1,
+    "v": [
+     -3416,
+     -12724,
+     1532
+    ],
+    "clip": 1175
+   },
+   "old": {
+    "dt": 1,
+    "dir": 33.9697265625,
+    "speed": 0.003793644462537271,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 2.17529296875,
+    "speed": 0.007294734354773402,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q2",
+   "t": 26960,
+   "id": 5,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 11,
+   "deg": 144,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "unresolved-kick",
+     "at": 17,
+     "scenario": "track",
+     "opening": 13
+    }
+   ],
+   "press": 2,
+   "gap": 7
+  },
+  {
+   "name": "q3",
+   "t": 32257,
+   "id": 7,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 13,
+   "deg": 25,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 7,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -2864,
+       9079,
+       1326
+      ],
+      "clip": 1713
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "screen",
+     "opening": 15,
+     "launch": {
+      "actor": 7,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -2864,
+       9079,
+       1326
+      ],
+      "clip": 1713
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    1297,
+    13
+   ],
+   "armed": 14,
+   "gap": 23
+  },
+  {
+   "name": "q3",
+   "t": 32398,
+   "id": 8,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 19,
+   "deg": -12,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 40,
+     "scenario": "track",
+     "opening": 21,
+     "launch": {
+      "actor": 8,
+      "dt": 36,
+      "code": 5,
+      "v": [
+       2507,
+       11844,
+       6022
+      ],
+      "clip": 743
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    32,
+    1207,
+    15
+   ],
+   "hit": {
+    "dt": 47,
+    "code": 3,
+    "v": [
+     1832,
+     12027,
+     5733
+    ],
+    "clip": 1207
+   },
+   "old": {
+    "dt": 11,
+    "dir": 3.33984375,
+    "speed": 0.002504894691480297,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 11,
+    "dir": 3.2958984375,
+    "speed": 0.002215101725295987,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "q4",
+   "t": 1682,
+   "id": 12,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 13,
+   "deg": 25,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 12,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -4121,
+       8853,
+       1150
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "screen",
+     "opening": 15,
+     "launch": {
+      "actor": 12,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -4121,
+       8853,
+       1150
+      ],
+      "clip": 2644
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 15,
+   "schedule": [
+    15,
+    3437,
+    15
+   ],
+   "hit": {
+    "dt": 30,
+    "code": 1,
+    "v": [
+     -6169,
+     7569,
+     1022
+    ],
+    "clip": 3437
+   },
+   "old": {
+    "dt": 0,
+    "dir": 14.17236328125,
+    "speed": 0.0016541515611366298,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 14.21630859375,
+    "speed": 0.0004502877864235866,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q4",
+   "t": 1823,
+   "id": 16,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 19,
+   "deg": -12,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 40,
+     "scenario": "track",
+     "opening": 21,
+     "launch": {
+      "actor": 16,
+      "dt": 36,
+      "code": 3,
+      "v": [
+       2475,
+       11694,
+       6131
+      ],
+      "clip": 729
+     }
+    }
+   ],
+   "press": 2,
+   "gap": 12
+  },
+  {
+   "name": "q4",
+   "t": 4953,
+   "id": 14,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 24,
+   "deg": 3,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 56,
+     "scenario": "track",
+     "opening": 26,
+     "launch": {
+      "actor": 14,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -4185,
+       12205,
+       1950
+      ],
+      "clip": 743
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 56,
+     "scenario": "track",
+     "opening": 26,
+     "launch": {
+      "actor": 14,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -4185,
+       12205,
+       1950
+      ],
+      "clip": 743
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 56,
+     "scenario": "screen",
+     "opening": 26,
+     "launch": {
+      "actor": 14,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -4195,
+       12235,
+       1928
+      ],
+      "clip": 743
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 56,
+     "scenario": "screen",
+     "opening": 26,
+     "launch": {
+      "actor": 14,
+      "dt": 41,
+      "code": 1,
+      "v": [
+       -4195,
+       12235,
+       1928
+      ],
+      "clip": 743
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    3258,
+    13
+   ],
+   "armed": 26,
+   "hit": {
+    "dt": 53,
+    "code": 1,
+    "v": [
+     -2892,
+     13019,
+     2183
+    ],
+    "clip": 1210
+   },
+   "old": {
+    "dt": 12,
+    "dir": 6.416015625,
+    "speed": 0.01677897301995196,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 12,
+    "dir": 6.39404296875,
+    "speed": 0.014182640519386891,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q4",
+   "t": 5173,
+   "id": 21,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 11,
+   "deg": -36,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 43,
+     "scenario": "track",
+     "opening": 13,
+     "launch": {
+      "actor": 21,
+      "dt": 28,
+      "code": 1,
+      "v": [
+       6917,
+       5415,
+       1265
+      ],
+      "clip": 673
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 43,
+     "scenario": "screen",
+     "opening": 13,
+     "launch": {
+      "actor": 21,
+      "dt": 28,
+      "code": 1,
+      "v": [
+       6917,
+       5415,
+       1265
+      ],
+      "clip": 673
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    1216,
+    13
+   ],
+   "armed": 13,
+   "hit": {
+    "dt": 28,
+    "code": 1,
+    "v": [
+     2680,
+     8645,
+     1150
+    ],
+    "clip": 673
+   },
+   "old": {
+    "dt": 0,
+    "dir": 18.7646484375,
+    "speed": 0.0062818517661285544,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 34.716796875,
+    "speed": 0.007585141360543612,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q4",
+   "t": 5632,
+   "id": 15,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 25,
+   "deg": 14,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "contested",
+     "at": 48,
+     "scenario": "track",
+     "opening": 27,
+     "launch": {
+      "actor": 15,
+      "dt": 42,
+      "code": 3,
+      "v": [
+       -3635,
+       14617,
+       7002
+      ],
+      "clip": 4062
+     }
+    },
+    {
+     "event": "contested",
+     "at": 48,
+     "scenario": "screen",
+     "opening": 27,
+     "launch": {
+      "actor": 15,
+      "dt": 42,
+      "code": 3,
+      "v": [
+       -3635,
+       14617,
+       7002
+      ],
+      "clip": 4062
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    576,
+    13
+   ],
+   "gap": 9
+  },
+  {
+   "name": "q4",
+   "t": 10721,
+   "id": 20,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 21,
+   "deg": -16,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 53,
+     "scenario": "track",
+     "opening": 23,
+     "launch": {
+      "actor": 20,
+      "dt": 38,
+      "code": 1,
+      "v": [
+       6372,
+       10236,
+       1722
+      ],
+      "clip": 2649
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 53,
+     "scenario": "track",
+     "opening": 23,
+     "launch": {
+      "actor": 20,
+      "dt": 38,
+      "code": 1,
+      "v": [
+       6372,
+       10236,
+       1722
+      ],
+      "clip": 2649
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 53,
+     "scenario": "screen",
+     "opening": 23,
+     "launch": {
+      "actor": 20,
+      "dt": 38,
+      "code": 1,
+      "v": [
+       6372,
+       10236,
+       1722
+      ],
+      "clip": 2649
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 53,
+     "scenario": "screen",
+     "opening": 23,
+     "launch": {
+      "actor": 20,
+      "dt": 38,
+      "code": 1,
+      "v": [
+       6372,
+       10236,
+       1722
+      ],
+      "clip": 2649
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    1383,
+    13
+   ],
+   "armed": 23,
+   "hit": {
+    "dt": 66,
+    "code": 1,
+    "v": [
+     4922,
+     11093,
+     1332
+    ],
+    "clip": 1209
+   },
+   "old": {
+    "dt": 28,
+    "dir": 7.998046875,
+    "speed": 0.012124665591486172,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 28,
+    "dir": 7.97607421875,
+    "speed": 0.0008904259105868562,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q4",
+   "t": 10920,
+   "id": 16,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 13,
+   "deg": 25,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 32,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 16,
+      "dt": 30,
+      "code": 1,
+      "v": [
+       -1543,
+       9696,
+       1130
+      ],
+      "clip": 1871
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 15,
+   "schedule": [
+    17,
+    3828,
+    15
+   ],
+   "hit": {
+    "dt": 32,
+    "code": 1,
+    "v": [
+     -1541,
+     9743,
+     1155
+    ],
+    "clip": 3828
+   },
+   "old": {
+    "dt": 2,
+    "dir": 0.087890625,
+    "speed": 0.0013796417180274023,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 2,
+    "dir": 0.06591796875,
+    "speed": 0.001485639852701004,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "q5",
+   "t": 12759,
+   "id": 20,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 19,
+   "deg": 168,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 51,
+     "scenario": "track",
+     "opening": 21,
+     "launch": {
+      "actor": 20,
+      "dt": 36,
+      "code": 3,
+      "v": [
+       -2575,
+       -12162,
+       5919
+      ],
+      "clip": 3750
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 51,
+     "scenario": "screen",
+     "opening": 21,
+     "launch": {
+      "actor": 20,
+      "dt": 36,
+      "code": 3,
+      "v": [
+       -2575,
+       -12162,
+       5919
+      ],
+      "clip": 3750
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    576,
+    13
+   ],
+   "armed": 21,
+   "hit": {
+    "dt": 38,
+    "code": 3,
+    "v": [
+     -7038,
+     -10353,
+     6017
+    ],
+    "clip": 4199
+   },
+   "old": {
+    "dt": 2,
+    "dir": 22.21435546875,
+    "speed": 0.0034237806157366713,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 2,
+    "dir": 22.25830078125,
+    "speed": 0.003688479994559457,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q5",
+   "t": 16146,
+   "id": 20,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 25,
+   "deg": 194,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 57,
+     "scenario": "track",
+     "opening": 27,
+     "launch": {
+      "actor": 20,
+      "dt": 42,
+      "code": 3,
+      "v": [
+       3638,
+       -14632,
+       7002
+      ],
+      "clip": 4057
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 57,
+     "scenario": "screen",
+     "opening": 27,
+     "launch": {
+      "actor": 20,
+      "dt": 42,
+      "code": 3,
+      "v": [
+       3638,
+       -14632,
+       7002
+      ],
+      "clip": 4057
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    2212,
+    13
+   ],
+   "armed": 27,
+   "hit": {
+    "dt": 43,
+    "code": 3,
+    "v": [
+     5515,
+     -14154,
+     6922
+    ],
+    "clip": 2632
+   },
+   "old": {
+    "dt": 1,
+    "dir": 7.294921875,
+    "speed": 0.0031151633566788295,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 7.3388671875,
+    "speed": 0.002112728828369992,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q5",
+   "t": 19034,
+   "id": 20,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 13,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "track",
+     "opening": 15,
+     "launch": {
+      "actor": 20,
+      "dt": 30,
+      "code": 3,
+      "v": [
+       0,
+       -8888,
+       4962
+      ],
+      "clip": 673
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 45,
+     "scenario": "screen",
+     "opening": 15,
+     "launch": {
+      "actor": 20,
+      "dt": 30,
+      "code": 3,
+      "v": [
+       0,
+       -8888,
+       4962
+      ],
+      "clip": 673
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    1894,
+    13
+   ],
+   "armed": 15,
+   "hit": {
+    "dt": 30,
+    "code": 3,
+    "v": [
+     -223,
+     -8713,
+     5078
+    ],
+    "clip": 1766
+   },
+   "old": {
+    "dt": 0,
+    "dir": 1.47216796875,
+    "speed": 0.004439312609499757,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 1.47216796875,
+    "speed": 0.002809553795815156,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "q5",
+   "t": 19560,
+   "id": 12,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 21,
+   "deg": 157,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 53,
+     "scenario": "track",
+     "opening": 23,
+     "launch": {
+      "actor": 12,
+      "dt": 38,
+      "code": 3,
+      "v": [
+       -5190,
+       -12225,
+       6297
+      ],
+      "clip": 2632
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 53,
+     "scenario": "screen",
+     "opening": 23,
+     "launch": {
+      "actor": 12,
+      "dt": 38,
+      "code": 3,
+      "v": [
+       -5190,
+       -12225,
+       6297
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    2213,
+    13
+   ],
+   "gap": 13
+  },
+  {
+   "name": "w1",
+   "t": 22414,
+   "id": 16,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 18,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 16,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3140,
+       -10998,
+       1375
+      ],
+      "clip": 722
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 16,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3140,
+       -10998,
+       1375
+      ],
+      "clip": 722
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 16,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3140,
+       -10998,
+       1375
+      ],
+      "clip": 722
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 16,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3140,
+       -10998,
+       1375
+      ],
+      "clip": 722
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    3282,
+    13
+   ],
+   "press": 2,
+   "armed": 20,
+   "hit": {
+    "dt": 43,
+    "code": 1,
+    "v": [
+     -150,
+     -11548,
+     1329
+    ],
+    "clip": 2276
+   },
+   "old": {
+    "dt": 8,
+    "dir": 15.18310546875,
+    "speed": 0.006771587301974691,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 8,
+    "dir": 16.67724609375,
+    "speed": 0.0032156720086984336,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "w1",
+   "t": 22617,
+   "id": 20,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 20,
+   "deg": 165,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 52,
+     "scenario": "track",
+     "opening": 22,
+     "launch": {
+      "actor": 20,
+      "dt": 37,
+      "code": 6,
+      "v": [
+       12185,
+       -2965,
+       6216
+      ],
+      "clip": 743
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 52,
+     "scenario": "screen",
+     "opening": 22,
+     "launch": {
+      "actor": 20,
+      "dt": 37,
+      "code": 6,
+      "v": [
+       12185,
+       -2965,
+       6216
+      ],
+      "clip": 743
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    576,
+    13
+   ],
+   "armed": 22,
+   "hit": {
+    "dt": 42,
+    "code": 6,
+    "v": [
+     11509,
+     -3895,
+     6549
+    ],
+    "clip": 731
+   },
+   "old": {
+    "dt": 5,
+    "dir": 4.24072265625,
+    "speed": 0.01236024050760226,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 5,
+    "dir": 5.03173828125,
+    "speed": 0.0059132951757236984,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "w1",
+   "t": 23724,
+   "id": 12,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 25,
+   "deg": 190,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 57,
+     "scenario": "track",
+     "opening": 27,
+     "launch": {
+      "actor": 12,
+      "dt": 42,
+      "code": 1,
+      "v": [
+       5912,
+       -12170,
+       1791
+      ],
+      "clip": 2310
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 57,
+     "scenario": "screen",
+     "opening": 27,
+     "launch": {
+      "actor": 12,
+      "dt": 42,
+      "code": 1,
+      "v": [
+       -1375,
+       -13342,
+       1869
+      ],
+      "clip": 742
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    3261,
+    13
+   ],
+   "armed": 27,
+   "hit": {
+    "dt": 55,
+    "code": 1,
+    "v": [
+     7776,
+     -11459,
+     1922
+    ],
+    "clip": 4196
+   },
+   "old": {
+    "dt": 13,
+    "dir": 40.10009765625,
+    "speed": 0.018189646507395685,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 13,
+    "dir": 8.26171875,
+    "speed": 0.010162515836310337,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "w1",
+   "t": 23872,
+   "id": 14,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 25,
+   "deg": 194,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "contested",
+     "at": 39,
+     "scenario": "track",
+     "opening": 27
+    },
+    {
+     "event": "contested",
+     "at": 41,
+     "scenario": "screen",
+     "opening": 27
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    578,
+    13
+   ],
+   "armed": 27,
+   "hit": {
+    "dt": 55,
+    "code": 5,
+    "v": [
+     2781,
+     -13868,
+     7442
+    ],
+    "clip": 4063
+   },
+   "old": {
+    "dt": 13,
+    "dir": 2.65869140625,
+    "speed": 0.009798659529881293,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "w2",
+   "t": 4153,
+   "id": 13,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 18,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 13,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3109,
+       -10891,
+       1427
+      ],
+      "clip": 1175
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 13,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3109,
+       -10891,
+       1427
+      ],
+      "clip": 1175
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 13,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3144,
+       -11014,
+       1345
+      ],
+      "clip": 1175
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 13,
+      "dt": 35,
+      "code": 1,
+      "v": [
+       3144,
+       -11014,
+       1345
+      ],
+      "clip": 1175
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    13,
+    571,
+    13
+   ],
+   "armed": 20,
+   "hit": {
+    "dt": 35,
+    "code": 1,
+    "v": [
+     2875,
+     -11137,
+     1472
+    ],
+    "clip": 2631
+   },
+   "old": {
+    "dt": 0,
+    "dir": 1.4501953125,
+    "speed": 0.0017261025880356828,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 1.4501953125,
+    "speed": 0.005502465269659751,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "w2",
+   "t": 4295,
+   "id": 16,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 20,
+   "deg": 165,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 10,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 10,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 22,
+     "launch": {
+      "actor": 16,
+      "dt": 37,
+      "code": 3,
+      "v": [
+       -3168,
+       -11826,
+       6305
+      ],
+      "clip": 728
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 22,
+   "gap": 29
+  },
+  {
+   "name": "w2",
+   "t": 8026,
+   "id": 20,
+   "kind": "archive",
+   "role": "own",
+   "key": "B",
+   "n": 25,
+   "deg": 190,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 44,
+     "scenario": "track",
+     "opening": 27,
+     "launch": {
+      "actor": 20,
+      "dt": 42,
+      "code": 1,
+      "v": [
+       2393,
+       -13636,
+       1621
+      ],
+      "clip": 4199
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    25,
+    1059,
+    13
+   ],
+   "armed": 27,
+   "hit": {
+    "dt": 42,
+    "code": 1,
+    "v": [
+     456,
+     -14023,
+     1678
+    ],
+    "clip": 4197
+   },
+   "old": {
+    "dt": 0,
+    "dir": 7.80029296875,
+    "speed": 0.0057195200636939725,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 8.0859375,
+    "speed": 0.005842247355537233,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "w2",
+   "t": 8786,
+   "id": 14,
+   "kind": "archive",
+   "role": "own",
+   "key": "C",
+   "n": 25,
+   "deg": 194,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 57,
+     "scenario": "track",
+     "opening": 27,
+     "launch": {
+      "actor": 14,
+      "dt": 42,
+      "code": 5,
+      "v": [
+       3620,
+       -14557,
+       7036
+      ],
+      "clip": 4063
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 57,
+     "scenario": "screen",
+     "opening": 27,
+     "launch": {
+      "actor": 14,
+      "dt": 42,
+      "code": 5,
+      "v": [
+       3630,
+       -14600,
+       7021
+      ],
+      "clip": 4063
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    1050,
+    13
+   ],
+   "armed": 27,
+   "hit": {
+    "dt": 42,
+    "code": 5,
+    "v": [
+     -6,
+     -15339,
+     6540
+    ],
+    "clip": 3750
+   },
+   "old": {
+    "dt": 0,
+    "dir": 14.0185546875,
+    "speed": 0.008599917265664003,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 13.99658203125,
+    "speed": 0.003250281668705557,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j1",
+   "t": 22676,
+   "id": 3,
+   "kind": "normal",
+   "role": "own",
+   "key": "C",
+   "n": 12,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 3,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       -8801,
+       4664
+      ],
+      "clip": 1712
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 3,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       -8801,
+       4664
+      ],
+      "clip": 1712
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    580,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 3,
+    "v": [
+     -3658,
+     -7930,
+     4550
+    ],
+    "clip": 681
+   },
+   "old": {
+    "dt": 0,
+    "dir": 24.76318359375,
+    "speed": 0.0018297021257450696,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 24.76318359375,
+    "speed": 0.003454438179768593,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j2",
+   "t": 28694,
+   "id": 7,
+   "kind": "normal",
+   "role": "own",
+   "key": "C",
+   "n": 12,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 7,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       -8888,
+       4645
+      ],
+      "clip": 1871
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 7,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       -8927,
+       4635
+      ],
+      "clip": 1871
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    5,
+    1358,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 3,
+    "v": [
+     -2776,
+     -8426,
+     4743
+    ],
+    "clip": 4189
+   },
+   "old": {
+    "dt": 0,
+    "dir": 18.2373046875,
+    "speed": 0.00037836047066386325,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 18.2373046875,
+    "speed": 0.0009527167774985856,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j2",
+   "t": 29434,
+   "id": 3,
+   "kind": "normal",
+   "role": "own",
+   "key": "B",
+   "n": 12,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 3,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       -2484,
+       -8703,
+       1346
+      ],
+      "clip": 3339
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 3,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       -2484,
+       -8703,
+       1346
+      ],
+      "clip": 3339
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    8,
+    1044,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     -2000,
+     -8571,
+     1522
+    ],
+    "clip": 1761
+   },
+   "old": {
+    "dt": 0,
+    "dir": 2.79052734375,
+    "speed": 0.0013016059916766132,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 2.79052734375,
+    "speed": 0.0066592211033842386,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j3",
+   "t": 30575,
+   "id": 9,
+   "kind": "normal",
+   "role": "own",
+   "key": "B",
+   "n": 12,
+   "deg": 0.001,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 9,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       0,
+       9472,
+       1097
+      ],
+      "clip": 3783
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 9,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       0,
+       9472,
+       1097
+      ],
+      "clip": 3783
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 9,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       0,
+       9472,
+       1097
+      ],
+      "clip": 3783
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 9,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       0,
+       9472,
+       1097
+      ],
+      "clip": 3783
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    2,
+    2606,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     -187,
+     9532,
+     1013
+    ],
+    "clip": 698
+   },
+   "old": {
+    "dt": 0,
+    "dir": 1.12060546875,
+    "speed": 0.001548249141993363,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 1.12060546875,
+    "speed": 0.0015926316138961671,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j3",
+   "t": 30693,
+   "id": 10,
+   "kind": "normal",
+   "role": "own",
+   "key": "C",
+   "n": 12,
+   "deg": 0.001,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 10,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       8577,
+       4716
+      ],
+      "clip": 3190
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 10,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       8639,
+       4703
+      ],
+      "clip": 3190
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    3,
+    1340,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 3,
+    "v": [
+     -2162,
+     8645,
+     4439
+    ],
+    "clip": 3244
+   },
+   "old": {
+    "dt": 0,
+    "dir": 14.04052734375,
+    "speed": 0.0029286830748731507,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 14.04052734375,
+    "speed": 0.0051153080716977994,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j3",
+   "t": 32631,
+   "id": 7,
+   "kind": "normal",
+   "role": "own",
+   "key": "B",
+   "n": 12,
+   "deg": 0.001,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 7,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       0,
+       9370,
+       1158
+      ],
+      "clip": 4189
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 7,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       0,
+       9370,
+       1158
+      ],
+      "clip": 4189
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    6,
+    1358,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     609,
+     9278,
+     1055
+    ],
+    "clip": 677
+   },
+   "old": {
+    "dt": 0,
+    "dir": 3.75732421875,
+    "speed": 0.0015124816360678195,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 3.75732421875,
+    "speed": 0.0025530307554795795,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j3",
+   "t": 32749,
+   "id": 8,
+   "kind": "normal",
+   "role": "own",
+   "key": "C",
+   "n": 12,
+   "deg": 0.001,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 12,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 12,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 32,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 8,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       8920,
+       4632
+      ],
+      "clip": 3245
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 14,
+   "schedule": [
+    25,
+    1255,
+    15
+   ],
+   "hit": {
+    "dt": 40,
+    "code": 3,
+    "v": [
+     1948,
+     8725,
+     4614
+    ],
+    "clip": 1255
+   },
+   "old": {
+    "dt": 11,
+    "dir": 12.59033203125,
+    "speed": 0.00024337322619599755,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 11,
+    "dir": 12.59033203125,
+    "speed": 0.0002845212299881772,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j3",
+   "t": 32923,
+   "id": 10,
+   "kind": "normal",
+   "role": "own",
+   "key": "B",
+   "n": 12,
+   "deg": 0.001,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 10,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       2549,
+       8929,
+       1199
+      ],
+      "clip": 1708
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 10,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       2549,
+       8929,
+       1199
+      ],
+      "clip": 1708
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    7,
+    1045,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     3034,
+     8650,
+     1390
+    ],
+    "clip": 1710
+   },
+   "old": {
+    "dt": 0,
+    "dir": 3.40576171875,
+    "speed": 0.00024446813070339024,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 3.40576171875,
+    "speed": 0.002787859883633559,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j4",
+   "t": 35830,
+   "id": 10,
+   "kind": "normal",
+   "role": "own",
+   "key": "C",
+   "n": 12,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "contested",
+     "at": 10,
+     "scenario": "track"
+    },
+    {
+     "event": "contested",
+     "at": 10,
+     "scenario": "screen"
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    8,
+    2242,
+    13
+   ]
+  },
+  {
+   "name": "j4",
+   "t": 35947,
+   "id": 7,
+   "kind": "normal",
+   "role": "own",
+   "key": "B",
+   "n": 12,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 7,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       -1195,
+       -9128,
+       1260
+      ],
+      "clip": 698
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 7,
+      "dt": 29,
+      "code": 1,
+      "v": [
+       -1195,
+       -9128,
+       1260
+      ],
+      "clip": 698
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    3,
+    2212,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 1,
+    "v": [
+     -1658,
+     -9198,
+     1176
+    ],
+    "clip": 4193
+   },
+   "old": {
+    "dt": 0,
+    "dir": 2.724609375,
+    "speed": 0.000981977065074413,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 2.7685546875,
+    "speed": 0.00391284507827655,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j4",
+   "t": 36076,
+   "id": 9,
+   "kind": "normal",
+   "role": "own",
+   "key": "C",
+   "n": 12,
+   "deg": 180,
+   "count": 22,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "track",
+     "opening": 14,
+     "launch": {
+      "actor": 9,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       -8774,
+       4689
+      ],
+      "clip": 673
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 44,
+     "scenario": "screen",
+     "opening": 14,
+     "launch": {
+      "actor": 9,
+      "dt": 29,
+      "code": 3,
+      "v": [
+       0,
+       -8774,
+       4689
+      ],
+      "clip": 673
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    3,
+    1216,
+    13
+   ],
+   "armed": 14,
+   "hit": {
+    "dt": 29,
+    "code": 3,
+    "v": [
+     1331,
+     -8681,
+     4810
+    ],
+    "clip": 673
+   },
+   "old": {
+    "dt": 0,
+    "dir": 8.72314453125,
+    "speed": 0.0026839007700572015,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 8.72314453125,
+    "speed": 0.001983815771027242,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j6",
+   "t": 556,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 15.68305709820568,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 11,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 39,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -3258,
+       11633,
+       5713
+      ],
+      "clip": 4199
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    3247,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     -3366,
+     11494,
+     5728
+    ],
+    "clip": 3247
+   },
+   "old": {
+    "dt": 0,
+    "dir": 0.63720703125,
+    "speed": 0.003008047853876483,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 0.68115234375,
+    "speed": 0.0026665098425744937,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 1203,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 43.12946271860282,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -8267,
+       8822,
+       5709
+      ],
+      "clip": 3746
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -8267,
+       8822,
+       5709
+      ],
+      "clip": 3746
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    2195,
+    13
+   ],
+   "press": 2,
+   "armed": 20,
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     -7204,
+     9691,
+     5600
+    ],
+    "clip": 3926
+   },
+   "old": {
+    "dt": 0,
+    "dir": 6.50390625,
+    "speed": 0.0012293366044762721,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 6.50390625,
+    "speed": 0.0018192776015915624,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j6",
+   "t": 1487,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -18.86261115115309,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       3868,
+       11362,
+       5723
+      ],
+      "clip": 1873
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    2643,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     5898,
+     10459,
+     5771
+    ],
+    "clip": 2643
+   },
+   "old": {
+    "dt": 0,
+    "dir": 10.56884765625,
+    "speed": 0.0006249109020862176,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 10.61279296875,
+    "speed": 0.0007707920324280249,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 2749,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 61.86886801387358,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -10665,
+       5692,
+       5709
+      ],
+      "clip": 2303
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -10665,
+       5692,
+       5709
+      ],
+      "clip": 2303
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    12,
+    1342,
+    13
+   ],
+   "armed": 20,
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     -9338,
+     8028,
+     5525
+    ],
+    "clip": 1207
+   },
+   "old": {
+    "dt": 0,
+    "dir": 12.568359375,
+    "speed": 0.0050423058083267636,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 12.6123046875,
+    "speed": 0.003906250504445374,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j6",
+   "t": 3152,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -18.855923562807636,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       3868,
+       11362,
+       5723
+      ],
+      "clip": 1873
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    2643,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     6011,
+     10453,
+     5660
+    ],
+    "clip": 2643
+   },
+   "old": {
+    "dt": 0,
+    "dir": 11.05224609375,
+    "speed": 0.00056924698722427,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 11.09619140625,
+    "speed": 0.0007151281175660773,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 4490,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -51.4862395919645,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 37,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       9377,
+       7457,
+       5731
+      ],
+      "clip": 1206
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    1875,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     9083,
+     8032,
+     5590
+    ],
+    "clip": 1875
+   },
+   "old": {
+    "dt": 0,
+    "dir": 2.96630859375,
+    "speed": 0.0025198622192781905,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 2.98828125,
+    "speed": 0.002157332246702115,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 4828,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 109.57916688971878,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 6,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 6,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 44,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 6,
+      "v": [
+       -11214,
+       -3989,
+       5785
+      ],
+      "clip": 3792
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    3365,
+    15
+   ],
+   "gap": 23
+  },
+  {
+   "name": "j6",
+   "t": 4910,
+   "id": 7,
+   "kind": "base",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 8.35615593412716,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 64,
+     "scenario": "observed",
+     "opening": 49
+    },
+    {
+     "event": "goal-corridor",
+     "at": 110,
+     "scenario": "observed",
+     "opening": 49,
+     "launch": {
+      "actor": 7,
+      "dt": 64,
+      "code": 2,
+      "v": [
+       -2189,
+       14991,
+       2814
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 110,
+     "scenario": "observed",
+     "opening": 49,
+     "launch": {
+      "actor": 7,
+      "dt": 64,
+      "code": 2,
+      "v": [
+       -970,
+       15118,
+       2814
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 111,
+     "scenario": "observed",
+     "opening": 49,
+     "launch": {
+      "actor": 7,
+      "dt": 64,
+      "code": 2,
+      "v": [
+       -3393,
+       14764,
+       2814
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "goal-corridor",
+     "at": 60,
+     "scenario": "track",
+     "opening": 65,
+     "launch": {
+      "actor": 7,
+      "dt": 80,
+      "code": 2,
+      "v": [
+       -2188,
+       14984,
+       3036
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    46,
+    2695,
+    15
+   ],
+   "hit": {
+    "dt": 61,
+    "code": 2,
+    "v": [
+     0,
+     14201,
+     2453
+    ],
+    "clip": 2695
+   },
+   "old": {
+    "dt": 4,
+    "dir": 8.349609375,
+    "speed": 0.0179499356042227,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 19,
+    "dir": 8.3056640625,
+    "speed": 0.03152312500801524,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 5089,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -18.8641192101741,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       3880,
+       11349,
+       5728
+      ],
+      "clip": 1873
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    2643,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     5920,
+     10526,
+     5609
+    ],
+    "clip": 2643
+   },
+   "old": {
+    "dt": 0,
+    "dir": 10.48095703125,
+    "speed": 0.00043333346784235616,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 10.48095703125,
+    "speed": 0.0007338011456305416,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 6228,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 60.32158267529568,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -10500,
+       5987,
+       5709
+      ],
+      "clip": 2303
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -10500,
+       5987,
+       5709
+      ],
+      "clip": 2303
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    13,
+    1342,
+    13
+   ],
+   "armed": 20,
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     -9744,
+     6945,
+     5737
+    ],
+    "clip": 3247
+   },
+   "old": {
+    "dt": 0,
+    "dir": 5.80078125,
+    "speed": 0.002088283744583197,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 5.80078125,
+    "speed": 0.00297314931867243,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j6",
+   "t": 6666,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -18.856336444760867,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       3868,
+       11362,
+       5723
+      ],
+      "clip": 1873
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    2643,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     6173,
+     10325,
+     5724
+    ],
+    "clip": 2643
+   },
+   "old": {
+    "dt": 0,
+    "dir": 12.01904296875,
+    "speed": 0.0006182723186986538,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 12.06298828125,
+    "speed": 0.0007641534490404611,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 7826,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 64.203580114988,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -10877,
+       5255,
+       5713
+      ],
+      "clip": 2303
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -10877,
+       5255,
+       5713
+      ],
+      "clip": 2303
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    2,
+    3343,
+    13
+   ],
+   "armed": 20,
+   "hit": {
+    "dt": 38,
+    "code": 3,
+    "v": [
+     -10282,
+     6187,
+     5647
+    ],
+    "clip": 1175
+   },
+   "old": {
+    "dt": 3,
+    "dir": 5.25146484375,
+    "speed": 0.0021223209902465623,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 3,
+    "dir": 5.25146484375,
+    "speed": 0.003066571048743638,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j6",
+   "t": 8190,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -18.856228451304126,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       3868,
+       11362,
+       5723
+      ],
+      "clip": 1873
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    2643,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     6393,
+     10131,
+     5816
+    ],
+    "clip": 2643
+   },
+   "old": {
+    "dt": 0,
+    "dir": 13.4033203125,
+    "speed": 0.0004552929400641337,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 13.447265625,
+    "speed": 0.000601174070405941,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j6",
+   "t": 9362,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": 72.46553973050204,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -11528,
+       3637,
+       5709
+      ],
+      "clip": 3745
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 50,
+     "scenario": "screen",
+     "opening": 20,
+     "launch": {
+      "actor": 9,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       -11528,
+       3637,
+       5709
+      ],
+      "clip": 3745
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    8,
+    3336,
+    13
+   ],
+   "armed": 20,
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     -10920,
+     4739,
+     5860
+    ],
+    "clip": 3116
+   },
+   "old": {
+    "dt": 0,
+    "dir": 5.9326171875,
+    "speed": 0.001550799466722208,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 5.95458984375,
+    "speed": 0.003060296302478893,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j6",
+   "t": 9748,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 18,
+   "deg": -18.859831647442533,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 42,
+     "scenario": "track",
+     "opening": 20,
+     "launch": {
+      "actor": 10,
+      "dt": 35,
+      "code": 3,
+      "v": [
+       3868,
+       11362,
+       5723
+      ],
+      "clip": 1873
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 20,
+   "schedule": [
+    20,
+    2643,
+    15
+   ],
+   "hit": {
+    "dt": 35,
+    "code": 3,
+    "v": [
+     5834,
+     10457,
+     5840
+    ],
+    "clip": 2643
+   },
+   "old": {
+    "dt": 0,
+    "dir": 10.30517578125,
+    "speed": 0.0006346223266421314,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 10.34912109375,
+    "speed": 0.0007805034569839386,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 11057,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -158.55862521655712,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       3553,
+       -9055,
+       5076
+      ],
+      "clip": 719
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       3553,
+       -9055,
+       5076
+      ],
+      "clip": 719
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    3,
+    3254,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 51,
+    "code": 3,
+    "v": [
+     4634,
+     -8762,
+     5048
+    ],
+    "clip": 3364
+   },
+   "old": {
+    "dt": 20,
+    "dir": 6.43798828125,
+    "speed": 0.008202359922821034,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 20,
+    "dir": 6.4599609375,
+    "speed": 0.004621843455546393,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 11137,
+   "id": 2,
+   "kind": "repeat",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 4.826034890077871,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -1030,
+       12222,
+       2675
+      ],
+      "clip": 1761
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -1030,
+       12222,
+       2675
+      ],
+      "clip": 1761
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 2,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       -1224,
+       14529,
+       3345
+      ],
+      "clip": 3406
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    53,
+    1040,
+    15
+   ],
+   "hit": {
+    "dt": 68,
+    "code": 3,
+    "v": [
+     -1260,
+     15265,
+     5358
+    ],
+    "clip": 1040
+   },
+   "old": {
+    "dt": 4,
+    "dir": 0.10986328125,
+    "speed": 0.041533154576830544,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 19,
+    "dir": 0.087890625,
+    "speed": 0.0386892131576872,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 11732,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 155.82843898002773,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4047,
+       -9024,
+       5051
+      ],
+      "clip": 675
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4047,
+       -9024,
+       5051
+      ],
+      "clip": 675
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4047,
+       -9024,
+       5051
+      ],
+      "clip": 675
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4047,
+       -9024,
+       5051
+      ],
+      "clip": 675
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    3255,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 42,
+    "code": 3,
+    "v": [
+     -5824,
+     -8026,
+     5143
+    ],
+    "clip": 4189
+   },
+   "old": {
+    "dt": 11,
+    "dir": 11.79931640625,
+    "speed": 0.004157778377489041,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 11,
+    "dir": 11.8212890625,
+    "speed": 0.002003895101810871,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 11804,
+   "id": 7,
+   "kind": "replace",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -7.224578451855933,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 186,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 7,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1859,
+       14754,
+       2995
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "out",
+     "at": 231,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 7,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1859,
+       14754,
+       2995
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 186,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 7,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2822,
+       14600,
+       2995
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 235,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 7,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2822,
+       14600,
+       2995
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 7,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       887,
+       14844,
+       2995
+      ],
+      "clip": 1879
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "keeper-intervention",
+     "at": 125,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 7,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       1864,
+       14794,
+       3189
+      ],
+      "clip": 1212
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    1264,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 1,
+    "v": [
+     -185,
+     8889,
+     1050
+    ],
+    "clip": 1264
+   },
+   "old": {
+    "dt": 1,
+    "dir": 8.41552734375,
+    "speed": 0.15363887951906413,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 8.37158203125,
+    "speed": 0.19212210646447753,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 12010,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -92.39533958413547,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9853,
+       -403,
+       5040
+      ],
+      "clip": 3210
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9853,
+       -403,
+       5040
+      ],
+      "clip": 3210
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9853,
+       -403,
+       5040
+      ],
+      "clip": 3210
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9853,
+       -403,
+       5040
+      ],
+      "clip": 3210
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    1366,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 48,
+    "code": 3,
+    "v": [
+     9779,
+     2246,
+     4990
+    ],
+    "clip": 1208
+   },
+   "old": {
+    "dt": 17,
+    "dir": 15.3369140625,
+    "speed": 0.007332734603681557,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 17,
+    "dir": 15.29296875,
+    "speed": 0.004010257277516804,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 12087,
+   "id": 5,
+   "kind": "steer",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 41.119152022969374,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "goal-corridor",
+     "at": 135,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -10698,
+       11433,
+       2880
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 114,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -9772,
+       12233,
+       2880
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 130,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -9772,
+       12233,
+       2880
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "out",
+     "at": 141,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -11558,
+       10562,
+       2880
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "goal-corridor",
+     "at": 79,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 5,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       -10750,
+       11425,
+       3122
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    54,
+    2687,
+    15
+   ],
+   "hit": {
+    "dt": 69,
+    "code": 1,
+    "v": [
+     -14149,
+     -28,
+     3446
+    ],
+    "clip": 2687
+   },
+   "old": {
+    "dt": 3,
+    "dir": 48.9990234375,
+    "speed": 0.006102295967509053,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 46.845703125,
+    "speed": 0.04371275356816795,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 12251,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -91.82695007428671,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 38,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9984,
+       -311,
+       5001
+      ],
+      "clip": 2303
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    13,
+    2249,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     9999,
+     371,
+     5002
+    ],
+    "clip": 3789
+   },
+   "old": {
+    "dt": 0,
+    "dir": 3.955078125,
+    "speed": 0.0003226066319311771,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 3.9111328125,
+    "speed": 0.00047865961458626316,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 12311,
+   "id": 5,
+   "kind": "pad",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 43.68639876370396,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    56,
+    1879,
+    15
+   ],
+   "hit": {
+    "dt": 71,
+    "code": 2,
+    "v": [
+     -9789,
+     11453,
+     3542
+    ],
+    "clip": 1879
+   },
+   "old": {
+    "dt": 1,
+    "dir": 3.1640625,
+    "speed": 0.04025650301921285,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 12816,
+   "id": 8,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -162.46893056573705,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       2940,
+       -9319,
+       5068
+      ],
+      "clip": 1711
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       2940,
+       -9319,
+       5068
+      ],
+      "clip": 1711
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    3254,
+    13
+   ],
+   "armed": 16,
+   "gap": 39
+  },
+  {
+   "name": "j7",
+   "t": 12896,
+   "id": 3,
+   "kind": "reTap",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -13.603037135731919,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "queue-expired",
+     "at": 114,
+     "scenario": "observed"
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    3749,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 3,
+    "v": [
+     4855,
+     15085,
+     6168
+    ],
+    "clip": 3749
+   },
+   "old": {
+    "dt": 1,
+    "dir": 4.24072265625,
+    "speed": 0.06584572655004378,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 13424,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -154.1876444863769,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "track",
+     "opening": 16
+    },
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "screen",
+     "opening": 16
+    }
+   ],
+   "schedule": [
+    1,
+    3254,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "gap": 20
+  },
+  {
+   "name": "j7",
+   "t": 13500,
+   "id": 5,
+   "kind": "base",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 7.307447763929739,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    52,
+    1040,
+    15
+   ],
+   "hit": {
+    "dt": 67,
+    "code": 2,
+    "v": [
+     508,
+     15105,
+     2611
+    ],
+    "clip": 1040
+   },
+   "old": {
+    "dt": 5,
+    "dir": 6.3720703125,
+    "speed": 0.0048795732783098456,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 14073,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -155.31599117636978,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4045,
+       -8811,
+       5085
+      ],
+      "clip": 719
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4045,
+       -8811,
+       5085
+      ],
+      "clip": 719
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4045,
+       -8811,
+       5085
+      ],
+      "clip": 719
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4045,
+       -8811,
+       5085
+      ],
+      "clip": 719
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    3361,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 49,
+    "code": 3,
+    "v": [
+     5525,
+     -8069,
+     5116
+    ],
+    "clip": 674
+   },
+   "old": {
+    "dt": 18,
+    "dir": 9.73388671875,
+    "speed": 0.005721795723599654,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 9.755859375,
+    "speed": 0.0027136485934011745,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 14152,
+   "id": 5,
+   "kind": "repeat",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 6.65646232377272,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 186,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -1711,
+       14761,
+       2990
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "frame-risk",
+     "at": 202,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -1711,
+       14761,
+       2990
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 149,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -717,
+       14842,
+       2990
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "receiver-handoff-pending",
+     "at": 149,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -717,
+       14842,
+       2990
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 160,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -2697,
+       14612,
+       2990
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 171,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -2697,
+       14612,
+       2990
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "receiver-contact",
+     "at": 94,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 5,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       -2231,
+       15488,
+       3138
+      ],
+      "clip": 4199
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "gap": 57
+  },
+  {
+   "name": "j7",
+   "t": 14695,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 164.8812782074079,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 12,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 12,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 34,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -2556,
+       -9463,
+       5088
+      ],
+      "clip": 729
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    32,
+    718,
+    15
+   ],
+   "hit": {
+    "dt": 47,
+    "code": 3,
+    "v": [
+     -3257,
+     -9125,
+     5208
+    ],
+    "clip": 718
+   },
+   "old": {
+    "dt": 16,
+    "dir": 4.5263671875,
+    "speed": 0.0015240932807180085,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 16,
+    "dir": 4.5263671875,
+    "speed": 0.00134607177104612,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 14774,
+   "id": 10,
+   "kind": "replace",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -7.404240931287562,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 97,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2083,
+       15312,
+       2786
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 156,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2083,
+       15312,
+       2786
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 97,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       3221,
+       15113,
+       2786
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "contested",
+     "at": 104,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       3221,
+       15113,
+       2786
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 97,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       933,
+       15424,
+       2786
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 155,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       933,
+       15424,
+       2786
+      ],
+      "clip": 3427
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "keeper-intervention",
+     "at": 42,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 10,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       2627,
+       15238,
+       3057
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "gap": 19
+  },
+  {
+   "name": "j7",
+   "t": 14952,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -176.9234033067033,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       529,
+       -10044,
+       4992
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       529,
+       -10044,
+       4992
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       529,
+       -10044,
+       4992
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       529,
+       -10044,
+       4992
+      ],
+      "clip": 2644
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    2,
+    1302,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 44,
+    "code": 3,
+    "v": [
+     1525,
+     -9797,
+     5040
+    ],
+    "clip": 673
+   },
+   "old": {
+    "dt": 13,
+    "dir": 5.77880859375,
+    "speed": 0.0034066245087387426,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 13,
+    "dir": 5.8447265625,
+    "speed": 0.00324059251284764,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 15026,
+   "id": 2,
+   "kind": "steer",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 7.442634553703035,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 151,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -1912,
+       14712,
+       2686
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 160,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -1912,
+       14712,
+       2686
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 150,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -818,
+       14813,
+       2686
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 158,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -818,
+       14813,
+       2686
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 156,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -2995,
+       14530,
+       2686
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "out",
+     "at": 208,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -2995,
+       14530,
+       2686
+      ],
+      "clip": 1879
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "keeper-intervention",
+     "at": 95,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 2,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       -1916,
+       14747,
+       2911
+      ],
+      "clip": 4198
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    4190,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 1,
+    "v": [
+     -12664,
+     6097,
+     4207
+    ],
+    "clip": 4190
+   },
+   "old": {
+    "dt": 1,
+    "dir": 56.84326171875,
+    "speed": 0.014178126723018547,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 56.88720703125,
+    "speed": 0.01470373847529094,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 15237,
+   "id": 8,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -78.80053453796474,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 6,
+      "v": [
+       9693,
+       1920,
+       5037
+      ],
+      "clip": 3211
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 6,
+      "v": [
+       9693,
+       1920,
+       5037
+      ],
+      "clip": 3211
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 6,
+      "v": [
+       9693,
+       1920,
+       5037
+      ],
+      "clip": 3211
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 6,
+      "v": [
+       9693,
+       1920,
+       5037
+      ],
+      "clip": 3211
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    1051,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 6,
+    "v": [
+     9420,
+     3247,
+     5059
+    ],
+    "clip": 3245
+   },
+   "old": {
+    "dt": 0,
+    "dir": 7.822265625,
+    "speed": 0.004914836669096201,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 7.822265625,
+    "speed": 0.0025505249991101264,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 15298,
+   "id": 10,
+   "kind": "pad",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -9.447983268878115,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    53,
+    1766,
+    15
+   ],
+   "hit": {
+    "dt": 68,
+    "code": 2,
+    "v": [
+     382,
+     14476,
+     3520
+    ],
+    "clip": 1766
+   },
+   "old": {
+    "dt": 4,
+    "dir": 7.93212890625,
+    "speed": 0.03780438285449356,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 15500,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 150.9051950941145,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 38,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4641,
+       -8349,
+       5121
+      ],
+      "clip": 729
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    9,
+    1300,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     -3836,
+     -8950,
+     5026
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 0,
+    "dir": 5.888671875,
+    "speed": 0.0033324258175456145,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 5.86669921875,
+    "speed": 0.0036525719047685867,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 15560,
+   "id": 3,
+   "kind": "reTap",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -10.17354939912473,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       2617,
+       14648,
+       2997
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       2617,
+       14648,
+       2997
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 3,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       2614,
+       14633,
+       3203
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    4199,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 3,
+    "v": [
+     6045,
+     15392,
+     5594
+    ],
+    "clip": 4199
+   },
+   "old": {
+    "dt": 1,
+    "dir": 11.27197265625,
+    "speed": 0.07731329758854638,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 11.31591796875,
+    "speed": 0.06870209458589205,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 16301,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -131.9609975609011,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 9,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 9,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 37,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       7195,
+       -6466,
+       5089
+      ],
+      "clip": 719
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    11,
+    1294,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     7442,
+     -6446,
+     4972
+    ],
+    "clip": 719
+   },
+   "old": {
+    "dt": 0,
+    "dir": 1.07666015625,
+    "speed": 0.0029883635147704424,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 1.0546875,
+    "speed": 0.003029442089932055,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 16359,
+   "id": 5,
+   "kind": "base",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 13.77528872963831,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 5,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -3507,
+       14349,
+       3034
+      ],
+      "clip": 1879
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 5,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       -3522,
+       14412,
+       3219
+      ],
+      "clip": 2309
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    54,
+    1244,
+    15
+   ],
+   "hit": {
+    "dt": 69,
+    "code": 3,
+    "v": [
+     -4251,
+     13420,
+     3400
+    ],
+    "clip": 1244
+   },
+   "old": {
+    "dt": 3,
+    "dir": 3.80126953125,
+    "speed": 0.00904277656128255,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 3.84521484375,
+    "speed": 0.02134223583170758,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 16990,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 161.06509045398178,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -3209,
+       -9360,
+       5050
+      ],
+      "clip": 1710
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -3209,
+       -9360,
+       5050
+      ],
+      "clip": 1710
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    5,
+    3255,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 32,
+    "code": 3,
+    "v": [
+     -2688,
+     -8056,
+     4469
+    ],
+    "clip": 2696
+   },
+   "old": {
+    "dt": 1,
+    "dir": 0.4833984375,
+    "speed": 0.04402532575003676,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 0.46142578125,
+    "speed": 0.0461519297692895,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 17040,
+   "id": 10,
+   "kind": "repeat",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -7.776221646144731,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 103,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2506,
+       15256,
+       2811
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 160,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2506,
+       15256,
+       2811
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 103,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       3621,
+       15030,
+       2811
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 110,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       3621,
+       15030,
+       2811
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 104,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1377,
+       15399,
+       2811
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 159,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1377,
+       15399,
+       2811
+      ],
+      "clip": 3427
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "keeper-intervention",
+     "at": 57,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 10,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       1493,
+       15382,
+       3055
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    3750,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 2,
+    "v": [
+     1048,
+     15778,
+     4507
+    ],
+    "clip": 3750
+   },
+   "old": {
+    "dt": 1,
+    "dir": 0.98876953125,
+    "speed": 0.04315746166146556,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 1.73583984375,
+    "speed": 0.02103199693032648,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 17569,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 174.71655145388127,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -881,
+       -9567,
+       5110
+      ],
+      "clip": 728
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -881,
+       -9567,
+       5110
+      ],
+      "clip": 728
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -881,
+       -9567,
+       5110
+      ],
+      "clip": 728
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -881,
+       -9567,
+       5110
+      ],
+      "clip": 728
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    11,
+    1302,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     -1488,
+     -9773,
+     4719
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 0,
+    "dir": 3.3837890625,
+    "speed": 0.0032187222427111917,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 3.40576171875,
+    "speed": 0.002206607491441137,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j7",
+   "t": 17624,
+   "id": 3,
+   "kind": "replace",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -10.444438861715122,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       2690,
+       14648,
+       2980
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       2690,
+       14648,
+       2980
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 3,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       2682,
+       14607,
+       3215
+      ],
+      "clip": 3367
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    3236,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 1,
+    "v": [
+     749,
+     8840,
+     1007
+    ],
+    "clip": 3236
+   },
+   "old": {
+    "dt": 1,
+    "dir": 5.60302734375,
+    "speed": 0.18295830706299876,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 5.5810546875,
+    "speed": 0.191239863544023,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 17763,
+   "id": 7,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -100.81463164656004,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 5,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 5,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 41,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 7,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9617,
+       -1836,
+       5069
+      ],
+      "clip": 718
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    24,
+    2615,
+    13
+   ],
+   "hit": {
+    "dt": 42,
+    "code": 3,
+    "v": [
+     9832,
+     -975,
+     4917
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 11,
+    "dir": 5.1416015625,
+    "speed": 0.00010460343770785085,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 11,
+    "dir": 5.1416015625,
+    "speed": 0.0003366878585008837,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 17839,
+   "id": 1,
+   "kind": "steer",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 22.179669002398622,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 3,
+      "v": [
+       -5555,
+       13645,
+       3113
+      ],
+      "clip": 693
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 1,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       -5582,
+       13710,
+       3241
+      ],
+      "clip": 3387
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    3427,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 1,
+    "v": [
+     -13918,
+     1149,
+     3846
+    ],
+    "clip": 3427
+   },
+   "old": {
+    "dt": 1,
+    "dir": 63.10546875,
+    "speed": 0.009524162641204759,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 63.12744140625,
+    "speed": 0.02039152011482437,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 18012,
+   "id": 7,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -97.83395058845828,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "track",
+     "opening": 16
+    },
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "screen",
+     "opening": 16
+    }
+   ],
+   "schedule": [
+    1,
+    1294,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 42,
+    "code": 3,
+    "v": [
+     10065,
+     58,
+     4991
+    ],
+    "clip": 1208
+   },
+   "old": {
+    "dt": 11,
+    "dir": 8.173828125,
+    "speed": 0.005770201224745419,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 18083,
+   "id": 1,
+   "kind": "pad",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 20.71309883610749,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -5247,
+       13874,
+       2958
+      ],
+      "clip": 2327
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 1,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       -5260,
+       13907,
+       3203
+      ],
+      "clip": 4198
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    54,
+    2688,
+    15
+   ],
+   "hit": {
+    "dt": 69,
+    "code": 1,
+    "v": [
+     -4407,
+     13912,
+     3009
+    ],
+    "clip": 2688
+   },
+   "old": {
+    "dt": 3,
+    "dir": 3.14208984375,
+    "speed": 0.003617193820453113,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 3.14208984375,
+    "speed": 0.00943806446523704,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 18241,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -153.7716275965393,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "track",
+     "opening": 16
+    },
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "screen",
+     "opening": 16
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    31,
+    728,
+    15
+   ],
+   "hit": {
+    "dt": 46,
+    "code": 3,
+    "v": [
+     6843,
+     -7167,
+     5083
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 15,
+    "dir": 17.4462890625,
+    "speed": 0.003458434318686532,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j7",
+   "t": 18316,
+   "id": 1,
+   "kind": "reTap",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 26.543001459536814,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "receiver-contact",
+     "at": 145,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -6646,
+       13323,
+       3003
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "receiver-handoff-pending",
+     "at": 145,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -6646,
+       13323,
+       3003
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 164,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -5801,
+       13711,
+       3003
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 173,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -5801,
+       13711,
+       3003
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 144,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -7464,
+       12882,
+       3003
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "receiver-handoff-pending",
+     "at": 144,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 1,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -7464,
+       12882,
+       3003
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "receiver-contact",
+     "at": 90,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 1,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       -6640,
+       13311,
+       3203
+      ],
+      "clip": 2633
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    4198,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 2,
+    "v": [
+     -11695,
+     10956,
+     7160
+    ],
+    "clip": 4198
+   },
+   "old": {
+    "dt": 1,
+    "dir": 20.32470703125,
+    "speed": 0.10084523000076845,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 14,
+    "dir": 20.3466796875,
+    "speed": 0.07128405050277897,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 18984,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -155.053785279765,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "track",
+     "opening": 16
+    },
+    {
+     "event": "unresolved-kick",
+     "at": 31,
+     "scenario": "screen",
+     "opening": 16
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    10,
+    3254,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     5322,
+     -8197,
+     4996
+    ],
+    "clip": 719
+   },
+   "old": {
+    "dt": 0,
+    "dir": 8.06396484375,
+    "speed": 0.003553826341841926,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 19043,
+   "id": 2,
+   "kind": "cancel",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 4.146281832965148,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -1072,
+       14813,
+       3019
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 2,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       -1071,
+       14799,
+       3218
+      ],
+      "clip": 2633
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "gap": 24
+  },
+  {
+   "name": "j8",
+   "t": 19178,
+   "id": 2,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 93.78517325554627,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 2,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -9720,
+       -636,
+       5072
+      ],
+      "clip": 1710
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    15,
+    1295,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     -9808,
+     -659,
+     5014
+    ],
+    "clip": 3338
+   },
+   "old": {
+    "dt": 0,
+    "dir": 0.06591796875,
+    "speed": 0.0013715395605237157,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 0.10986328125,
+    "speed": 0.0016123733591079104,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 19239,
+   "id": 4,
+   "kind": "lateB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -21.11743458391717,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 4,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       5332,
+       13840,
+       2999
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "pass-flight",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 4,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       5331,
+       13836,
+       3211
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    52,
+    2695,
+    15
+   ],
+   "hit": {
+    "dt": 67,
+    "code": 1,
+    "v": [
+     6233,
+     12601,
+     2439
+    ],
+    "clip": 2695
+   },
+   "old": {
+    "dt": 5,
+    "dir": 5.20751953125,
+    "speed": 0.01802243073349602,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 20,
+    "dir": 5.25146484375,
+    "speed": 0.027554173896698897,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 19388,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 176.5114002952158,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -594,
+       -9807,
+       5051
+      ],
+      "clip": 2325
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -594,
+       -9807,
+       5051
+      ],
+      "clip": 2325
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    3360,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 49,
+    "code": 3,
+    "v": [
+     -608,
+     -9698,
+     4798
+    ],
+    "clip": 675
+   },
+   "old": {
+    "dt": 18,
+    "dir": 0.087890625,
+    "speed": 0.003509815868303845,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 0.10986328125,
+    "speed": 0.006416084664155719,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j8",
+   "t": 19463,
+   "id": 3,
+   "kind": "cancelB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -15.007132747254717,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 3,
+      "v": [
+       3866,
+       14432,
+       3217
+      ],
+      "clip": 3431
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 3,
+      "v": [
+       3866,
+       14432,
+       3217
+      ],
+      "clip": 3431
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 3,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       3801,
+       14188,
+       3304
+      ],
+      "clip": 733
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    62,
+    2225,
+    13
+   ]
+  },
+  {
+   "name": "j8",
+   "t": 19598,
+   "id": 3,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -92.23655280631613,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9918,
+       -386,
+       5020
+      ],
+      "clip": 2317
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9918,
+       -386,
+       5020
+      ],
+      "clip": 2317
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9918,
+       -386,
+       5020
+      ],
+      "clip": 2317
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       9918,
+       -386,
+       5020
+      ],
+      "clip": 2317
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    1294,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 47,
+    "code": 3,
+    "v": [
+     10106,
+     -306,
+     4891
+    ],
+    "clip": 3925
+   },
+   "old": {
+    "dt": 16,
+    "dir": 0.50537109375,
+    "speed": 0.003560522918724607,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 16,
+    "dir": 0.4833984375,
+    "speed": 0.003318247148549003,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j8",
+   "t": 19673,
+   "id": 1,
+   "kind": "cancel",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 17.47824633114133,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    1918,
+    13
+   ]
+  },
+  {
+   "name": "j8",
+   "t": 19808,
+   "id": 1,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 51.192849578699985,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 5,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 5,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 41,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 1,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -7695,
+       6181,
+       5041
+      ],
+      "clip": 677
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    16,
+    3188,
+    15
+   ],
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     -6517,
+     7589,
+     5022
+    ],
+    "clip": 3188
+   },
+   "old": {
+    "dt": 0,
+    "dir": 10.546875,
+    "speed": 0.0032475834376485824,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 10.56884765625,
+    "speed": 0.0033636148298294977,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 19866,
+   "id": 10,
+   "kind": "lateTurn",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -1.6704362290657808,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 147,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       839,
+       14072,
+       2552
+      ],
+      "clip": 2680
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 185,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       839,
+       14072,
+       2552
+      ],
+      "clip": 2680
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 160,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1877,
+       13971,
+       2552
+      ],
+      "clip": 2680
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 186,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1877,
+       13971,
+       2552
+      ],
+      "clip": 2680
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 142,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -204,
+       14095,
+       2552
+      ],
+      "clip": 2680
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 185,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 10,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -204,
+       14095,
+       2552
+      ],
+      "clip": 2680
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "keeper-intervention",
+     "at": 85,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 10,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       919,
+       15427,
+       3055
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    52,
+    1769,
+    15
+   ],
+   "hit": {
+    "dt": 67,
+    "code": 2,
+    "v": [
+     3759,
+     13712,
+     3366
+    ],
+    "clip": 1769
+   },
+   "old": {
+    "dt": 5,
+    "dir": 13.6669921875,
+    "speed": 0.0070833165301992795,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 20,
+    "dir": 11.93115234375,
+    "speed": 0.03486601891503538,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 20126,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -149.95006776507554,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 38,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4781,
+       -8274,
+       5121
+      ],
+      "clip": 728
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    9,
+    1383,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     6853,
+     -7085,
+     4797
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 0,
+    "dir": 13.99658203125,
+    "speed": 0.003452795626116334,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 14.04052734375,
+    "speed": 0.003681549180153787,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 20181,
+   "id": 2,
+   "kind": "lateB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 10.073957501903728,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -2582,
+       14628,
+       3020
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 2,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       -2582,
+       14628,
+       3020
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 2,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       -2579,
+       14611,
+       3218
+      ],
+      "clip": 2633
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    54,
+    2686,
+    15
+   ],
+   "hit": {
+    "dt": 69,
+    "code": 1,
+    "v": [
+     -4045,
+     13746,
+     2639
+    ],
+    "clip": 2686
+   },
+   "old": {
+    "dt": 3,
+    "dir": 6.328125,
+    "speed": 0.009026378983655436,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 6.3720703125,
+    "speed": 0.018678017791351698,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 20337,
+   "id": 6,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 154.34773677598054,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 38,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 6,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4262,
+       -8881,
+       5040
+      ],
+      "clip": 2325
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    21,
+    729,
+    15
+   ],
+   "hit": {
+    "dt": 36,
+    "code": 3,
+    "v": [
+     -6436,
+     -7212,
+     4910
+    ],
+    "clip": 729
+   },
+   "old": {
+    "dt": 5,
+    "dir": 16.10595703125,
+    "speed": 0.00690577868391562,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 5,
+    "dir": 16.10595703125,
+    "speed": 0.006819380820150156,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j8",
+   "t": 20398,
+   "id": 3,
+   "kind": "cancel",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -6.244262587442492,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       1613,
+       14792,
+       2949
+      ],
+      "clip": 3427
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       1613,
+       14792,
+       2949
+      ],
+      "clip": 3427
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 3,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       1612,
+       14779,
+       3203
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    59,
+    570,
+    13
+   ]
+  },
+  {
+   "name": "j8",
+   "t": 20533,
+   "id": 3,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 6.969557098299094,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1210,
+       9926,
+       4997
+      ],
+      "clip": 4193
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1210,
+       9926,
+       4997
+      ],
+      "clip": 4193
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1210,
+       9926,
+       4997
+      ],
+      "clip": 4193
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 3,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1210,
+       9926,
+       4997
+      ],
+      "clip": 4193
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    2195,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     149,
+     10018,
+     5080
+    ],
+    "clip": 4193
+   },
+   "old": {
+    "dt": 0,
+    "dir": 7.822265625,
+    "speed": 0.0015148990271210416,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 7.80029296875,
+    "speed": 0.0016739522975180998,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j8",
+   "t": 20691,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -163.90822087932085,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       2695,
+       -9363,
+       4886
+      ],
+      "clip": 1871
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       2695,
+       -9363,
+       4886
+      ],
+      "clip": 1871
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       2695,
+       -9363,
+       4886
+      ],
+      "clip": 1871
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       2695,
+       -9363,
+       4886
+      ],
+      "clip": 1871
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    2,
+    1294,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 50,
+    "code": 3,
+    "v": [
+     3815,
+     -9243,
+     4976
+    ],
+    "clip": 1871
+   },
+   "old": {
+    "dt": 19,
+    "dir": 6.35009765625,
+    "speed": 0.0008647489572350953,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 19,
+    "dir": 6.3720703125,
+    "speed": 0.008222482794863095,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j8",
+   "t": 20769,
+   "id": 2,
+   "kind": "lateB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 1.9665919449429783,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    728,
+    15
+   ],
+   "hit": {
+    "dt": 73,
+    "code": 3,
+    "v": [
+     -1098,
+     13397,
+     4509
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 1,
+    "dir": 2.70263671875,
+    "speed": 0.020978033931824236,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 23035,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 86.66754876953883,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 13,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -9908,
+       571,
+       5040
+      ],
+      "clip": 681
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    14,
+    2221,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 32,
+    "code": 3,
+    "v": [
+     -9861,
+     1372,
+     4866
+    ],
+    "clip": 3338
+   },
+   "old": {
+    "dt": 1,
+    "dir": 4.5703125,
+    "speed": 0.001585576302689462,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 4.6142578125,
+    "speed": 0.0015064049948090852,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 23093,
+   "id": 8,
+   "kind": "cancel",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -37.721427466316634,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "goal-corridor",
+     "at": 146,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 8,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       9253,
+       11924,
+       2717
+      ],
+      "clip": 2326
+     }
+    },
+    {
+     "event": "out",
+     "at": 153,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 8,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       10134,
+       11183,
+       2717
+      ],
+      "clip": 2326
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 141,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 8,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       8316,
+       12594,
+       2717
+      ],
+      "clip": 2326
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "goal-corridor",
+     "at": 90,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 8,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       9244,
+       11928,
+       2996
+      ],
+      "clip": 2633
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    59,
+    1928,
+    13
+   ]
+  },
+  {
+   "name": "j9",
+   "t": 23227,
+   "id": 8,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -122.73085508502142,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       8150,
+       -5234,
+       5090
+      ],
+      "clip": 673
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       8150,
+       -5234,
+       5090
+      ],
+      "clip": 673
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       8150,
+       -5234,
+       5090
+      ],
+      "clip": 673
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 8,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       8150,
+       -5234,
+       5090
+      ],
+      "clip": 673
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    3,
+    1294,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     8999,
+     -4105,
+     5122
+    ],
+    "clip": 4188
+   },
+   "old": {
+    "dt": 0,
+    "dir": 8.2177734375,
+    "speed": 0.006034769679610585,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 8.19580078125,
+    "speed": 0.006001871161491423,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j9",
+   "t": 23332,
+   "id": 1,
+   "kind": "lateTurn",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 25.758444051714736,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "gap": 18
+  },
+  {
+   "name": "j9",
+   "t": 23569,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 150.96254689344389,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 38,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4642,
+       -8360,
+       5117
+      ],
+      "clip": 729
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    9,
+    1300,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     -3774,
+     -8909,
+     5125
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 0,
+    "dir": 6.08642578125,
+    "speed": 0.0030500247347602927,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 6.08642578125,
+    "speed": 0.00316112089540721,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 23630,
+   "id": 3,
+   "kind": "lateB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -10.28422457195428,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "incoming-selection",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       2646,
+       14646,
+       2949
+      ],
+      "clip": 3426
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 86,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 1,
+      "v": [
+       2646,
+       14646,
+       2949
+      ],
+      "clip": 3426
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 31,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 3,
+      "dt": 87,
+      "code": 3,
+      "v": [
+       2644,
+       14633,
+       3203
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    53,
+    765,
+    15
+   ],
+   "hit": {
+    "dt": 68,
+    "code": 3,
+    "v": [
+     1842,
+     13771,
+     3874
+    ],
+    "clip": 765
+   },
+   "old": {
+    "dt": 4,
+    "dir": 2.65869140625,
+    "speed": 0.015245169523875501,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 19,
+    "dir": 2.61474609375,
+    "speed": 0.024028549877565086,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 26014,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -156.20915899751043,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4029,
+       -9134,
+       5005
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4029,
+       -9134,
+       5005
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4029,
+       -9134,
+       5005
+      ],
+      "clip": 2644
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       4029,
+       -9134,
+       5005
+      ],
+      "clip": 2644
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    1292,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     4815,
+     -8626,
+     5119
+    ],
+    "clip": 693
+   },
+   "old": {
+    "dt": 0,
+    "dir": 5.38330078125,
+    "speed": 0.0015150197925696274,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 5.38330078125,
+    "speed": 0.001254658610636894,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j9",
+   "t": 26075,
+   "id": 2,
+   "kind": "cancel",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 10.465392576931038,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    58,
+    647,
+    13
+   ]
+  },
+  {
+   "name": "j9",
+   "t": 26209,
+   "id": 2,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -62.371775037262694,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 1,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 1,
+     "scenario": "screen"
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    5,
+    1294,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     8274,
+     4911,
+     5302
+    ],
+    "clip": 3771
+   },
+   "old": {
+    "dt": 0,
+    "dir": 3.076171875,
+    "speed": 0.0006866433255642845,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 26262,
+   "id": 5,
+   "kind": "lateB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 47.94970449769124,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    60,
+    1877,
+    15
+   ],
+   "hit": {
+    "dt": 75,
+    "code": 1,
+    "v": [
+     -11732,
+     9329,
+     1528
+    ],
+    "clip": 1877
+   },
+   "old": {
+    "dt": 3,
+    "dir": 3.5595703125,
+    "speed": 0.00574572069864504,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 26932,
+   "id": 9,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 32.14293965674998,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -5346,
+       8520,
+       4992
+      ],
+      "clip": 4193
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 9,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -5346,
+       8520,
+       4992
+      ],
+      "clip": 4193
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    4,
+    227,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     -4962,
+     8783,
+     4951
+    ],
+    "clip": 1254
+   },
+   "old": {
+    "dt": 0,
+    "dir": 2.6806640625,
+    "speed": 0.00009795518172212025,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 0,
+    "dir": 2.63671875,
+    "speed": 0.00025096565190158016,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j9",
+   "t": 26990,
+   "id": 10,
+   "kind": "cancelB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -17.112906807683594,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "unresolved-kick",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    }
+   ],
+   "press": 2,
+   "armed": 9
+  },
+  {
+   "name": "j9",
+   "t": 27203,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -148.06741098797548,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       5141,
+       -8258,
+       5072
+      ],
+      "clip": 1709
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       5141,
+       -8258,
+       5072
+      ],
+      "clip": 1709
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    16,
+    719,
+    15
+   ],
+   "hit": {
+    "dt": 31,
+    "code": 3,
+    "v": [
+     6275,
+     -7557,
+     4917
+    ],
+    "clip": 719
+   },
+   "old": {
+    "dt": 0,
+    "dir": 7.7783203125,
+    "speed": 0.0014153877729962128,
+    "wrongCode": 0,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 0,
+    "dir": 7.80029296875,
+    "speed": 0.00043247872253432407,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j9",
+   "t": 27260,
+   "id": 6,
+   "kind": "cancel",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -3.691786210929753,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 103,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 6,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1043,
+       15013,
+       2748
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 126,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 6,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       1043,
+       15013,
+       2748
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 102,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 6,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2178,
+       14890,
+       2748
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 127,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 6,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       2178,
+       14890,
+       2748
+      ],
+      "clip": 1878
+     }
+    },
+    {
+     "event": "goal-corridor",
+     "at": 126,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 6,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       -98,
+       15049,
+       2748
+      ],
+      "clip": 1878
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "goal-corridor",
+     "at": 71,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 6,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       836,
+       15017,
+       2992
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    60,
+    570,
+    13
+   ]
+  },
+  {
+   "name": "j9",
+   "t": 27395,
+   "id": 6,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 149.09377526301898,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 6,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4985,
+       -8322,
+       5083
+      ],
+      "clip": 718
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 33,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 6,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -4985,
+       -8322,
+       5083
+      ],
+      "clip": 718
+     }
+    }
+   ],
+   "schedule": [
+    1,
+    3360,
+    13
+   ],
+   "press": 2,
+   "armed": 16,
+   "hit": {
+    "dt": 49,
+    "code": 3,
+    "v": [
+     -5346,
+     -7697,
+     5416
+    ],
+    "clip": 675
+   },
+   "old": {
+    "dt": 18,
+    "dir": 3.8671875,
+    "speed": 0.0006127119138280568,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 18,
+    "dir": 3.8671875,
+    "speed": 0.0039047415491766935,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  },
+  {
+   "name": "j9",
+   "t": 27479,
+   "id": 3,
+   "kind": "lateTurn",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": -16.019664354752052,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 71,
+     "scenario": "observed",
+     "opening": 56
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 150,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       4145,
+       14467,
+       2695
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 159,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       4145,
+       14467,
+       2695
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 150,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       5084,
+       14164,
+       2695
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 159,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       5084,
+       14164,
+       2695
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "keeper-intervention",
+     "at": 153,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       3187,
+       14707,
+       2695
+      ],
+      "clip": 1879
+     }
+    },
+    {
+     "event": "opponent-interception",
+     "at": 162,
+     "scenario": "observed",
+     "opening": 56,
+     "launch": {
+      "actor": 3,
+      "dt": 71,
+      "code": 2,
+      "v": [
+       3187,
+       14707,
+       2695
+      ],
+      "clip": 1879
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "keeper-intervention",
+     "at": 94,
+     "scenario": "track",
+     "opening": 72,
+     "launch": {
+      "actor": 3,
+      "dt": 87,
+      "code": 2,
+      "v": [
+       4142,
+       14457,
+       2938
+      ],
+      "clip": 2632
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    53,
+    1040,
+    15
+   ],
+   "hit": {
+    "dt": 68,
+    "code": 2,
+    "v": [
+     5706,
+     13269,
+     3107
+    ],
+    "clip": 1040
+   },
+   "old": {
+    "dt": 4,
+    "dir": 7.2509765625,
+    "speed": 0.021972881619160556,
+    "wrongCode": 1,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 19,
+    "dir": 7.27294921875,
+    "speed": 0.016745279343581332,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 27636,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": -170.7478031907679,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "track"
+    },
+    {
+     "event": "receiver-contact",
+     "at": 8,
+     "scenario": "screen"
+    }
+   ],
+   "continuation": [
+    {
+     "event": "incoming-selection",
+     "at": 38,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       1585,
+       -9768,
+       5028
+      ],
+      "clip": 1875
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 16,
+   "schedule": [
+    26,
+    728,
+    15
+   ],
+   "hit": {
+    "dt": 41,
+    "code": 3,
+    "v": [
+     2913,
+     -9452,
+     4872
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 10,
+    "dir": 7.88818359375,
+    "speed": 0.0024738850627333275,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 10,
+    "dir": 7.93212890625,
+    "speed": 0.0022683662628485424,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": false,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 27705,
+   "id": 2,
+   "kind": "lateB",
+   "role": "receiver",
+   "key": "A",
+   "n": 7,
+   "deg": 4.788268966892868,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "receiver-contact",
+     "at": 72,
+     "scenario": "observed",
+     "opening": 57
+    },
+    {
+     "event": "receiver-contact",
+     "at": 145,
+     "scenario": "observed",
+     "opening": 57,
+     "launch": {
+      "actor": 2,
+      "dt": 72,
+      "code": 2,
+      "v": [
+       -1224,
+       14704,
+       2883
+      ],
+      "clip": 1870
+     }
+    },
+    {
+     "event": "receiver-handoff-pending",
+     "at": 145,
+     "scenario": "observed",
+     "opening": 57,
+     "launch": {
+      "actor": 2,
+      "dt": 72,
+      "code": 2,
+      "v": [
+       -1224,
+       14704,
+       2883
+      ],
+      "clip": 1870
+     }
+    },
+    {
+     "event": "receiver-contact",
+     "at": 144,
+     "scenario": "observed",
+     "opening": 57,
+     "launch": {
+      "actor": 2,
+      "dt": 72,
+      "code": 2,
+      "v": [
+       -269,
+       14752,
+       2883
+      ],
+      "clip": 1870
+     }
+    },
+    {
+     "event": "receiver-handoff-pending",
+     "at": 144,
+     "scenario": "observed",
+     "opening": 57,
+     "launch": {
+      "actor": 2,
+      "dt": 72,
+      "code": 2,
+      "v": [
+       -269,
+       14752,
+       2883
+      ],
+      "clip": 1870
+     }
+    },
+    {
+     "event": "out",
+     "at": 186,
+     "scenario": "observed",
+     "opening": 57,
+     "launch": {
+      "actor": 2,
+      "dt": 72,
+      "code": 2,
+      "v": [
+       -2173,
+       14594,
+       2883
+      ],
+      "clip": 1870
+     }
+    }
+   ],
+   "continuation": [
+    {
+     "event": "goal-corridor",
+     "at": 122,
+     "scenario": "track",
+     "opening": 73,
+     "launch": {
+      "actor": 2,
+      "dt": 88,
+      "code": 2,
+      "v": [
+       -1232,
+       14797,
+       2925
+      ],
+      "clip": 3744
+     }
+    }
+   ],
+   "press": 2,
+   "armed": 9,
+   "schedule": [
+    57,
+    1870,
+    15
+   ],
+   "hit": {
+    "dt": 72,
+    "code": 2,
+    "v": [
+     280,
+     14368,
+     2460
+    ],
+    "clip": 1870
+   },
+   "old": {
+    "dt": 0,
+    "dir": 5.91064453125,
+    "speed": 0.011377362561416193,
+    "wrongCode": 1,
+    "wrongClip": 0
+   },
+   "current": {
+    "dt": 16,
+    "dir": 5.888671875,
+    "speed": 0.016900631272298128,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": false
+  },
+  {
+   "name": "j9",
+   "t": 28336,
+   "id": 10,
+   "kind": "serve",
+   "role": "own",
+   "key": "C",
+   "n": 14,
+   "deg": 168.13803718876116,
+   "count": 12,
+   "blocked": null,
+   "details": [
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1973,
+       -9420,
+       5102
+      ],
+      "clip": 729
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "track",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1973,
+       -9420,
+       5102
+      ],
+      "clip": 729
+     }
+    },
+    {
+     "event": "incoming-selection",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1973,
+       -9420,
+       5102
+      ],
+      "clip": 729
+     }
+    },
+    {
+     "event": "pass-flight",
+     "at": 46,
+     "scenario": "screen",
+     "opening": 16,
+     "launch": {
+      "actor": 10,
+      "dt": 31,
+      "code": 3,
+      "v": [
+       -1973,
+       -9420,
+       5102
+      ],
+      "clip": 729
+     }
+    }
+   ],
+   "press": 2,
+   "schedule": [
+    8,
+    1302,
+    13
+   ],
+   "armed": 16,
+   "hit": {
+    "dt": 32,
+    "code": 3,
+    "v": [
+     516,
+     -9556,
+     5343
+    ],
+    "clip": 728
+   },
+   "old": {
+    "dt": 1,
+    "dir": 14.96337890625,
+    "speed": 0.0033931083592640965,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "current": {
+    "dt": 1,
+    "dir": 14.91943359375,
+    "speed": 0.0020549022445805476,
+    "wrongCode": 0,
+    "wrongClip": 1
+   },
+   "any": true,
+   "oldFirst": true
+  }
+ ],
+ "summary": {
+  "own-B": {
+   "total": 21,
+   "hit": 19,
+   "missing": 2,
+   "any": 17,
+   "common": 18,
+   "events": {
+    "incoming-selection": 7,
+    "contested": 1,
+    "pass-flight": 10,
+    "receiver-contact": 3
+   },
+   "press": {
+    "n": 21,
+    "mean": 2,
+    "p50": 2,
+    "p95": 2,
+    "p99": 2,
+    "max": 2,
+    "zero": 0
+   },
+   "old/dt": {
+    "n": 18,
+    "mean": 3.7222222222222223,
+    "p50": 0,
+    "p95": 28,
+    "p99": 28,
+    "max": 28,
+    "zero": 9
+   },
+   "old/dir": {
+    "n": 18,
+    "mean": 11.14501953125,
+    "p50": 5.11962890625,
+    "p95": 40.10009765625,
+    "p99": 40.10009765625,
+    "max": 40.10009765625,
+    "zero": 0
+   },
+   "old/speed": {
+    "n": 18,
+    "mean": 0.005563190489867275,
+    "p50": 0.003793644462537271,
+    "p95": 0.018189646507395685,
+    "p99": 0.018189646507395685,
+    "max": 0.018189646507395685,
+    "zero": 0
+   },
+   "old/wrongCode": {
+    "n": 18,
+    "mean": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0,
+    "zero": 18
+   },
+   "old/wrongClip": {
+    "n": 18,
+    "mean": 0.8333333333333334,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 3
+   },
+   "current/dt": {
+    "n": 18,
+    "mean": 3.7222222222222223,
+    "p50": 0,
+    "p95": 28,
+    "p99": 28,
+    "max": 28,
+    "zero": 9
+   },
+   "current/dir": {
+    "n": 18,
+    "mean": 9.0673828125,
+    "p50": 5.1416015625,
+    "p95": 35.0244140625,
+    "p99": 35.0244140625,
+    "max": 35.0244140625,
+    "zero": 0
+   },
+   "current/speed": {
+    "n": 18,
+    "mean": 0.00522328168729489,
+    "p50": 0.004831566839710089,
+    "p95": 0.014182640519386891,
+    "p99": 0.014182640519386891,
+    "max": 0.014182640519386891,
+    "zero": 0
+   },
+   "current/wrongCode": {
+    "n": 18,
+    "mean": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0,
+    "zero": 18
+   },
+   "current/wrongClip": {
+    "n": 18,
+    "mean": 0.9444444444444444,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 1
+   }
+  },
+  "own-C": {
+   "total": 69,
+   "hit": 61,
+   "missing": 7,
+   "any": 33,
+   "common": 56,
+   "events": {
+    "incoming-selection": 13,
+    "receiver-contact": 33,
+    "contested": 3,
+    "pass-flight": 16,
+    "unresolved-kick": 4
+   },
+   "press": {
+    "n": 69,
+    "mean": 2,
+    "p50": 2,
+    "p95": 2,
+    "p99": 2,
+    "max": 2,
+    "zero": 0
+   },
+   "old/dt": {
+    "n": 56,
+    "mean": 4.178571428571429,
+    "p50": 0,
+    "p95": 18,
+    "p99": 20,
+    "max": 20,
+    "zero": 32
+   },
+   "old/dir": {
+    "n": 56,
+    "mean": 8.050624302455358,
+    "p50": 6.50390625,
+    "p95": 18.2373046875,
+    "p99": 24.76318359375,
+    "max": 24.76318359375,
+    "zero": 0
+   },
+   "old/speed": {
+    "n": 56,
+    "mean": 0.0037541054876198696,
+    "p50": 0.0026839007700572015,
+    "p95": 0.008599917265664003,
+    "p99": 0.04402532575003676,
+    "max": 0.04402532575003676,
+    "zero": 0
+   },
+   "old/wrongCode": {
+    "n": 56,
+    "mean": 0.03571428571428571,
+    "p50": 0,
+    "p95": 0,
+    "p99": 1,
+    "max": 1,
+    "zero": 54
+   },
+   "old/wrongClip": {
+    "n": 56,
+    "mean": 0.8928571428571429,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 6
+   },
+   "current/dt": {
+    "n": 56,
+    "mean": 4.178571428571429,
+    "p50": 0,
+    "p95": 18,
+    "p99": 20,
+    "max": 20,
+    "zero": 32
+   },
+   "current/dir": {
+    "n": 56,
+    "mean": 8.073381696428571,
+    "p50": 6.50390625,
+    "p95": 18.2373046875,
+    "p99": 24.76318359375,
+    "max": 24.76318359375,
+    "zero": 0
+   },
+   "current/speed": {
+    "n": 56,
+    "mean": 0.003575751850778549,
+    "p50": 0.0026665098425744937,
+    "p95": 0.0075203954433309406,
+    "p99": 0.0461519297692895,
+    "max": 0.0461519297692895,
+    "zero": 0
+   },
+   "current/wrongCode": {
+    "n": 56,
+    "mean": 0.03571428571428571,
+    "p50": 0,
+    "p95": 0,
+    "p99": 1,
+    "max": 1,
+    "zero": 54
+   },
+   "current/wrongClip": {
+    "n": 56,
+    "mean": 0.8928571428571429,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 6
+   }
+  },
+  "oneTouch": {
+   "total": 3,
+   "hit": 3,
+   "missing": 0,
+   "any": 2,
+   "common": 2,
+   "events": {
+    "receiver-contact": 2,
+    "unresolved-kick": 1
+   },
+   "press": {
+    "n": 3,
+    "mean": 2,
+    "p50": 2,
+    "p95": 2,
+    "p99": 2,
+    "max": 2,
+    "zero": 0
+   },
+   "old/dt": {
+    "n": 2,
+    "mean": 3.5,
+    "p50": 3,
+    "p95": 4,
+    "p99": 4,
+    "max": 4,
+    "zero": 0
+   },
+   "old/dir": {
+    "n": 2,
+    "mean": 6.075439453125,
+    "p50": 3.80126953125,
+    "p95": 8.349609375,
+    "p99": 8.349609375,
+    "max": 8.349609375,
+    "zero": 0
+   },
+   "old/speed": {
+    "n": 2,
+    "mean": 0.013496356082752625,
+    "p50": 0.00904277656128255,
+    "p95": 0.0179499356042227,
+    "p99": 0.0179499356042227,
+    "max": 0.0179499356042227,
+    "zero": 0
+   },
+   "old/wrongCode": {
+    "n": 2,
+    "mean": 0.5,
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 1
+   },
+   "old/wrongClip": {
+    "n": 2,
+    "mean": 1,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 0
+   },
+   "current/dt": {
+    "n": 2,
+    "mean": 18.5,
+    "p50": 18,
+    "p95": 19,
+    "p99": 19,
+    "max": 19,
+    "zero": 0
+   },
+   "current/dir": {
+    "n": 2,
+    "mean": 6.075439453125,
+    "p50": 3.84521484375,
+    "p95": 8.3056640625,
+    "p99": 8.3056640625,
+    "max": 8.3056640625,
+    "zero": 0
+   },
+   "current/speed": {
+    "n": 2,
+    "mean": 0.02643268041986141,
+    "p50": 0.02134223583170758,
+    "p95": 0.03152312500801524,
+    "p99": 0.03152312500801524,
+    "max": 0.03152312500801524,
+    "zero": 0
+   },
+   "current/wrongCode": {
+    "n": 2,
+    "mean": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0,
+    "zero": 2
+   },
+   "current/wrongClip": {
+    "n": 2,
+    "mean": 1,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 0
+   }
+  },
+  "changed": {
+   "total": 32,
+   "hit": 21,
+   "missing": 4,
+   "any": 16,
+   "common": 16,
+   "events": {
+    "receiver-contact": 23,
+    "unresolved-kick": 8,
+    "queue-expired": 1
+   },
+   "press": {
+    "n": 32,
+    "mean": 2,
+    "p50": 2,
+    "p95": 2,
+    "p99": 2,
+    "max": 2,
+    "zero": 0
+   },
+   "old/dt": {
+    "n": 16,
+    "mean": 2.375,
+    "p50": 1,
+    "p95": 5,
+    "p99": 5,
+    "max": 5,
+    "zero": 1
+   },
+   "old/dir": {
+    "n": 16,
+    "mean": 16.239166259765625,
+    "p50": 6.328125,
+    "p95": 63.10546875,
+    "p99": 63.10546875,
+    "max": 63.10546875,
+    "zero": 0
+   },
+   "old/speed": {
+    "n": 16,
+    "mean": 0.04472472809460389,
+    "p50": 0.015245169523875501,
+    "p95": 0.18295830706299876,
+    "p99": 0.18295830706299876,
+    "max": 0.18295830706299876,
+    "zero": 0
+   },
+   "old/wrongCode": {
+    "n": 16,
+    "mean": 0.4375,
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 9
+   },
+   "old/wrongClip": {
+    "n": 16,
+    "mean": 0.9375,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 1
+   },
+   "current/dt": {
+    "n": 16,
+    "mean": 16.5625,
+    "p50": 16,
+    "p95": 20,
+    "p99": 20,
+    "max": 20,
+    "zero": 0
+   },
+   "current/dir": {
+    "n": 16,
+    "mean": 16.04827880859375,
+    "p50": 6.3720703125,
+    "p95": 63.12744140625,
+    "p99": 63.12744140625,
+    "max": 63.12744140625,
+    "zero": 0
+   },
+   "current/speed": {
+    "n": 16,
+    "mean": 0.05063050455657725,
+    "p50": 0.024028549877565086,
+    "p95": 0.19212210646447753,
+    "p99": 0.19212210646447753,
+    "max": 0.19212210646447753,
+    "zero": 0
+   },
+   "current/wrongCode": {
+    "n": 16,
+    "mean": 0.5,
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 8
+   },
+   "current/wrongClip": {
+    "n": 16,
+    "mean": 1,
+    "p50": 1,
+    "p95": 1,
+    "p99": 1,
+    "max": 1,
+    "zero": 0
+   }
+  }
+ }
+}

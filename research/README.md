@@ -1,6 +1,6 @@
 # Research-only decision architecture
 
-**Current entry point** — [Static handoff for model 14](static-handoff-14.md) records the current API, units, decision boundaries, assumptions, budget semantics and deferred verification. The earlier reports below are historical references.
+**Current entry point** — [Offline validation of model 14](validation/README.md) reports the first replay, invariants and CPU measurements, with the changes made after 8392cde. [Static handoff](static-handoff-14.md) records the original API and assumptions at that baseline.
 
 This directory contains static reviews and pure algorithm models for the proposed decision architecture.
 

@@ -1,0 +1,958 @@
+{
+ "name": "lab11",
+ "rev": "lab11",
+ "config": {},
+ "rows": [
+  {
+   "pool": "contact",
+   "file": "j3.raw",
+   "i": 728,
+   "tick": 30650,
+   "role": "ours",
+   "sign": 1,
+   "selected": 10
+  },
+  {
+   "pool": "contact",
+   "file": "j1.raw",
+   "i": 451,
+   "tick": 17121,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 5
+  },
+  {
+   "pool": "contact",
+   "file": "j1.raw",
+   "i": 2159,
+   "tick": 18830,
+   "role": "free",
+   "sign": -1,
+   "selected": 1
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656437635.raw",
+   "i": 1281,
+   "tick": 5090,
+   "role": "ours",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656437635.raw",
+   "i": 1464,
+   "tick": 5274,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656437635.raw",
+   "i": 5712,
+   "tick": 9523,
+   "role": "free",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 610,
+   "tick": 1550,
+   "role": "ours",
+   "sign": -1,
+   "selected": 21
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 1281,
+   "tick": 2221,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 15
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 2074,
+   "tick": 3016,
+   "role": "free",
+   "sign": -1,
+   "selected": 15
+  },
+  {
+   "pool": "contact",
+   "file": "n3.raw",
+   "i": 7375,
+   "tick": 7627,
+   "role": "ours",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "contact",
+   "file": "m2.raw",
+   "i": 5204,
+   "tick": 21367,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 20
+  },
+  {
+   "pool": "contact",
+   "file": "m2.raw",
+   "i": 2462,
+   "tick": 18632,
+   "role": "free",
+   "sign": 1,
+   "selected": 21
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656627860.raw",
+   "i": 7559,
+   "tick": 18485,
+   "role": "ours",
+   "sign": 1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659169385.raw",
+   "i": 1708,
+   "tick": 3548,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 21
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659140823.raw",
+   "i": 1348,
+   "tick": 1512,
+   "role": "free",
+   "sign": -1,
+   "selected": 20
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 4462,
+   "tick": 5355,
+   "role": "ours",
+   "sign": -1,
+   "selected": 19
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 7755,
+   "tick": 8648,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 18
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 5621,
+   "tick": 6514,
+   "role": "free",
+   "sign": -1,
+   "selected": 15
+  },
+  {
+   "pool": "contact",
+   "file": "n5.raw",
+   "i": 5865,
+   "tick": 20791,
+   "role": "ours",
+   "sign": 1,
+   "selected": 10
+  },
+  {
+   "pool": "contact",
+   "file": "q1.raw",
+   "i": 671,
+   "tick": 22173,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 1
+  },
+  {
+   "pool": "contact",
+   "file": "q1.raw",
+   "i": 183,
+   "tick": 21688,
+   "role": "free",
+   "sign": 1,
+   "selected": 1
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659246383.raw",
+   "i": 793,
+   "tick": 7221,
+   "role": "ours",
+   "sign": -1,
+   "selected": 12
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 6263,
+   "tick": 16659,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 17
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 2429,
+   "tick": 12823,
+   "role": "free",
+   "sign": 1,
+   "selected": 15
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 6407,
+   "tick": 7297,
+   "role": "ours",
+   "sign": -1,
+   "selected": 20
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 4396,
+   "tick": 13342,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 14
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 3115,
+   "tick": 12057,
+   "role": "free",
+   "sign": 1,
+   "selected": 14
+  },
+  {
+   "pool": "contact",
+   "file": "q4.raw",
+   "i": 5513,
+   "tick": 5622,
+   "role": "ours",
+   "sign": 1,
+   "selected": 15
+  },
+  {
+   "pool": "contact",
+   "file": "q5.raw",
+   "i": 8345,
+   "tick": 20404,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 21
+  },
+  {
+   "pool": "contact",
+   "file": "q5.raw",
+   "i": 6822,
+   "tick": 18887,
+   "role": "free",
+   "sign": -1,
+   "selected": 11
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 11740,
+   "tick": 3183,
+   "role": "ours",
+   "sign": -1,
+   "selected": 10
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 10825,
+   "tick": 2264,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 11923,
+   "tick": 3366,
+   "role": "free",
+   "sign": -1,
+   "selected": 1
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 3969,
+   "tick": 12912,
+   "role": "ours",
+   "sign": 1,
+   "selected": 20
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 6714,
+   "tick": 15673,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 16
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 6653,
+   "tick": 15612,
+   "role": "free",
+   "sign": 1,
+   "selected": 16
+  }
+ ],
+ "data": [
+  {
+   "i": 0,
+   "ms": 7.9243000000000166,
+   "action": [
+    "Chọc khe",
+    "B",
+    3,
+    28.91998589940396,
+    7,
+    null,
+    null
+   ],
+   "digest": "dbe5acaa43a0ec5b",
+   "stage": "carry"
+  },
+  {
+   "i": 1,
+   "ms": 1.8422000000000196,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    150.52957160851318,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "9c2bc3b80ced4a38",
+   "stage": "defend"
+  },
+  {
+   "i": 2,
+   "ms": 0.9375999999999749,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    81.843657837758,
+    null,
+    null,
+    null
+   ],
+   "digest": "7efaff9fc934607f",
+   "stage": "loose"
+  },
+  {
+   "i": 3,
+   "ms": 13.505599999999987,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    270,
+    null,
+    null,
+    null
+   ],
+   "digest": "5fc2a1d134309590",
+   "stage": "carry"
+  },
+  {
+   "i": 4,
+   "ms": 1.77770000000001,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    -171.01561745672376,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "b0cd57b21a574436",
+   "stage": "defend"
+  },
+  {
+   "i": 5,
+   "ms": 1.2863000000000113,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    -166.8514999285267,
+    null,
+    null,
+    null
+   ],
+   "digest": "ab40847a3ac009c0",
+   "stage": "loose"
+  },
+  {
+   "i": 6,
+   "ms": 25.763499999999993,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    240,
+    null,
+    null,
+    null
+   ],
+   "digest": "e81058c409091006",
+   "stage": "carry"
+  },
+  {
+   "i": 7,
+   "ms": 1.853100000000012,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    -131.42050113391474,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "e438035c843e1bfa",
+   "stage": "defend"
+  },
+  {
+   "i": 8,
+   "ms": 1.179399999999987,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    149.2377039059857,
+    null,
+    null,
+    null
+   ],
+   "digest": "d2ad9209c576e3af",
+   "stage": "loose"
+  },
+  {
+   "i": 9,
+   "ms": 14.345400000000012,
+   "action": [
+    "Chọc khe",
+    "B",
+    10,
+    148.79524625521614,
+    9,
+    null,
+    null
+   ],
+   "digest": "478f22ef21141377",
+   "stage": "carry"
+  },
+  {
+   "i": 10,
+   "ms": 2.210800000000006,
+   "action": [
+    "Bọc lót",
+    null,
+    null,
+    87.63188242477607,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "841c9fc79f9c4d09",
+   "stage": "defend"
+  },
+  {
+   "i": 11,
+   "ms": 1.766300000000001,
+   "action": [
+    "Khống chế",
+    null,
+    null,
+    -2.217082083427071,
+    null,
+    null,
+    null
+   ],
+   "digest": "491f80718229dea3",
+   "stage": "incoming"
+  },
+  {
+   "i": 12,
+   "ms": 8.355999999999995,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    0,
+    null,
+    null,
+    null
+   ],
+   "digest": "1302b3b133c4fedc",
+   "stage": "carry"
+  },
+  {
+   "i": 13,
+   "ms": 1.471900000000005,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    117.72134273674888,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "30b85d2f595fa7c1",
+   "stage": "defend"
+  },
+  {
+   "i": 14,
+   "ms": 0.9087999999999852,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    -77.00362882600538,
+    null,
+    null,
+    null
+   ],
+   "digest": "c31813c616c9f819",
+   "stage": "loose"
+  },
+  {
+   "i": 15,
+   "ms": 7.7853000000000065,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    180,
+    null,
+    null,
+    null
+   ],
+   "digest": "f800c721c4d0f466",
+   "stage": "carry"
+  },
+  {
+   "i": 16,
+   "ms": 1.2464000000000226,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    86.54704928153637,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "f9ca0e20cf40a63c",
+   "stage": "defend"
+  },
+  {
+   "i": 17,
+   "ms": 0.968400000000031,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    -172.67624681282308,
+    null,
+    null,
+    null
+   ],
+   "digest": "00f9634c98256972",
+   "stage": "loose"
+  },
+  {
+   "i": 18,
+   "ms": 14.833300000000008,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    0,
+    null,
+    null,
+    null
+   ],
+   "digest": "1302b3b133c4fedc",
+   "stage": "carry"
+  },
+  {
+   "i": 19,
+   "ms": 2.139099999999985,
+   "action": [
+    "Bọc lót",
+    null,
+    null,
+    158.5287677526287,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "8dd0cf609d685f75",
+   "stage": "defend"
+  },
+  {
+   "i": 20,
+   "ms": 2.547300000000007,
+   "action": [
+    "Khống chế",
+    null,
+    null,
+    -100.0637273936703,
+    null,
+    null,
+    null
+   ],
+   "digest": "62256d7d19d23274",
+   "stage": "incoming"
+  },
+  {
+   "i": 21,
+   "ms": 10.609100000000012,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    210,
+    null,
+    null,
+    null
+   ],
+   "digest": "caee18ab362bd080",
+   "stage": "carry"
+  },
+  {
+   "i": 22,
+   "ms": 1.5097999999999843,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    -125.92596456727789,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "c918b919fe564843",
+   "stage": "defend"
+  },
+  {
+   "i": 23,
+   "ms": 0.7872999999999593,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    -21.90330286770459,
+    null,
+    null,
+    null
+   ],
+   "digest": "6457658f48f93034",
+   "stage": "loose"
+  },
+  {
+   "i": 24,
+   "ms": 8.145200000000045,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    155.88794953119634,
+    null,
+    null,
+    null
+   ],
+   "digest": "f0d581c60e7be2e0",
+   "stage": "carry"
+  },
+  {
+   "i": 25,
+   "ms": 2.7158999999999764,
+   "action": [
+    "Bọc lót",
+    null,
+    null,
+    167.2554473406737,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "e6fd67d438f03534",
+   "stage": "defend"
+  },
+  {
+   "i": 26,
+   "ms": 0.9218999999999937,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    -64.93870193816709,
+    null,
+    null,
+    null
+   ],
+   "digest": "8a4091f89c3ebd4b",
+   "stage": "loose"
+  },
+  {
+   "i": 27,
+   "ms": 6.9132999999999925,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    -13.697018423283076,
+    null,
+    null,
+    null
+   ],
+   "digest": "d5d1b2fc0e1bb0df",
+   "stage": "carry"
+  },
+  {
+   "i": 28,
+   "ms": 1.408200000000022,
+   "action": [
+    "Bọc lót",
+    null,
+    null,
+    -128.8726404350678,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "8b056a74fcd45f26",
+   "stage": "defend"
+  },
+  {
+   "i": 29,
+   "ms": 1.01460000000003,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    164.92640459588114,
+    null,
+    null,
+    null
+   ],
+   "digest": "b79e2056f3b5f42f",
+   "stage": "loose"
+  },
+  {
+   "i": 30,
+   "ms": 15.360199999999963,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    98.69961090667411,
+    null,
+    null,
+    null
+   ],
+   "digest": "9b7394b7cc8f9474",
+   "stage": "carry"
+  },
+  {
+   "i": 31,
+   "ms": 1.3932000000000357,
+   "action": [
+    "Chặn cửa",
+    null,
+    null,
+    -150.56054083375187,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "idle",
+     "wait": 13
+    },
+    null
+   ],
+   "digest": "d99332d3a0aeffc9",
+   "stage": "defend"
+  },
+  {
+   "i": 32,
+   "ms": 1.0214999999999463,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    152.94528500808784,
+    null,
+    null,
+    null
+   ],
+   "digest": "63f0f0bd026c012e",
+   "stage": "loose"
+  },
+  {
+   "i": 33,
+   "ms": 7.8202,
+   "action": [
+    "Dẫn bóng",
+    null,
+    null,
+    30,
+    null,
+    null,
+    null
+   ],
+   "digest": "e7d19fcc4f26b842",
+   "stage": "carry"
+  },
+  {
+   "i": 34,
+   "ms": 2.2350999999999885,
+   "action": [
+    "Bọc lót",
+    null,
+    null,
+    149.56882172770668,
+    null,
+    {
+     "age": 0,
+     "held": false,
+     "phase": "confirmed",
+     "wait": 0
+    },
+    null
+   ],
+   "digest": "689b16cb92ca72b5",
+   "stage": "defend"
+  },
+  {
+   "i": 35,
+   "ms": 0.9979999999999905,
+   "action": [
+    "Đón bóng",
+    null,
+    null,
+    77.54522270406892,
+    null,
+    null,
+    null
+   ],
+   "digest": "a7060c32bc53e18d",
+   "stage": "loose"
+  }
+ ],
+ "elapsed": 178.36040000000003,
+ "cpu": {
+  "user": 360000,
+  "system": 78000
+ },
+ "latency": {
+  "n": 36,
+  "mean": 4.930616666666667,
+  "p50": 1.8422000000000196,
+  "p95": 15.360199999999963,
+  "p99": 25.763499999999993,
+  "max": 25.763499999999993,
+  "zero": 0
+ },
+ "kinds": {
+  "Chọc khe": 2,
+  "Chặn cửa": 7,
+  "Đón bóng": 10,
+  "Dẫn bóng": 10,
+  "Bọc lót": 5,
+  "Khống chế": 2
+ },
+ "peakRSSKiB": 112652,
+ "node": "v26.13.1",
+ "cpuModel": "12th Gen Intel(R) Core(TM) i7-12850HX"
+}

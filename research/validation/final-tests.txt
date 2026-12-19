@@ -1,0 +1,43 @@
+✔ bad input, conflicting owners and input lag cannot authorize an action (10.5495ms)
+✔ contact clock, saturation, direction, lifetime and flat trajectory units (30.7854ms)
+✔ exact private motion equivalence on both signs and delayed poses (1239.2098ms)
+✔ response sets, parent and sibling isolation, elapsed time, finite values, consistency of handoff (1263.8262ms)
+✔ one-ply independent interval backup, local regret and complete comparisons (2360.3113ms)
+✔ world budget truncates only whole choices and recursive quotas never overrun (526.2667ms)
+✔ old and optimized one-ply rankings are identical on the panel (4503.9919ms)
+✔ a second decision is generated from its own child, never from hidden labels (1641.0909ms)
+✔ an active save remains possible without forcing the keeper to win (46.7892ms)
+✔ estimator keeps domains separate and classifies handoff, gap, repeat and phase (384.8075ms)
+✔ arbiter changes action intent while preserving steering intent (67.5318ms)
+✔ architectural actuator does not lift slot zero during a tactical handoff (330.3114ms)
+✔ control core emits a hard release only for unsafe domains (66.2125ms)
+✔ A locks only after alignment, observes power, ignores replacement and queued replay (63.4636ms)
+✔ B locks only after alignment, observes power, ignores replacement and queued replay (67.346ms)
+✔ C locks only after alignment, observes power, ignores replacement and queued replay (60.5567ms)
+✔ press without charge, handoff to support and hard shutdown own distinct contacts (66.3563ms)
+✔ late feedback during unready, no replay across gap, bounded expiry (61.3156ms)
+✔ fresh samples cannot renew a missing planner indefinitely (61.8132ms)
+✔ an echo with the wrong angle is not accepted as late feedback (67.1958ms)
+✔ a repeat does not start a kick and a rollback releases the contact (65.1321ms)
+✔ missing direction confirmation and a superseded aim never commit the original button (63.4159ms)
+✔ only previous releases adjust the next power target and the measured angle overrides requested aim (65.7418ms)
+✔ do not start a charge that cannot complete within the live budget (60.1061ms)
+✔ interception uses recorded pose end and drift while an explicit amplitude wins (69.212ms)
+✔ changing task, identity or epoch quarantines the previous plan (61.9675ms)
+✔ silent input watchdog drops actions before releasing joystick (69.7075ms)
+✔ expired precharge may keep steering but never presses a button (62.9718ms)
+✔ Lab 1 decisions are repeatable and finite (111.1933ms)
+✔ Lab 1 never rechecks an executable command into a different recipient silently (32.0516ms)
+✔ Pilot retains an intent only while its deadline remains valid (132.5791ms)
+✔ 1.1 adds braking before the boundary without changing 1.0 files (6.5163ms)
+✔ 1.1 exposes aerial contact context and teammate continuity (2.8476ms)
+✔ 1.1 adds future-state payoff without introducing non-finite values (61.2779ms)
+✔ 1.1 replay evidence was produced from the complete raw capture (7.8855ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12011.0507
