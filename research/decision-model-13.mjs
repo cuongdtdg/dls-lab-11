@@ -60,9 +60,9 @@ function terminalValue(evaluate, belief, meta) {
   }
 }
 
-function combine(immediate, future, combineValue) {
-  if (combineValue) return combineValue(immediate, future)
-  return {lower: future.lower, upper: future.upper}
+function combine(immediate, future, combineValue, context) {
+  if (!combineValue) throw new Error('explicit SMDP value composition required')
+  return combineValue(immediate, future, context)
 }
 
 // Event-based AND-OR search. OR nodes belong to the tool. Every response in
@@ -106,7 +106,7 @@ export function planAndOr(root, config = {}) {
           action, response, duration
         })
         const continuation = solve(nextBelief, depth + 1, nextTime)
-        const value = combine(immediate, continuation, combineValue)
+        const value = combine(immediate, continuation, combineValue, {action, response, duration, depth, time:nextTime})
         branches.push({response: clone(response), duration, nextBelief, ...value, continuation})
       }
       if (!branches.length) continue
@@ -181,3 +181,4 @@ export function eventPlanGoal(policy, nowTick = 0) {
     possible: policy.upper
   }
 }
+

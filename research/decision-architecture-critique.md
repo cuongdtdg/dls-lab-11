@@ -285,3 +285,7 @@ Kiến trúc cũ nên được giữ lại ở mức ý tưởng phân tầng, n
 Đây vẫn là kết luận thiết kế. Chưa có bằng chứng thực nghiệm rằng các response sets có thể khôi phục đủ chính xác từ frame DLS hiện có. Chưa có cơ sở chọn `ρ`, risk measure hoặc response policy distribution. Chưa có kết luận về tỷ lệ chuyền, sút, ghi bàn hay kết quả trận.
 
 Các bước kiểm chứng sau này cần tách riêng state reconstruction, action-conditioned response, reachable tube, value bounds và planner. Không nên hiệu chỉnh tất cả bằng một chỉ số thắng/thua duy nhất.
+
+## 14. Bổ sung về phép ghép giá trị
+
+Module `decision-model-13.mjs` không còn dùng một phép ghép mặc định cho immediate reward và continuation value. Caller bắt buộc cung cấp `combineValue`. Điều này tránh việc cộng hoặc ghi đè các vector có ngữ nghĩa khác nhau một cách ngầm định. Với một SMDP cụ thể, caller phải nêu rõ reward tích lũy, discount theo duration và cách xử lý các thành phần safety dạng ràng buộc.
