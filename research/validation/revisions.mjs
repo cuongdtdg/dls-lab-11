@@ -1,7 +1,7 @@
 import {registerHooks} from 'node:module'
 import {execFileSync} from 'node:child_process'
 import {basename} from 'node:path'
-const revisions=['ff1a3d1','29160c0','8392cde','4e0578b']
+const revisions=['ff1a3d1','29160c0','8392cde','4e0578b','fe85008','b87db3a','acb7adb']
 const own=/\/(decision-core|forward-(events|state|kick))-14\.mjs$/
 registerHooks({
  resolve(spec,ctx,next){
