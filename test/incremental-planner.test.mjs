@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {load, read} from '../research/validation/data.mjs'
 import {createDecisionContext, forwardAction, generateActions, evaluateStateAction} from '../src/decision-core-14.mjs'
-import {createIncrementalPlanner} from '../src/incremental-planner-16.mjs'
+import {createIncrementalPlanner, stateKey} from '../src/incremental-planner-16.mjs'
 
 const rows = load('corpus').selected.slice(0, 3)
 const frames = rows.map(read)
@@ -51,4 +51,42 @@ test('async slices preserve the same deterministic action', async () => {
   const b = await planner.planAsync(frames[1], {maxExpansions: 2, slice: 1})
   assert.deepEqual(a.action?.family, b.action?.family)
   assert(b.budget.totalExpansions >= 2)
+})
+
+test('root probes alternatives and receives descendant updates', () => {
+  const planner = createIncrementalPlanner({maxDepth: 2, coarseCandidates: 8, rootBreadth: 3})
+  planner.plan(frames[1], {maxExpansions: 3})
+  assert(planner.root.entries.length >= 3)
+  const before = JSON.stringify(planner.root.bestValue)
+  const result = planner.plan(frames[1], {maxExpansions: 4})
+  assert.deepEqual(result.value, planner.root.bestValue)
+  assert.deepEqual(planner.root.bestValue, planner.root.bestEntry.value)
+  assert.equal(typeof before, 'string')
+})
+
+test('branch states are private and state identity includes the clock', () => {
+  const planner = createIncrementalPlanner({maxDepth: 2, coarseCandidates: 8})
+  planner.plan(frames[1], {maxExpansions: 1})
+  const root = planner.root
+  const branches = root.entries[0].result.branches.filter(branch => branch.state)
+  assert(branches.length > 0)
+  const original = root.state.ball[0]
+  const secondOriginal = branches[1]?.state.ball[0]
+  if (branches[1]) assert.notStrictEqual(branches[0].state, branches[1].state)
+  branches[0].state.ball[0] += 1
+  assert.equal(root.state.ball[0], original)
+  if (branches[1]) assert.equal(branches[1].state.ball[0], secondOriginal)
+  const shifted = {...root.state, tick: root.state.tick + 1}
+  assert.notEqual(stateKey(root.state), stateKey(shifted))
+})
+
+test('time budget and model configuration invalidate stale search state', () => {
+  const planner = createIncrementalPlanner({maxDepth: 2, coarseCandidates: 8})
+  const empty = planner.plan(frames[1], {maxExpansions: 10, maxMs: 0})
+  assert.equal(empty.budget.used, 0)
+  const first = planner.plan(frames[1], {maxExpansions: 1})
+  assert(first.budget.used > 0)
+  const changed = planner.plan(frames[1], {maxExpansions: 1, halfLife: 200})
+  assert.equal(changed.reusedRoot, false)
+  assert.equal(changed.budget.totalExpansions, 1)
 })

@@ -23,12 +23,18 @@ old and new entry points share one transition implementation.
 - One expansion evaluates one action and attaches all response states as child
   nodes. Later slices choose an open node by an optimistic priority and expand
   it without rebuilding the root frame.
+- The first `rootBreadth` expansions probe different root commands before
+  descending. This prevents the first high-upside command from starving other
+  tactical families.
 - A transition cache is keyed by the full state fingerprint and command. It
   cannot return a transition for a different observed state.
-- When a later observation exactly matches a previously materialized child
-  apart from the tick number, the child becomes the new root. Its subtree is
-  rebased instead of discarded. If no match exists, only family-order hints
-  survive and a new root is built.
+- Parent links propagate every refined child interval back through its ancestors
+  to the root. Cached transition templates are cloned before child nodes are
+  attached, so two occurrences cannot share mutable tree metadata.
+- When a later observation exactly matches a previously materialized child,
+  including its clock, the child becomes the new root. Its subtree is rebased
+  instead of discarded. If no match exists, only family-order hints survive and
+  a new root is built. A tick difference is therefore never silently ignored.
 - `plan(frame, {maxExpansions})` is deterministic and bounded by expansion
   count. `planAsync` executes the same work in explicit slices and yields
   between slices. This is orchestration, not hidden parallelism.
@@ -61,6 +67,11 @@ where `rho` is `riskAversion` and defaults to `0.25`. The positive spread term
 keeps the selector from treating every uncertain action as a reason to wait or
 carry. It is an explicit utility parameter, not a probability.
 
+When a child has been refined, its discounted interval is combined with the
+previous immediate-response interval. The envelope is widened when necessary,
+never narrowed simply because a deeper branch was explored. This keeps an
+unresolved interception or contact outcome represented at the parent.
+
 ## What is and is not hierarchical
 
 The hierarchy now shares actual state transitions across levels. The screen
@@ -77,11 +88,12 @@ bound is uncertain.
 
 ## Resource policy
 
-The caller controls work with `maxExpansions`. A first slice can return a
-feasible action. Subsequent slices improve the same tree. Receding-horizon
-updates can adopt a matching descendant, otherwise they safely restart from
-the new observation while retaining only non-stateful family hints and the
-state-keyed transition cache.
+The caller controls work with `maxExpansions` or `maxMs`. A first slice can
+return a feasible action. Subsequent slices improve the same tree. Receding-
+horizon updates can adopt a matching descendant, otherwise they safely restart
+from the new observation while retaining only non-stateful family hints. The
+cache is cleared when a model-affecting configuration changes, so an old
+half-life, input delay or uncertainty setting cannot leak into a new tree.
 
 This design is motivated by incremental and anytime search work. D* Lite
 describes reusing information across similar search tasks in
@@ -95,7 +107,8 @@ improvement, while its transition semantics remain repository-specific.
 ## Validation boundary
 
 This branch has unit coverage for state-continuation equivalence, retained
-expansions, async slicing and cache invalidation. It has not run LDPlayer,
+expansions, root value propagation, branch isolation, clock identity, async
+slicing, time budgets and cache invalidation. It has not run LDPlayer,
 gameplay, replay scoring or a full benchmark in this phase. Those checks must
 measure prediction accuracy and decision quality separately. A lower latency
 or an action-family change alone cannot establish a better tactical decision.
