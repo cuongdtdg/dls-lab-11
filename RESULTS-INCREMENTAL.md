@@ -8,9 +8,10 @@ This report validates the planner at `acb7adb` against four fixed paths.
 - The forward-model baseline loads `decision-core-14` directly from
   `fe85008` and uses `maxDepth=1`, `maxCandidates=6` and
   `maxTransitions=32`.
-- The hierarchical baseline is the unchanged `hierarchical-planner-15` from
-  `b87db3a`, with adaptive mode, four refined candidates and a two-level deep
-  budget of 32 transitions.
+- The hierarchical baseline uses the unchanged `hierarchical-planner-15` source
+  from `b87db3a`, evaluated with the current `decision-core-14` after its
+  state-continuation refactor. It uses adaptive mode, four refined candidates
+  and a two-level deep budget of 32 transitions.
 - The incremental planner uses `maxDepth=2`, eight screened candidates,
   `rootBreadth=3`, four requested expansions and a 75 ms cap.
 

@@ -2,7 +2,7 @@
  "baseline": {
   "lab11": "src/planner.mjs decide(all=true,deep=false)",
   "forward": "fe85008 planFrame(maxDepth=1,maxCandidates=6,maxTransitions=32)",
-  "hierarchical": "b87db3a adaptivePlan(coarse=10,refine=4,deepDepth=2,deepTransitions=32)",
+  "hierarchical": "hierarchical-planner-15 source unchanged since b87db3a, evaluated with current decision-core-14 (adaptive, coarse=10, refine=4, deepDepth=2, deepTransitions=32)",
   "incremental": "acb7adb createIncrementalPlanner(maxDepth=2,coarse=8,rootBreadth=3,maxExpansions=4,maxMs=75)"
  },
  "sequences": {
@@ -22,7 +22,7 @@
    },
    "tick": 2374,
    "lab": {
-    "ms": 32.85390000000001,
+    "ms": 31.520399999999995,
     "action": [
      "Dẫn bóng",
      null,
@@ -33,19 +33,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 106.19559999999996,
+    "ms": 100.29869999999997,
     "action": "[10,\"carry\",null,null,-87,null,null,30,null,[-2681,101274]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 82.3399,
+    "ms": 83.17180000000002,
     "action": "[10,\"loftPass\",\"C\",1,-134143,9,null,null,null,[92263,-105189]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 82.68060000000003,
+    "ms": 81.8184,
     "action": "[10,\"loftPass\",\"C\",5,24081,7,null,null,null,[-158728,313016]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -74,7 +74,7 @@
    },
    "tick": 2375,
    "lab": {
-    "ms": 10.31880000000001,
+    "ms": 10.060700000000054,
     "action": [
      "Dẫn bóng",
      null,
@@ -85,19 +85,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 62.49019999999996,
+    "ms": 61.004099999999994,
     "action": "[10,\"carry\",null,null,-83,null,null,30,null,[-2551,101607]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 47.49770000000001,
+    "ms": 48.76490000000001,
     "action": "[10,\"loftPass\",\"C\",1,-130409,9,null,null,null,[94751,-95329]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.7056,
+    "ms": 81.29179999999997,
     "action": "[10,\"loftPass\",\"C\",5,23461,7,null,null,null,[-157099,316256]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -131,7 +131,7 @@
    },
    "tick": 2376,
    "lab": {
-    "ms": 7.957400000000007,
+    "ms": 9.707199999999943,
     "action": [
      "Dẫn bóng",
      null,
@@ -142,19 +142,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 60.07740000000001,
+    "ms": 57.19380000000001,
     "action": "[10,\"loftPass\",\"C\",1,-129087,9,null,null,null,[95880,-92773]]",
     "family": "loftPass",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 52.503700000000094,
+    "ms": 52.11660000000006,
     "action": "[10,\"loftPass\",\"C\",1,-129087,9,null,null,null,[95880,-92773]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 98.65059999999994,
+    "ms": 100.5426,
     "action": "[10,\"loftPass\",\"C\",5,22765,7,null,null,null,[-154897,319354]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -188,7 +188,7 @@
    },
    "tick": 2377,
    "lab": {
-    "ms": 11.254799999999932,
+    "ms": 11.546600000000012,
     "action": [
      "Dẫn bóng",
      null,
@@ -199,19 +199,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 51.3886,
+    "ms": 52.664499999999975,
     "action": "[10,\"loftPass\",\"C\",1,-123845,9,null,null,null,[98994,-79596]]",
     "family": "loftPass",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 51.928800000000024,
+    "ms": 49.05959999999993,
     "action": "[10,\"loftPass\",\"C\",1,-123845,9,null,null,null,[98994,-79596]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 92.1237000000001,
+    "ms": 90.99360000000001,
     "action": "[10,\"loftPass\",\"C\",5,22046,7,null,null,null,[-152379,322164]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -245,7 +245,7 @@
    },
    "tick": 2378,
    "lab": {
-    "ms": 6.259800000000041,
+    "ms": 7.2965999999998985,
     "action": [
      "Dẫn bóng",
      null,
@@ -256,19 +256,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 50.756200000000035,
+    "ms": 51.766099999999824,
     "action": "[10,\"loftPass\",\"C\",1,-121280,9,null,null,null,[100729,-74001]]",
     "family": "loftPass",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 46.875099999999975,
+    "ms": 46.509000000000015,
     "action": "[10,\"loftPass\",\"C\",1,-121280,9,null,null,null,[100729,-74001]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 89.2320000000002,
+    "ms": 90.80430000000001,
     "action": "[10,\"loftPass\",\"C\",5,21185,7,null,null,null,[-148731,324704]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -302,7 +302,7 @@
    },
    "tick": 2379,
    "lab": {
-    "ms": 5.8400000000001455,
+    "ms": 6.074000000000069,
     "action": [
      "Dẫn bóng",
      null,
@@ -313,19 +313,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 48.22810000000004,
+    "ms": 51.011799999999994,
     "action": "[10,\"loftPass\",\"C\",1,-119196,9,null,null,null,[102100,-69670]]",
     "family": "loftPass",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 45.68459999999982,
+    "ms": 46.38079999999991,
     "action": "[10,\"loftPass\",\"C\",1,-119196,9,null,null,null,[102100,-69670]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.50620000000004,
+    "ms": 91.20389999999998,
     "action": "[10,\"loftPass\",\"C\",5,20608,7,null,null,null,[-147129,327750]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -359,7 +359,7 @@
    },
    "tick": 5170,
    "lab": {
-    "ms": 6.480800000000045,
+    "ms": 6.410800000000108,
     "action": [
      "Dẫn bóng",
      null,
@@ -370,19 +370,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 9.67229999999995,
+    "ms": 10.198599999999942,
     "action": "[7,\"carry\",null,null,-251362,null,null,30,\"draw-marker\",[-96687,84412]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 18.598799999999983,
+    "ms": 17.355999999999995,
     "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 15.870300000000043,
+    "ms": 15.714999999999918,
     "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -411,7 +411,7 @@
    },
    "tick": 5171,
    "lab": {
-    "ms": 4.679699999999912,
+    "ms": 5.432000000000016,
     "action": [
      "Dẫn bóng",
      null,
@@ -422,19 +422,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 8.92639999999983,
+    "ms": 8.664099999999962,
     "action": "[7,\"carry\",null,null,-255704,null,null,30,\"draw-marker\",[-99232,92493]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 15.071099999999888,
+    "ms": 16.058500000000095,
     "action": "[7,\"loftPass\",\"C\",11,-128701,10,null,null,null,[508064,-302423]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 14.510700000000043,
+    "ms": 14.648000000000138,
     "action": "[7,\"loftPass\",\"C\",11,-128701,10,null,null,null,[508064,-302423]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -468,7 +468,7 @@
    },
    "tick": 5172,
    "lab": {
-    "ms": 4.41560000000004,
+    "ms": 3.6859000000001743,
     "action": [
      "Dẫn bóng",
      null,
@@ -479,19 +479,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 8.070600000000013,
+    "ms": 8.132200000000012,
     "action": "[7,\"carry\",null,null,-254721,null,null,30,\"draw-marker\",[-98764,90234]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 15.554599999999937,
+    "ms": 14.863000000000056,
     "action": "[7,\"loftPass\",\"C\",10,-128748,10,null,null,null,[497757,-295881]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 15.662599999999884,
+    "ms": 20.944999999999936,
     "action": "[7,\"loftPass\",\"C\",10,-128748,10,null,null,null,[497757,-295881]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -525,7 +525,7 @@
    },
    "tick": 5173,
    "lab": {
-    "ms": 5.6740000000002055,
+    "ms": 5.97160000000008,
     "action": [
      "Dẫn bóng",
      null,
@@ -536,19 +536,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 6.244500000000016,
+    "ms": 6.481299999999919,
     "action": "[7,\"carry\",null,null,-253741,null,null,30,\"draw-marker\",[-98267,87989]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 24.36740000000009,
+    "ms": 19.65729999999985,
     "action": "[7,\"loftPass\",\"C\",12,131506,9,null,null,null,[-541475,-382341]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 16.628099999999904,
+    "ms": 16.893699999999853,
     "action": "[7,\"loftPass\",\"C\",12,131506,9,null,null,null,[-541475,-382341]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -582,7 +582,7 @@
    },
    "tick": 5174,
    "lab": {
-    "ms": 5.804699999999912,
+    "ms": 6.548100000000204,
     "action": [
      "Dẫn bóng",
      null,
@@ -593,19 +593,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 12.254999999999882,
+    "ms": 12.885700000000043,
     "action": "[7,\"carry\",null,null,-252797,null,null,30,\"draw-marker\",[-97758,85824]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 15.768100000000004,
+    "ms": 15.434799999999996,
     "action": "[7,\"loftPass\",\"C\",8,144344,9,null,null,null,[-271158,-279694]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 15.452800000000025,
+    "ms": 15.147100000000137,
     "action": "[7,\"loftPass\",\"C\",8,144344,9,null,null,null,[-271158,-279694]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -639,7 +639,7 @@
    },
    "tick": 5175,
    "lab": {
-    "ms": 3.7457999999999174,
+    "ms": 3.899900000000116,
     "action": [
      "Dẫn bóng",
      null,
@@ -650,19 +650,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 7.981800000000021,
+    "ms": 7.991700000000037,
     "action": "[7,\"carry\",null,null,-251950,null,null,30,\"draw-marker\",[-97267,83875]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 15.8128999999999,
+    "ms": 15.614199999999983,
     "action": "[7,\"loftPass\",\"C\",8,-144932,10,null,null,null,[279214,-298250]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 15.825000000000045,
+    "ms": 16.373199999999997,
     "action": "[7,\"loftPass\",\"C\",8,-144932,10,null,null,null,[279214,-298250]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -696,7 +696,7 @@
    },
    "tick": 26165,
    "lab": {
-    "ms": 9.903800000000047,
+    "ms": 10.093700000000126,
     "action": [
      "Chọc khe",
      "B",
@@ -707,32 +707,32 @@
     "family": "Chọc khe"
    },
    "forward": {
-    "ms": 56.47779999999989,
+    "ms": 53.849100000000135,
     "action": "[7,\"carry\",null,null,-164836,null,null,30,\"draw-marker\",[245903,-45828]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 60.67689999999993,
+    "ms": 56.1259,
     "action": "[7,\"loftPass\",\"C\",12,-51285,3,null,null,null,[723720,505694]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 94.60339999999997,
+    "ms": 91.49660000000017,
     "action": "[7,\"loftPass\",\"C\",16,-134213,8,null,null,null,[962120,-718427]]",
     "family": "loftPass",
     "tier": "incremental",
     "reusedRoot": false,
-    "used": 3,
+    "used": 4,
     "open": 13,
     "interval": {
-     "lower": 0,
+     "lower": -0.02016091653339257,
      "upper": 0.03535968817145461
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 3
+    "cache": 4
    },
    "stability": null
   },
@@ -748,7 +748,7 @@
    },
    "tick": 26166,
    "lab": {
-    "ms": 4.961499999999887,
+    "ms": 4.569300000000112,
     "action": [
      "Chọc khe",
      "B",
@@ -759,19 +759,19 @@
     "family": "Chọc khe"
    },
    "forward": {
-    "ms": 45.52190000000019,
+    "ms": 42.37980000000016,
     "action": "[7,\"carry\",null,null,-164878,null,null,30,\"draw-marker\",[245030,-45922]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 45.407700000000204,
+    "ms": 43.55500000000029,
     "action": "[7,\"groundPass\",\"B\",14,36808,2,null,null,null,[-251062,614564]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 108.5605999999998,
+    "ms": 104.26749999999993,
     "action": "[7,\"loftPass\",\"C\",16,-134171,8,null,null,null,[964655,-722323]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -784,7 +784,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 7
+    "cache": 8
    },
    "stability": {
     "labSame": false,
@@ -805,7 +805,7 @@
    },
    "tick": 26167,
    "lab": {
-    "ms": 5.775000000000091,
+    "ms": 5.075399999999718,
     "action": [
      "Chọc khe",
      "B",
@@ -816,19 +816,19 @@
     "family": "Chọc khe"
    },
    "forward": {
-    "ms": 42.57860000000028,
+    "ms": 42.79430000000002,
     "action": "[7,\"carry\",null,null,-165227,null,null,30,\"draw-marker\",[243470,-46242]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 45.53590000000031,
+    "ms": 44.675300000000334,
     "action": "[7,\"loftPass\",\"C\",12,-51946,3,null,null,null,[730279,503456]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 101.23869999999988,
+    "ms": 98.28250000000025,
     "action": "[7,\"loftPass\",\"C\",16,-134288,8,null,null,null,[963031,-727213]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -841,7 +841,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 11
+    "cache": 12
    },
    "stability": {
     "labSame": false,
@@ -862,7 +862,7 @@
    },
    "tick": 26168,
    "lab": {
-    "ms": 4.823900000000322,
+    "ms": 4.587799999999788,
     "action": [
      "Chọc khe",
      "B",
@@ -873,19 +873,19 @@
     "family": "Chọc khe"
    },
    "forward": {
-    "ms": 39.63670000000002,
+    "ms": 39.210199999999986,
     "action": "[7,\"carry\",null,null,-165725,null,null,30,\"draw-marker\",[241640,-46613]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 45.125800000000254,
+    "ms": 47.16329999999971,
     "action": "[7,\"loftPass\",\"C\",14,-103243,4,null,null,null,[1007376,-140015]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 80.30580000000009,
+    "ms": 78.97760000000017,
     "action": "[7,\"loftPass\",\"C\",17,-135101,8,null,null,null,[962832,-753444]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -898,7 +898,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 15
+    "cache": 16
    },
    "stability": {
     "labSame": false,
@@ -919,7 +919,7 @@
    },
    "tick": 26169,
    "lab": {
-    "ms": 4.554299999999785,
+    "ms": 4.14240000000018,
     "action": [
      "Chọc khe",
      "B",
@@ -930,19 +930,19 @@
     "family": "Chọc khe"
    },
    "forward": {
-    "ms": 40.491399999999885,
+    "ms": 40.59720000000016,
     "action": "[7,\"carry\",null,null,173750,null,null,30,null,[199118,-49762]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 46.11380000000008,
+    "ms": 51.94240000000036,
     "action": "[7,\"loftPass\",\"C\",12,-52412,3,null,null,null,[734733,500200]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 75.25790000000006,
+    "ms": 74.39000000000033,
     "action": "[7,\"loftPass\",\"C\",17,-134393,8,null,null,null,[983145,-753555]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -955,7 +955,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 19
+    "cache": 20
    },
    "stability": {
     "labSame": false,
@@ -976,7 +976,7 @@
    },
    "tick": 26170,
    "lab": {
-    "ms": 4.237300000000232,
+    "ms": 4.819500000000062,
     "action": [
      "Chuyền sệt",
      "B",
@@ -987,19 +987,19 @@
     "family": "Chuyền sệt"
    },
    "forward": {
-    "ms": 50.54250000000002,
+    "ms": 43.02430000000004,
     "action": "[7,\"carry\",null,null,173769,null,null,30,null,[198474,-49966]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 48.23349999999982,
+    "ms": 47.32409999999982,
     "action": "[7,\"loftPass\",\"C\",11,39365,2,null,null,null,[-284911,608719]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 73.93740000000025,
+    "ms": 73.86059999999998,
     "action": "[7,\"loftPass\",\"C\",3,77019,9,null,null,null,[-24019,110443]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1012,7 +1012,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 23
+    "cache": 24
    },
    "stability": {
     "labSame": false,
@@ -1033,7 +1033,7 @@
    },
    "tick": 1098,
    "lab": {
-    "ms": 12.699299999999766,
+    "ms": 12.167699999999968,
     "action": [
      "Dẫn bóng",
      null,
@@ -1044,19 +1044,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 66.80789999999979,
+    "ms": 68.76919999999973,
     "action": "[9,\"carry\",null,null,-4741,null,null,30,\"draw-marker\",[-575468,1305255]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 70.46129999999994,
+    "ms": 70.76860000000033,
     "action": "[9,\"groundPass\",\"B\",3,-10383,6,null,null,null,[-510284,1371519]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 105.6545000000001,
+    "ms": 106.89620000000014,
     "action": "[9,\"loftPass\",\"C\",22,-134391,10,null,null,null,[477228,-26888]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1085,7 +1085,7 @@
    },
    "tick": 1099,
    "lab": {
-    "ms": 6.4628999999999905,
+    "ms": 6.496200000000044,
     "action": [
      "Dẫn bóng",
      null,
@@ -1096,19 +1096,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 49.78600000000006,
+    "ms": 48.740499999999884,
     "action": "[9,\"carry\",null,null,-4911,null,null,30,\"draw-marker\",[-574281,1300674]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 64.73329999999987,
+    "ms": 63.03139999999985,
     "action": "[9,\"groundPass\",\"B\",22,-116127,7,null,null,null,[231464,591275]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 92.3398000000002,
+    "ms": 93.83759999999984,
     "action": "[9,\"loftPass\",\"C\",17,-173608,5,null,null,null,[-430545,-115485]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1142,7 +1142,7 @@
    },
    "tick": 1100,
    "lab": {
-    "ms": 6.424199999999928,
+    "ms": 7.018799999999828,
     "action": [
      "Dẫn bóng",
      null,
@@ -1153,19 +1153,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 50.81970000000001,
+    "ms": 49.77109999999993,
     "action": "[9,\"carry\",null,null,-169109,null,null,30,null,[-560358,1044492]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 66.42070000000012,
+    "ms": 65.00700000000006,
     "action": "[9,\"groundPass\",\"B\",22,-116150,7,null,null,null,[231200,587221]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 100.08260000000018,
+    "ms": 96.02120000000014,
     "action": "[9,\"loftPass\",\"C\",17,-173640,5,null,null,null,[-430461,-119735]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1199,7 +1199,7 @@
    },
    "tick": 1101,
    "lab": {
-    "ms": 5.482199999999921,
+    "ms": 5.345899999999801,
     "action": [
      "Dẫn bóng",
      null,
@@ -1210,19 +1210,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 51.63909999999987,
+    "ms": 49.365499999999884,
     "action": "[9,\"carry\",null,null,-169105,null,null,30,null,[-559687,1040116]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 68.45170000000007,
+    "ms": 67.36590000000024,
     "action": "[9,\"loftPass\",\"C\",14,-114343,7,null,null,null,[271705,626123]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 96.93309999999974,
+    "ms": 96.70290000000023,
     "action": "[9,\"loftPass\",\"C\",17,-173652,5,null,null,null,[-429964,-123499]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1256,7 +1256,7 @@
    },
    "tick": 1102,
    "lab": {
-    "ms": 5.652600000000348,
+    "ms": 5.404899999999998,
     "action": [
      "Dẫn bóng",
      null,
@@ -1267,19 +1267,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 49.90099999999984,
+    "ms": 56.178100000000086,
     "action": "[9,\"carry\",null,null,-169102,null,null,30,null,[-559038,1035737]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 66.09079999999994,
+    "ms": 68.7157000000002,
     "action": "[9,\"groundPass\",\"B\",29,-173086,5,null,null,null,[-414885,-123431]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 93.52139999999963,
+    "ms": 91.6900999999998,
     "action": "[9,\"loftPass\",\"C\",21,-152351,10,null,null,null,[61458,-200010]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1313,7 +1313,7 @@
    },
    "tick": 1103,
    "lab": {
-    "ms": 11.138500000000022,
+    "ms": 5.352499999999964,
     "action": [
      "Dẫn bóng",
      null,
@@ -1324,19 +1324,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 52.02399999999943,
+    "ms": 50.68489999999974,
     "action": "[9,\"carry\",null,null,-169101,null,null,30,null,[-558241,1031450]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 63.589500000000044,
+    "ms": 62.693600000000515,
     "action": "[9,\"groundPass\",\"B\",3,-10321,6,null,null,null,[-504923,1357014]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 87.3715000000002,
+    "ms": 85.7451000000001,
     "action": "[9,\"loftPass\",\"C\",17,-173520,5,null,null,null,[-426250,-127844]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1370,7 +1370,7 @@
    },
    "tick": 17317,
    "lab": {
-    "ms": 6.816899999999805,
+    "ms": 5.954399999999623,
     "action": [
      "Chuyền sệt",
      "B",
@@ -1381,19 +1381,19 @@
     "family": "Chuyền sệt"
    },
    "forward": {
-    "ms": 58.77469999999994,
+    "ms": 56.30059999999958,
     "action": "[1,\"carry\",null,null,101063,null,null,30,\"draw-marker\",[1027168,-1021391]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 56.62989999999991,
+    "ms": 55.21270000000004,
     "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 92.71379999999954,
+    "ms": 89.86070000000018,
     "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
     "family": "groundPass",
     "tier": "incremental",
@@ -1422,7 +1422,7 @@
    },
    "tick": 17318,
    "lab": {
-    "ms": 7.810899999999492,
+    "ms": 5.956299999999828,
     "action": [
      "Chuyền sệt",
      "B",
@@ -1433,19 +1433,19 @@
     "family": "Chuyền sệt"
    },
    "forward": {
-    "ms": 54.849999999999454,
+    "ms": 51.744699999999284,
     "action": "[1,\"carry\",null,null,101828,null,null,30,\"draw-marker\",[1027535,-1021763]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 50.075699999999415,
+    "ms": 48.953700000000026,
     "action": "[1,\"groundPass\",\"B\",29,33813,9,null,null,null,[431696,129301]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 82.0007999999998,
+    "ms": 81.54500000000007,
     "action": "[1,\"groundPass\",\"B\",29,33813,9,null,null,null,[431696,129301]]",
     "family": "groundPass",
     "tier": "incremental",
@@ -1479,7 +1479,7 @@
    },
    "tick": 17319,
    "lab": {
-    "ms": 0.5167000000001281,
+    "ms": 0.4834000000000742,
     "action": [
      "Đang chuẩn bị",
      null,
@@ -1490,19 +1490,19 @@
     "family": "Đang chuẩn bị"
    },
    "forward": {
-    "ms": 13.898699999999735,
+    "ms": 17.09100000000035,
     "action": "[1,\"queued\",\"B\",1,65742,null,null,null,null,null]",
     "family": "queued",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 16.36319999999978,
+    "ms": 16.151299999999537,
     "action": "[1,\"queued\",\"B\",1,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 51.21590000000015,
+    "ms": 50.36269999999968,
     "action": "[1,\"queued\",\"B\",1,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "incremental",
@@ -1536,7 +1536,7 @@
    },
    "tick": 17320,
    "lab": {
-    "ms": 0.41229999999995925,
+    "ms": 0.407999999999447,
     "action": [
      "Đang chuẩn bị",
      null,
@@ -1547,19 +1547,19 @@
     "family": "Đang chuẩn bị"
    },
    "forward": {
-    "ms": 12.793899999999667,
+    "ms": 12.51260000000002,
     "action": "[1,\"queued\",\"B\",2,65742,null,null,null,null,null]",
     "family": "queued",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 14.676300000000083,
+    "ms": 14.436699999999291,
     "action": "[1,\"queued\",\"B\",2,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 93.01460000000043,
+    "ms": 92.88299999999981,
     "action": "[1,\"queued\",\"B\",2,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "incremental",
@@ -1593,7 +1593,7 @@
    },
    "tick": 17321,
    "lab": {
-    "ms": 0.40269999999964057,
+    "ms": 0.3746000000001004,
     "action": [
      "Đang chuẩn bị",
      null,
@@ -1604,19 +1604,19 @@
     "family": "Đang chuẩn bị"
    },
    "forward": {
-    "ms": 12.74369999999999,
+    "ms": 12.29569999999967,
     "action": "[1,\"queued\",\"B\",3,65742,null,null,null,null,null]",
     "family": "queued",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 13.898599999999533,
+    "ms": 14.03060000000005,
     "action": "[1,\"queued\",\"B\",3,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 97.23239999999987,
+    "ms": 93.4318000000003,
     "action": "[1,\"queued\",\"B\",3,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "incremental",
@@ -1650,7 +1650,7 @@
    },
    "tick": 17322,
    "lab": {
-    "ms": 0.3896000000004278,
+    "ms": 0.4195999999992637,
     "action": [
      "Đang chuẩn bị",
      null,
@@ -1661,19 +1661,19 @@
     "family": "Đang chuẩn bị"
    },
    "forward": {
-    "ms": 13.0587000000005,
+    "ms": 13.064400000000205,
     "action": "[1,\"queued\",\"B\",4,65742,null,null,null,null,null]",
     "family": "queued",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 15.590100000000348,
+    "ms": 15.087300000000141,
     "action": "[1,\"queued\",\"B\",4,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 51.138200000000325,
+    "ms": 48.46379999999954,
     "action": "[1,\"queued\",\"B\",4,65742,null,null,null,null,null]",
     "family": "queued",
     "tier": "incremental",
@@ -1707,7 +1707,7 @@
    },
    "tick": 7833,
    "lab": {
-    "ms": 5.999500000000808,
+    "ms": 5.565200000000004,
     "action": [
      "Dẫn bóng",
      null,
@@ -1718,19 +1718,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 42.6207000000004,
+    "ms": 41.27350000000024,
     "action": "[18,\"carry\",null,null,-677,null,null,30,\"draw-marker\",[306347,591457]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 47.43299999999999,
+    "ms": 46.721700000000055,
     "action": "[18,\"groundPass\",\"B\",3,-30053,14,null,null,null,[394235,690027]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 64.82229999999981,
+    "ms": 69.18029999999999,
     "action": "[18,\"loftPass\",\"C\",16,-163320,21,null,null,null,[532631,-528159]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1759,7 +1759,7 @@
    },
    "tick": 7834,
    "lab": {
-    "ms": 9.25420000000031,
+    "ms": 4.3121000000001,
     "action": [
      "Dẫn bóng",
      null,
@@ -1770,19 +1770,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 49.50659999999971,
+    "ms": 47.31009999999969,
     "action": "[18,\"carry\",null,null,-248,null,null,30,\"draw-marker\",[304096,590937]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 51.01629999999932,
+    "ms": 47.303499999999985,
     "action": "[18,\"groundPass\",\"B\",3,-31392,14,null,null,null,[404004,693577]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 101.59589999999935,
+    "ms": 100.11389999999938,
     "action": "[18,\"loftPass\",\"C\",4,-65133,15,null,null,null,[513030,577881]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1816,7 +1816,7 @@
    },
    "tick": 7835,
    "lab": {
-    "ms": 4.49120000000039,
+    "ms": 4.555199999999786,
     "action": [
      "Dẫn bóng",
      null,
@@ -1827,19 +1827,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 51.496900000000096,
+    "ms": 51.94200000000001,
     "action": "[18,\"carry\",null,null,476,null,null,30,\"draw-marker\",[301202,590408]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 49.02809999999954,
+    "ms": 48.52379999999994,
     "action": "[18,\"groundPass\",\"B\",3,-32831,14,null,null,null,[416446,699710]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 104.23549999999977,
+    "ms": 104.7516999999998,
     "action": "[18,\"loftPass\",\"C\",4,-65448,15,null,null,null,[516581,575890]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1873,7 +1873,7 @@
    },
    "tick": 7836,
    "lab": {
-    "ms": 4.1229000000003,
+    "ms": 3.963999999999942,
     "action": [
      "Dẫn bóng",
      null,
@@ -1884,19 +1884,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 52.21180000000004,
+    "ms": 52.342499999999745,
     "action": "[18,\"carry\",null,null,1024,null,null,30,\"draw-marker\",[298759,589748]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 50.17610000000059,
+    "ms": 51.78560000000016,
     "action": "[18,\"groundPass\",\"B\",3,-32994,14,null,null,null,[420507,703002]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.78510000000006,
+    "ms": 84.77369999999974,
     "action": "[18,\"loftPass\",\"C\",4,-36984,14,null,null,null,[455300,717364]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1930,7 +1930,7 @@
    },
    "tick": 7837,
    "lab": {
-    "ms": 4.206699999999728,
+    "ms": 4.032500000000255,
     "action": [
      "Dẫn bóng",
      null,
@@ -1941,19 +1941,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 49.71990000000005,
+    "ms": 49.35660000000007,
     "action": "[18,\"carry\",null,null,172708,null,null,30,null,[284960,359235]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 48.47929999999997,
+    "ms": 46.32079999999951,
     "action": "[18,\"loftPass\",\"C\",4,-36987,14,null,null,null,[456629,717573]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 78.17259999999987,
+    "ms": 75.70839999999953,
     "action": "[18,\"loftPass\",\"C\",4,-36987,14,null,null,null,[456629,717573]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -1987,7 +1987,7 @@
    },
    "tick": 7838,
    "lab": {
-    "ms": 4.653800000000047,
+    "ms": 4.077199999999721,
     "action": [
      "Dẫn bóng",
      null,
@@ -1998,19 +1998,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 48.4340000000002,
+    "ms": 47.90769999999975,
     "action": "[18,\"carry\",null,null,172735,null,null,30,null,[283793,358462]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 48.378200000000106,
+    "ms": 47.35699999999997,
     "action": "[18,\"groundPass\",\"B\",3,-34603,14,null,null,null,[436182,709021]]",
     "family": "groundPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.92050000000017,
+    "ms": 92.85429999999997,
     "action": "[18,\"loftPass\",\"C\",4,-66242,15,null,null,null,[527279,569889]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2044,7 +2044,7 @@
    },
    "tick": 3998,
    "lab": {
-    "ms": 11.955800000000636,
+    "ms": 16.84179999999924,
     "action": [
      "Dẫn bóng",
      null,
@@ -2055,19 +2055,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 54.27610000000004,
+    "ms": 61.06930000000011,
     "action": "[20,\"carry\",null,null,-231743,null,null,30,\"draw-marker\",[-261186,-750512]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 65.02849999999944,
+    "ms": 77.53620000000046,
     "action": "[20,\"shot\",\"A\",16,-176625,null,null,null,null,[-98304,-1867776]]",
     "family": "shot",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.03639999999996,
+    "ms": 93.96659999999974,
     "action": "[20,\"loftPass\",\"C\",10,-138745,19,null,null,null,[260352,-1231129]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2096,7 +2096,7 @@
    },
    "tick": 3999,
    "lab": {
-    "ms": 10.568299999999908,
+    "ms": 12.11409999999978,
     "action": [
      "Dẫn bóng",
      null,
@@ -2107,19 +2107,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 62.167999999999665,
+    "ms": 68.3760999999995,
     "action": "[20,\"shot\",\"A\",14,-171500,null,null,null,null,[7338,-1867776]]",
     "family": "shot",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 64.89189999999962,
+    "ms": 61.589500000000044,
     "action": "[20,\"shot\",\"A\",18,-176605,null,null,null,null,[-98304,-1867776]]",
     "family": "shot",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 99.95469999999932,
+    "ms": 95.47599999999966,
     "action": "[20,\"loftPass\",\"C\",10,-138948,19,null,null,null,[257142,-1235901]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2153,7 +2153,7 @@
    },
    "tick": 4000,
    "lab": {
-    "ms": 11.205399999999827,
+    "ms": 11.46140000000014,
     "action": [
      "Dẫn bóng",
      null,
@@ -2164,19 +2164,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 57.96059999999943,
+    "ms": 57.13670000000002,
     "action": "[20,\"carry\",null,null,-234110,null,null,30,\"draw-marker\",[-260123,-750160]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 66.20420000000013,
+    "ms": 62.85810000000038,
     "action": "[20,\"shot\",\"A\",16,-176584,null,null,null,null,[-98304,-1867776]]",
     "family": "shot",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 96.89900000000034,
+    "ms": 94.1876000000002,
     "action": "[20,\"loftPass\",\"C\",11,-42924,14,null,null,null,[304516,-265500]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2210,7 +2210,7 @@
    },
    "tick": 4001,
    "lab": {
-    "ms": 7.876699999999801,
+    "ms": 8.082600000000639,
     "action": [
      "Dẫn bóng",
      null,
@@ -2221,19 +2221,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 54.76759999999922,
+    "ms": 55.637299999999414,
     "action": "[20,\"carry\",null,null,-235437,null,null,30,\"draw-marker\",[-259880,-749682]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 70.85099999999966,
+    "ms": 66.72260000000006,
     "action": "[20,\"loftPass\",\"C\",2,-147428,15,null,null,null,[-60610,-915422]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 96.44400000000041,
+    "ms": 93.32229999999981,
     "action": "[20,\"loftPass\",\"C\",11,-42736,14,null,null,null,[304961,-265038]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2267,7 +2267,7 @@
    },
    "tick": 4002,
    "lab": {
-    "ms": 7.8753999999999,
+    "ms": 8.554299999999785,
     "action": [
      "Dẫn bóng",
      null,
@@ -2278,19 +2278,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 57.95190000000002,
+    "ms": 54.357199999999466,
     "action": "[20,\"shot\",\"A\",13,-171312,null,null,null,null,[9068,-1867776]]",
     "family": "shot",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 64.9322000000002,
+    "ms": 64.86789999999928,
     "action": "[20,\"shot\",\"A\",18,-176544,null,null,null,null,[-98304,-1867776]]",
     "family": "shot",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 98.27190000000064,
+    "ms": 92.76140000000032,
     "action": "[20,\"loftPass\",\"C\",11,-41908,14,null,null,null,[297505,-256712]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2324,7 +2324,7 @@
    },
    "tick": 4003,
    "lab": {
-    "ms": 8.115499999999884,
+    "ms": 8.230500000000575,
     "action": [
      "Dẫn bóng",
      null,
@@ -2335,19 +2335,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 47.2496000000001,
+    "ms": 45.58880000000045,
     "action": "[20,\"carry\",null,null,-236523,null,null,30,\"draw-marker\",[-259138,-751266]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 59.74990000000071,
+    "ms": 56.467500000000655,
     "action": "[20,\"shot\",\"A\",15,-176523,null,null,null,null,[-98304,-1867776]]",
     "family": "shot",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 79.91260000000057,
+    "ms": 88.05349999999999,
     "action": "[20,\"loftPass\",\"C\",2,-147445,15,null,null,null,[-62599,-924011]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2381,7 +2381,7 @@
    },
    "tick": 8099,
    "lab": {
-    "ms": 4.689499999999498,
+    "ms": 5.536699999999655,
     "action": [
      "Dẫn bóng",
      null,
@@ -2392,19 +2392,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 57.29569999999967,
+    "ms": 63.4992000000002,
     "action": "[16,\"carry\",null,null,11787,null,null,30,\"draw-marker\",[-640831,289939]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 56.35940000000028,
+    "ms": 57.78390000000036,
     "action": "[16,\"loftPass\",\"C\",10,-57055,14,null,null,null,[-171881,430116]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 76.42759999999998,
+    "ms": 86.21100000000024,
     "action": "[16,\"loftPass\",\"C\",8,-98657,18,null,null,null,[-122635,35864]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2433,7 +2433,7 @@
    },
    "tick": 8100,
    "lab": {
-    "ms": 4.903199999999742,
+    "ms": 5.319800000000214,
     "action": [
      "Dẫn bóng",
      null,
@@ -2444,19 +2444,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 57.084100000000035,
+    "ms": 56.7496000000001,
     "action": "[16,\"carry\",null,null,12380,null,null,30,\"draw-marker\",[-642453,287566]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 68.5601999999999,
+    "ms": 60.67039999999997,
     "action": "[16,\"loftPass\",\"C\",7,25296,13,null,null,null,[-832649,487089]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 89.16579999999976,
+    "ms": 87.11530000000039,
     "action": "[16,\"loftPass\",\"C\",3,144578,20,null,null,null,[-770865,-47755]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2490,7 +2490,7 @@
    },
    "tick": 8101,
    "lab": {
-    "ms": 5.115700000000288,
+    "ms": 4.982600000000275,
     "action": [
      "Dẫn bóng",
      null,
@@ -2501,19 +2501,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 62.17860000000019,
+    "ms": 59.6871000000001,
     "action": "[16,\"carry\",null,null,12898,null,null,30,\"draw-marker\",[-643973,285247]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 64.45149999999921,
+    "ms": 64.30500000000029,
     "action": "[16,\"loftPass\",\"C\",22,-70324,15,null,null,null,[672773,559046]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 84.44210000000021,
+    "ms": 84.1922999999997,
     "action": "[16,\"loftPass\",\"C\",11,-109129,18,null,null,null,[-47272,-110068]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2547,7 +2547,7 @@
    },
    "tick": 8102,
    "lab": {
-    "ms": 4.724300000001676,
+    "ms": 5.149999999999636,
     "action": [
      "Dẫn bóng",
      null,
@@ -2558,19 +2558,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 51.50840000000062,
+    "ms": 49.84679999999935,
     "action": "[16,\"carry\",null,null,-163117,null,null,30,null,[-584740,58868]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 50.61119999999937,
+    "ms": 50.173399999999674,
     "action": "[16,\"loftPass\",\"C\",9,-47953,14,null,null,null,[-195342,435979]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 73.73869999999988,
+    "ms": 74.70120000000134,
     "action": "[16,\"loftPass\",\"C\",7,-96863,18,null,null,null,[-113806,25695]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2604,7 +2604,7 @@
    },
    "tick": 8103,
    "lab": {
-    "ms": 4.159200000000055,
+    "ms": 4.502200000000812,
     "action": [
      "Dẫn bóng",
      null,
@@ -2615,19 +2615,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 50.82289999999921,
+    "ms": 52.418799999999464,
     "action": "[16,\"carry\",null,null,-163093,null,null,30,null,[-584984,56775]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 49.410400000000664,
+    "ms": 50.013199999999415,
     "action": "[16,\"loftPass\",\"C\",9,-47793,14,null,null,null,[-189660,434175]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 67.59300000000076,
+    "ms": 69.24139999999898,
     "action": "[16,\"loftPass\",\"C\",3,131139,20,null,null,null,[-764201,-59388]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2661,7 +2661,7 @@
    },
    "tick": 8104,
    "lab": {
-    "ms": 4.545700000000579,
+    "ms": 4.63130000000092,
     "action": [
      "Dẫn bóng",
      null,
@@ -2672,19 +2672,19 @@
     "family": "Dẫn bóng"
    },
    "forward": {
-    "ms": 50.0593000000008,
+    "ms": 51.25630000000092,
     "action": "[16,\"carry\",null,null,-163072,null,null,30,null,[-585123,54679]]",
     "family": "carry",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 51.89300000000003,
+    "ms": 52.162899999999354,
     "action": "[16,\"loftPass\",\"C\",9,-47881,14,null,null,null,[-184733,432540]]",
     "family": "loftPass",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 70.22650000000067,
+    "ms": 70.7443000000003,
     "action": "[16,\"loftPass\",\"C\",9,-106301,18,null,null,null,[-79028,-74202]]",
     "family": "loftPass",
     "tier": "incremental",
@@ -2718,7 +2718,7 @@
    },
    "tick": 2556,
    "lab": {
-    "ms": 2.2955000000001746,
+    "ms": 2.219999999999345,
     "action": [
      "Bọc lót",
      null,
@@ -2729,19 +2729,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 97.56660000000011,
+    "ms": 94.10739999999896,
     "action": "[8,\"press\",null,null,-77242,null,30,30,\"close\",[-277276,798505]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 57.15899999999965,
+    "ms": 56.11670000000049,
     "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 100.15480000000025,
+    "ms": 102.5580000000009,
     "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
     "family": "cover",
     "tier": "incremental",
@@ -2770,7 +2770,7 @@
    },
    "tick": 2557,
    "lab": {
-    "ms": 1.5528999999987718,
+    "ms": 2.208099999999831,
     "action": [
      "Bọc lót",
      null,
@@ -2781,19 +2781,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 118.85949999999866,
+    "ms": 115.46659999999974,
     "action": "[8,\"press\",null,null,-77773,null,30,30,\"close\",[-277753,796335]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 73.63529999999992,
+    "ms": 67.63600000000042,
     "action": "[8,\"cover\",null,null,97387,null,30,30,\"cover-with-helper\",[-1000784,667218]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 89.85260000000017,
+    "ms": 88.23809999999867,
     "action": "[8,\"cover\",null,null,97387,null,30,30,\"cover-with-helper\",[-1000784,667218]]",
     "family": "cover",
     "tier": "incremental",
@@ -2827,7 +2827,7 @@
    },
    "tick": 2558,
    "lab": {
-    "ms": 1.2172999999984313,
+    "ms": 1.1702000000004773,
     "action": [
      "Bọc lót",
      null,
@@ -2838,19 +2838,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 83.8760999999995,
+    "ms": 84.55749999999898,
     "action": "[8,\"cover\",null,null,-94912,null,30,30,\"goal-side\",[-265747,674638]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 51.63979999999901,
+    "ms": 52.42360000000008,
     "action": "[8,\"cover\",null,null,98087,null,30,30,\"cover-with-helper\",[-1001421,665183]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 84.99960000000101,
+    "ms": 84.83120000000054,
     "action": "[8,\"cover\",null,null,98087,null,30,30,\"cover-with-helper\",[-1001421,665183]]",
     "family": "cover",
     "tier": "incremental",
@@ -2884,7 +2884,7 @@
    },
    "tick": 2559,
    "lab": {
-    "ms": 1.551900000000387,
+    "ms": 1.4887999999991735,
     "action": [
      "Bọc lót",
      null,
@@ -2895,19 +2895,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 22.50540000000001,
+    "ms": 23.611300000000483,
     "action": "[8,\"press\",null,null,-76997,null,30,30,\"close\",[-271498,807201]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 22.11080000000038,
+    "ms": 23.98739999999998,
     "action": "[8,\"cover\",null,null,134732,null,30,30,\"cover-with-helper\",[-1203970,194682]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 67.94709999999941,
+    "ms": 73.81800000000112,
     "action": "[8,\"cover\",null,null,134732,null,30,30,\"cover-with-helper\",[-1203970,194682]]",
     "family": "cover",
     "tier": "incremental",
@@ -2941,7 +2941,7 @@
    },
    "tick": 2560,
    "lab": {
-    "ms": 1.1771000000007916,
+    "ms": 1.236399999999776,
     "action": [
      "Bọc lót",
      null,
@@ -2952,19 +2952,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 24.833300000000236,
+    "ms": 24.123499999999694,
     "action": "[8,\"press\",null,null,-77381,null,30,30,\"close\",[-272946,805690]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 31.743600000001607,
+    "ms": 25.4403999999995,
     "action": "[8,\"cover\",null,null,96591,null,30,30,\"cover-with-helper\",[-1067759,669797]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 80.29130000000077,
+    "ms": 81.85390000000007,
     "action": "[8,\"cover\",null,null,96591,null,30,30,\"cover-with-helper\",[-1067759,669797]]",
     "family": "cover",
     "tier": "incremental",
@@ -2998,7 +2998,7 @@
    },
    "tick": 2561,
    "lab": {
-    "ms": 1.3415999999997439,
+    "ms": 1.2255999999997584,
     "action": [
      "Bọc lót",
      null,
@@ -3009,19 +3009,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 24.703199999999924,
+    "ms": 23.285900000000765,
     "action": "[8,\"press\",null,null,-77772,null,30,30,\"close\",[-274344,804069]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 23.785399999998845,
+    "ms": 25.5632999999998,
     "action": "[8,\"cover\",null,null,135745,null,30,30,\"cover-with-helper\",[-1190825,190247]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 74.15459999999985,
+    "ms": 86.96959999999854,
     "action": "[8,\"cover\",null,null,135745,null,30,30,\"cover-with-helper\",[-1190825,190247]]",
     "family": "cover",
     "tier": "incremental",
@@ -3055,7 +3055,7 @@
    },
    "tick": 15288,
    "lab": {
-    "ms": 2.228800000000774,
+    "ms": 1.7818999999999505,
     "action": [
      "Bọc lót",
      null,
@@ -3066,19 +3066,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 80.22770000000128,
+    "ms": 81.74569999999949,
     "action": "[14,\"press\",null,null,-41338,null,30,30,\"close\",[428292,499470]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 49.42569999999978,
+    "ms": 49.178099999999176,
     "action": "[14,\"cover\",null,null,-15699,null,30,30,\"cover-with-helper\",[368844,1006376]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 89.29399999999987,
+    "ms": 87.79980000000069,
     "action": "[14,\"cover\",null,null,-15699,null,30,30,\"mark-run\",[368844,1006376]]",
     "family": "cover",
     "tier": "incremental",
@@ -3107,7 +3107,7 @@
    },
    "tick": 15289,
    "lab": {
-    "ms": 1.627200000000812,
+    "ms": 1.5850000000009459,
     "action": [
      "Bọc lót",
      null,
@@ -3118,19 +3118,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 79.30999999999949,
+    "ms": 83.03820000000087,
     "action": "[14,\"press\",null,null,-41051,null,30,30,\"close\",[428489,503484]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 48.294599999999264,
+    "ms": 47.9357,
     "action": "[14,\"cover\",null,null,-15881,null,30,30,\"cover-with-helper\",[372041,1007448]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 87.44130000000041,
+    "ms": 92.06990000000042,
     "action": "[14,\"cover\",null,null,-15881,null,30,30,\"mark-run\",[372041,1007448]]",
     "family": "cover",
     "tier": "incremental",
@@ -3164,7 +3164,7 @@
    },
    "tick": 15290,
    "lab": {
-    "ms": 1.3394000000007509,
+    "ms": 1.7239000000008673,
     "action": [
      "Bọc lót",
      null,
@@ -3175,19 +3175,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 76.9953000000005,
+    "ms": 78.46270000000004,
     "action": "[14,\"press\",null,null,-40781,null,30,30,\"close\",[428699,507325]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 51.40660000000025,
+    "ms": 47.08129999999983,
     "action": "[14,\"cover\",null,null,-15721,null,30,30,\"cover-with-helper\",[369357,1007013]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 89.55779999999868,
+    "ms": 84.48070000000007,
     "action": "[14,\"cover\",null,null,-15721,null,30,30,\"mark-run\",[369357,1007013]]",
     "family": "cover",
     "tier": "incremental",
@@ -3221,7 +3221,7 @@
    },
    "tick": 15291,
    "lab": {
-    "ms": 1.1721999999990658,
+    "ms": 1.3778999999994994,
     "action": [
      "Chặn cửa",
      null,
@@ -3232,19 +3232,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 78.56160000000091,
+    "ms": 77.53930000000037,
     "action": "[14,\"press\",null,null,-40532,null,30,30,\"close\",[428934,510997]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 48.015299999999115,
+    "ms": 47.843800000000556,
     "action": "[14,\"cover\",null,null,-15857,null,30,30,\"cover-with-helper\",[372134,1009272]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.86589999999887,
+    "ms": 85.94390000000021,
     "action": "[14,\"cover\",null,null,-15857,null,30,30,\"mark-run\",[372134,1009272]]",
     "family": "cover",
     "tier": "incremental",
@@ -3278,7 +3278,7 @@
    },
    "tick": 15292,
    "lab": {
-    "ms": 1.2902000000012777,
+    "ms": 1.5307000000011612,
     "action": [
      "Chặn cửa",
      null,
@@ -3289,19 +3289,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 79.93059999999969,
+    "ms": 87.57519999999931,
     "action": "[14,\"press\",null,null,-40292,null,30,30,\"close\",[429183,514665]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 49.7549999999992,
+    "ms": 57.21320000000014,
     "action": "[14,\"cover\",null,null,12486,null,30,30,\"cover-with-helper\",[-70844,1080478]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 87.71630000000005,
+    "ms": 85.33269999999902,
     "action": "[14,\"cover\",null,null,12486,null,30,30,\"mark-run\",[-70844,1080478]]",
     "family": "cover",
     "tier": "incremental",
@@ -3335,7 +3335,7 @@
    },
    "tick": 15293,
    "lab": {
-    "ms": 1.201100000000224,
+    "ms": 1.1449000000011438,
     "action": [
      "Chặn cửa",
      null,
@@ -3346,19 +3346,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 79.04199999999946,
+    "ms": 76.01389999999992,
     "action": "[14,\"press\",null,null,-40060,null,30,30,\"close\",[429247,518336]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 48.04570000000058,
+    "ms": 46.29370000000017,
     "action": "[14,\"cover\",null,null,12533,null,30,30,\"cover-with-helper\",[-71429,1081479]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 86.6221999999998,
+    "ms": 83.39170000000013,
     "action": "[14,\"cover\",null,null,12533,null,30,30,\"mark-run\",[-71429,1081479]]",
     "family": "cover",
     "tier": "incremental",
@@ -3392,7 +3392,7 @@
    },
    "tick": 29562,
    "lab": {
-    "ms": 1.2726000000002387,
+    "ms": 1.6078999999990629,
     "action": [
      "Bọc lót",
      null,
@@ -3403,19 +3403,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 20.816600000000108,
+    "ms": 21.194299999999203,
     "action": "[10,\"cover\",null,null,-81854,null,30,30,\"mark-run\",[216876,208879]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 20.81209999999919,
+    "ms": 19.751000000000204,
     "action": "[10,\"cover\",null,null,-80139,null,30,30,\"cover-with-helper\",[1221581,388600]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 105.44390000000021,
+    "ms": 101.95110000000022,
     "action": "[10,\"press\",null,null,-46306,null,30,30,\"close\",[231040,356886]]",
     "family": "press",
     "tier": "incremental",
@@ -3444,7 +3444,7 @@
    },
    "tick": 29563,
    "lab": {
-    "ms": 1.1365000000005239,
+    "ms": 1.2221000000008644,
     "action": [
      "Bọc lót",
      null,
@@ -3455,19 +3455,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 21.41559999999845,
+    "ms": 21.330799999999726,
     "action": "[10,\"press\",null,null,-47658,null,30,30,\"close\",[233094,353432]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 20.655299999998533,
+    "ms": 19.53859999999986,
     "action": "[10,\"cover\",null,null,-80458,null,30,30,\"cover-with-helper\",[1239549,387843]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 75.29269999999997,
+    "ms": 72.6296999999995,
     "action": "[10,\"press\",null,null,-47658,null,30,30,\"close\",[233094,353432]]",
     "family": "press",
     "tier": "incremental",
@@ -3501,7 +3501,7 @@
    },
    "tick": 29564,
    "lab": {
-    "ms": 1.2564999999995052,
+    "ms": 1.2056000000011409,
     "action": [
      "Bọc lót",
      null,
@@ -3512,19 +3512,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 22.459899999999834,
+    "ms": 22.98570000000109,
     "action": "[10,\"press\",null,null,-49035,null,30,30,\"close\",[235216,350054]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 21.488399999998364,
+    "ms": 20.71600000000035,
     "action": "[10,\"cover\",null,null,-70426,null,30,30,\"cover-with-helper\",[1037128,541350]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 69.16020000000026,
+    "ms": 68.40760000000046,
     "action": "[10,\"press\",null,null,-49035,null,30,30,\"close\",[235216,350054]]",
     "family": "press",
     "tier": "incremental",
@@ -3558,7 +3558,7 @@
    },
    "tick": 29565,
    "lab": {
-    "ms": 1.2186000000001513,
+    "ms": 1.2111999999997352,
     "action": [
      "Bọc lót",
      null,
@@ -3569,19 +3569,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 21.79780000000028,
+    "ms": 21.838299999999435,
     "action": "[10,\"press\",null,null,-50403,null,30,30,\"close\",[237304,346824]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 21.08010000000104,
+    "ms": 20.14060000000063,
     "action": "[10,\"cover\",null,null,-80711,null,30,30,\"cover-with-helper\",[1233229,387095]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 73.51159999999982,
+    "ms": 80.36659999999938,
     "action": "[10,\"press\",null,null,-50403,null,30,30,\"close\",[237304,346824]]",
     "family": "press",
     "tier": "incremental",
@@ -3615,7 +3615,7 @@
    },
    "tick": 29566,
    "lab": {
-    "ms": 1.1517999999996391,
+    "ms": 1.3765000000003056,
     "action": [
      "Bọc lót",
      null,
@@ -3626,19 +3626,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 22.36989999999969,
+    "ms": 22.424199999999473,
     "action": "[10,\"press\",null,null,-51734,null,30,30,\"close\",[239305,343828]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 20.98659999999836,
+    "ms": 21.562599999999293,
     "action": "[10,\"cover\",null,null,-81010,null,30,30,\"cover-with-helper\",[1232675,383425]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 80.52189999999973,
+    "ms": 72.71360000000095,
     "action": "[10,\"press\",null,null,-51734,null,30,30,\"close\",[239305,343828]]",
     "family": "press",
     "tier": "incremental",
@@ -3672,7 +3672,7 @@
    },
    "tick": 29567,
    "lab": {
-    "ms": 1.4091000000007625,
+    "ms": 0.9434000000001106,
     "action": [
      "Bọc lót",
      null,
@@ -3683,19 +3683,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 21.831900000001042,
+    "ms": 21.09360000000015,
     "action": "[10,\"press\",null,null,-53033,null,30,30,\"close\",[241340,340925]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 23.641999999999825,
+    "ms": 23.489199999999983,
     "action": "[10,\"cover\",null,null,-43526,null,30,30,\"cover-with-helper\",[941713,1134782]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 73.97340000000077,
+    "ms": 87.21309999999903,
     "action": "[10,\"press\",null,null,-53033,null,30,30,\"close\",[241340,340925]]",
     "family": "press",
     "tier": "incremental",
@@ -3729,7 +3729,7 @@
    },
    "tick": 361,
    "lab": {
-    "ms": 1.1348999999991065,
+    "ms": 1.1273000000001048,
     "action": [
      "Chặn cửa",
      null,
@@ -3740,19 +3740,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 176.8913999999986,
+    "ms": 179.58160000000134,
     "action": "[5,\"cover\",null,null,52214,null,30,30,\"goal-side\",[-958270,120175]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 234.72490000000107,
+    "ms": 229.51629999999932,
     "action": "[5,\"cover\",null,null,52214,null,30,30,\"goal-side\",[-958270,120175]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 86.93059999999969,
+    "ms": 84.95639999999912,
     "action": "[5,\"cover\",null,null,12167,null,30,30,\"cover-with-helper\",[-1000218,718240]]",
     "family": "cover",
     "tier": "incremental",
@@ -3781,7 +3781,7 @@
    },
    "tick": 362,
    "lab": {
-    "ms": 1.1643999999996595,
+    "ms": 1.0357000000003609,
     "action": [
      "Chặn cửa",
      null,
@@ -3792,19 +3792,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 134.78489999999874,
+    "ms": 132.01419999999962,
     "action": "[5,\"cover\",null,null,49935,null,30,30,\"goal-side\",[-957488,121678]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 189.88280000000123,
+    "ms": 184.97299999999996,
     "action": "[5,\"cover\",null,null,49935,null,30,30,\"goal-side\",[-957488,121678]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 105.52020000000084,
+    "ms": 105.79210000000057,
     "action": "[5,\"press\",null,null,97762,null,30,30,\"close\",[-1015257,16328]]",
     "family": "press",
     "tier": "incremental",
@@ -3838,7 +3838,7 @@
    },
    "tick": 363,
    "lab": {
-    "ms": 1.1255999999993946,
+    "ms": 3.6145999999989726,
     "action": [
      "Chặn cửa",
      null,
@@ -3849,19 +3849,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 118.18509999999878,
+    "ms": 125.76399999999921,
     "action": "[5,\"cover\",null,null,77140,null,30,30,\"cut-lane\",[-984501,64528]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 71.40930000000117,
+    "ms": 71.0036,
     "action": "[5,\"cover\",null,null,9831,null,30,30,\"mark-run\",[-990594,780128]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 88.01159999999982,
+    "ms": 87.86529999999948,
     "action": "[5,\"cover\",null,null,9831,null,30,30,\"cover-with-helper\",[-990594,780128]]",
     "family": "cover",
     "tier": "incremental",
@@ -3895,7 +3895,7 @@
    },
    "tick": 364,
    "lab": {
-    "ms": 1.0851999999995314,
+    "ms": 1.0320000000010623,
     "action": [
      "Chặn cửa",
      null,
@@ -3906,19 +3906,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 139.48359999999957,
+    "ms": 129.8096000000005,
     "action": "[5,\"cover\",null,null,44603,null,30,30,\"goal-side\",[-955362,126149]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 192.13860000000022,
+    "ms": 188.22600000000057,
     "action": "[5,\"cover\",null,null,44603,null,30,30,\"goal-side\",[-955362,126149]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 106.47220000000016,
+    "ms": 105.41649999999936,
     "action": "[5,\"press\",null,null,95615,null,30,30,\"close\",[-1013146,20807]]",
     "family": "press",
     "tier": "incremental",
@@ -3952,7 +3952,7 @@
    },
    "tick": 365,
    "lab": {
-    "ms": 1.1169000000008964,
+    "ms": 0.9957999999987805,
     "action": [
      "Chặn cửa",
      null,
@@ -3963,19 +3963,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 79.17489999999998,
+    "ms": 79.00330000000031,
     "action": "[5,\"cover\",null,null,42244,null,30,30,\"goal-side\",[-954494,127427]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 98.03940000000148,
+    "ms": 98.02910000000156,
     "action": "[5,\"cover\",null,null,42244,null,30,30,\"goal-side\",[-954494,127427]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 81.79230000000098,
+    "ms": 80.30299999999988,
     "action": "[5,\"cover\",null,null,85609,null,30,30,\"cover-with-helper\",[-1005390,44603]]",
     "family": "cover",
     "tier": "incremental",
@@ -4009,7 +4009,7 @@
    },
    "tick": 366,
    "lab": {
-    "ms": 1.1494000000002416,
+    "ms": 1.0918999999994412,
     "action": [
      "Chặn cửa",
      null,
@@ -4020,19 +4020,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 140.7528000000002,
+    "ms": 135.39630000000034,
     "action": "[5,\"cover\",null,null,74050,null,30,30,\"cut-lane\",[-985556,65091]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 199.22290000000066,
+    "ms": 204.01500000000124,
     "action": "[5,\"cover\",null,null,74050,null,30,30,\"cut-lane\",[-985556,65091]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 110.5723999999991,
+    "ms": 109.82140000000072,
     "action": "[5,\"cover\",null,null,84328,null,30,30,\"cover-with-helper\",[-1006120,46315]]",
     "family": "cover",
     "tier": "incremental",
@@ -4066,7 +4066,7 @@
    },
    "tick": 1898,
    "lab": {
-    "ms": 0.9088000000010652,
+    "ms": 0.8519000000014785,
     "action": [
      "Chặn cửa",
      null,
@@ -4077,19 +4077,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 20.8729000000003,
+    "ms": 21.10900000000038,
     "action": "[20,\"press\",null,null,-6139,null,29,30,\"close\",[14292,-87529]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 28.216199999998935,
+    "ms": 26.976400000001377,
     "action": "[20,\"press\",null,null,-6139,null,29,30,\"close\",[14292,-87529]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 14.480100000000675,
+    "ms": 14.240200000000186,
     "action": "[20,\"cover\",null,null,-9987,null,30,30,\"cover-with-helper\",[19882,-82535]]",
     "family": "cover",
     "tier": "incremental",
@@ -4118,7 +4118,7 @@
    },
    "tick": 1899,
    "lab": {
-    "ms": 1.4686999999994441,
+    "ms": 0.8523000000004686,
     "action": [
      "Chặn cửa",
      null,
@@ -4129,19 +4129,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 20.507400000000416,
+    "ms": 19.92779999999948,
     "action": "[20,\"press\",null,null,-6216,null,28,30,\"close\",[14305,-87440]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 26.6208000000006,
+    "ms": 26.074000000000524,
     "action": "[20,\"press\",null,null,-6216,null,28,30,\"close\",[14305,-87440]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 14.641099999998914,
+    "ms": 15.050100000000384,
     "action": "[20,\"cover\",null,null,-10476,null,30,30,\"cover-with-helper\",[19957,-84826]]",
     "family": "cover",
     "tier": "incremental",
@@ -4175,7 +4175,7 @@
    },
    "tick": 1900,
    "lab": {
-    "ms": 0.8383000000012544,
+    "ms": 0.924300000000585,
     "action": [
      "Chặn cửa",
      null,
@@ -4186,19 +4186,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 20.498900000000503,
+    "ms": 19.946999999998297,
     "action": "[20,\"press\",null,null,-6002,null,28,30,\"close\",[13882,-87986]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 37.94599999999991,
+    "ms": 30.841099999999642,
     "action": "[20,\"press\",null,null,-6002,null,28,30,\"close\",[13882,-87986]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 19.370899999999892,
+    "ms": 18.407100000000355,
     "action": "[20,\"cover\",null,null,-10712,null,30,30,\"cover-with-helper\",[19613,-87286]]",
     "family": "cover",
     "tier": "incremental",
@@ -4232,7 +4232,7 @@
    },
    "tick": 1901,
    "lab": {
-    "ms": 0.9367000000002008,
+    "ms": 1.4206000000012864,
     "action": [
      "Chặn cửa",
      null,
@@ -4243,19 +4243,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 21.1200000000008,
+    "ms": 18.84530000000086,
     "action": "[20,\"cover\",null,null,-9434,null,30,30,\"cut-lane\",[19053,-80506]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 26.34519999999975,
+    "ms": 25.84479999999894,
     "action": "[20,\"press\",null,null,-5765,null,28,30,\"close\",[13457,-88623]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 15.148199999999633,
+    "ms": 14.770399999999427,
     "action": "[20,\"cover\",null,null,-16279,null,30,30,\"cover-with-helper\",[27119,-84459]]",
     "family": "cover",
     "tier": "incremental",
@@ -4289,7 +4289,7 @@
    },
    "tick": 1902,
    "lab": {
-    "ms": 0.7806000000000495,
+    "ms": 0.8765999999995984,
     "action": [
      "Chặn cửa",
      null,
@@ -4300,19 +4300,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 19.356399999998757,
+    "ms": 20.14599999999882,
     "action": "[20,\"press\",null,null,-5837,null,27,30,\"close\",[13456,-88624]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 30.357899999999063,
+    "ms": 29.85240000000158,
     "action": "[20,\"press\",null,null,-5837,null,27,30,\"close\",[13456,-88624]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 18.46429999999964,
+    "ms": 17.791699999999764,
     "action": "[20,\"cover\",null,null,-11146,null,30,30,\"cover-with-helper\",[18828,-92271]]",
     "family": "cover",
     "tier": "incremental",
@@ -4346,7 +4346,7 @@
    },
    "tick": 1903,
    "lab": {
-    "ms": 0.8991000000005442,
+    "ms": 0.9386999999987893,
     "action": [
      "Chặn cửa",
      null,
@@ -4357,19 +4357,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 25.49539999999979,
+    "ms": 25.144000000000233,
     "action": "[20,\"press\",null,null,-6145,null,27,30,\"close\",[13827,-87836]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 36.06580000000031,
+    "ms": 35.64369999999872,
     "action": "[20,\"press\",null,null,-6145,null,27,30,\"close\",[13827,-87836]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 21.638499999999112,
+    "ms": 21.053499999999985,
     "action": "[20,\"cover\",null,null,-11342,null,30,30,\"cover-with-helper\",[18460,-94457]]",
     "family": "cover",
     "tier": "incremental",
@@ -4403,7 +4403,7 @@
    },
    "tick": 16843,
    "lab": {
-    "ms": 1.3265000000010332,
+    "ms": 1.2842000000000553,
     "action": [
      "Bọc lót",
      null,
@@ -4414,19 +4414,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 132.01749999999993,
+    "ms": 132.18349999999919,
     "action": "[17,\"cover\",null,null,169203,null,23,30,\"goal-side\",[202144,-1114091]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 208.95870000000104,
+    "ms": 202.91170000000056,
     "action": "[17,\"cover\",null,null,169203,null,23,30,\"goal-side\",[202144,-1114091]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 84.55630000000019,
+    "ms": 83.07430000000022,
     "action": "[17,\"cover\",null,null,-110636,null,30,30,\"cover-with-helper\",[1071141,-1218041]]",
     "family": "cover",
     "tier": "incremental",
@@ -4455,7 +4455,7 @@
    },
    "tick": 16844,
    "lab": {
-    "ms": 1.2093999999997322,
+    "ms": 1.1561000000001513,
     "action": [
      "Bọc lót",
      null,
@@ -4466,19 +4466,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 116.09400000000096,
+    "ms": 115.03500000000167,
     "action": "[17,\"press\",null,null,173141,null,22,30,\"close\",[226481,-1025217]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 72.54420000000027,
+    "ms": 71.20880000000034,
     "action": "[17,\"cover\",null,null,138575,null,30,30,\"cover-with-helper\",[-373563,-1605208]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 113.21769999999924,
+    "ms": 110.78609999999935,
     "action": "[17,\"press\",null,null,173141,null,22,30,\"close\",[226481,-1025217]]",
     "family": "press",
     "tier": "incremental",
@@ -4512,7 +4512,7 @@
    },
    "tick": 16845,
    "lab": {
-    "ms": 1.2479000000002998,
+    "ms": 1.136899999999514,
     "action": [
      "Bọc lót",
      null,
@@ -4523,19 +4523,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 119.46550000000025,
+    "ms": 116.70970000000125,
     "action": "[17,\"cover\",null,null,86404,null,30,30,\"mark-run\",[-1106067,-828558]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 73.80409999999938,
+    "ms": 71.91660000000047,
     "action": "[17,\"cover\",null,null,138600,null,30,30,\"cover-with-helper\",[-376317,-1611085]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 84.37870000000112,
+    "ms": 84.77609999999913,
     "action": "[17,\"press\",null,null,173534,null,22,30,\"close\",[225718,-1030589]]",
     "family": "press",
     "tier": "incremental",
@@ -4569,7 +4569,7 @@
    },
    "tick": 16846,
    "lab": {
-    "ms": 1.1877999999996973,
+    "ms": 1.3315000000002328,
     "action": [
      "Bọc lót",
      null,
@@ -4580,19 +4580,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 120.76890000000094,
+    "ms": 118.64159999999902,
     "action": "[17,\"press\",null,null,173896,null,22,30,\"close\",[225021,-1035817]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 78.59540000000015,
+    "ms": 70.42100000000028,
     "action": "[17,\"cover\",null,null,-109116,null,30,30,\"cover-with-helper\",[1072583,-1206185]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 116.45449999999983,
+    "ms": 111.29479999999967,
     "action": "[17,\"press\",null,null,173896,null,22,30,\"close\",[225021,-1035817]]",
     "family": "press",
     "tier": "incremental",
@@ -4626,7 +4626,7 @@
    },
    "tick": 16847,
    "lab": {
-    "ms": 1.2268999999996595,
+    "ms": 1.1221999999997934,
     "action": [
      "Bọc lót",
      null,
@@ -4637,19 +4637,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 114.8786,
+    "ms": 111.76670000000013,
     "action": "[17,\"press\",null,null,174292,null,22,30,\"close\",[224698,-1039135]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 69.28609999999935,
+    "ms": 69.35909999999967,
     "action": "[17,\"cover\",null,null,-109030,null,30,30,\"cover-with-helper\",[1072081,-1208806]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 110.23139999999876,
+    "ms": 106.9331000000002,
     "action": "[17,\"press\",null,null,174292,null,22,30,\"close\",[224698,-1039135]]",
     "family": "press",
     "tier": "incremental",
@@ -4683,7 +4683,7 @@
    },
    "tick": 16848,
    "lab": {
-    "ms": 1.1815999999998894,
+    "ms": 1.1740000000008877,
     "action": [
      "Bọc lót",
      null,
@@ -4694,19 +4694,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 149.9623999999967,
+    "ms": 147.78319999999985,
     "action": "[17,\"cover\",null,null,85879,null,30,30,\"mark-run\",[-1105682,-827818]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 89.42129999999815,
+    "ms": 86.28180000000066,
     "action": "[17,\"cover\",null,null,-125763,null,30,30,\"cover-with-helper\",[776524,-1314141]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 91.33829999999944,
+    "ms": 91.16630000000077,
     "action": "[17,\"press\",null,null,174950,null,21,30,\"close\",[225303,-1039111]]",
     "family": "press",
     "tier": "incremental",
@@ -4740,7 +4740,7 @@
    },
    "tick": 6130,
    "lab": {
-    "ms": 1.268000000000029,
+    "ms": 1.2605000000003201,
     "action": [
      "Bọc lót",
      null,
@@ -4751,19 +4751,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 120.8592000000026,
+    "ms": 117.7055999999975,
     "action": "[5,\"press\",null,null,-145787,null,30,30,\"close\",[382614,-1674834]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 70.51610000000073,
+    "ms": 67.45200000000114,
     "action": "[5,\"cover\",null,null,-109635,null,30,30,\"cover-with-helper\",[788714,-1574689]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 93.93990000000122,
+    "ms": 90.82660000000033,
     "action": "[5,\"cover\",null,null,-109635,null,30,30,\"cover-with-helper\",[788714,-1574689]]",
     "family": "cover",
     "tier": "incremental",
@@ -4792,7 +4792,7 @@
    },
    "tick": 6131,
    "lab": {
-    "ms": 0.902299999997922,
+    "ms": 0.9053999999996449,
     "action": [
      "Bọc lót",
      null,
@@ -4803,19 +4803,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 119.36539999999877,
+    "ms": 113.88950000000114,
     "action": "[5,\"press\",null,null,-145589,null,30,30,\"close\",[384806,-1674888]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 69.57229999999981,
+    "ms": 65.83619999999792,
     "action": "[5,\"cover\",null,null,-113909,null,30,30,\"cover-with-helper\",[716634,-1599103]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 85.0148999999983,
+    "ms": 82.37090000000171,
     "action": "[5,\"cover\",null,null,-113909,null,30,30,\"cover-with-helper\",[716634,-1599103]]",
     "family": "cover",
     "tier": "incremental",
@@ -4849,7 +4849,7 @@
    },
    "tick": 6132,
    "lab": {
-    "ms": 0.82129999999961,
+    "ms": 0.9519000000000233,
     "action": [
      "Chặn cửa",
      null,
@@ -4860,32 +4860,32 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 102.90530000000217,
+    "ms": 106.3221999999987,
     "action": "[5,\"press\",null,null,-145491,null,30,30,\"close\",[386074,-1674813]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 62.6320999999989,
+    "ms": 62.22109999999884,
     "action": "[5,\"cover\",null,null,-113668,null,30,30,\"cover-with-helper\",[715827,-1598183]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 84.97230000000127,
+    "ms": 107.61419999999998,
     "action": "[5,\"cover\",null,null,-113668,null,30,30,\"cover-with-helper\",[715827,-1598183]]",
     "family": "cover",
     "tier": "incremental",
     "reusedRoot": false,
-    "used": 2,
-    "open": 7,
+    "used": 3,
+    "open": 9,
     "interval": {
      "lower": -0.03290569462305277,
      "upper": 0.10334077165113417
     },
     "rootInvariant": true,
-    "rootEntries": 2,
-    "cache": 6
+    "rootEntries": 3,
+    "cache": 7
    },
    "stability": {
     "labSame": false,
@@ -4906,7 +4906,7 @@
    },
    "tick": 6133,
    "lab": {
-    "ms": 1.292700000001787,
+    "ms": 1.2137000000002445,
     "action": [
      "Chặn cửa",
      null,
@@ -4917,19 +4917,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 71.01430000000255,
+    "ms": 68.82819999999992,
     "action": "[5,\"press\",null,null,-145386,null,30,30,\"close\",[387431,-1674704]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 46.09449999999924,
+    "ms": 44.40680000000066,
     "action": "[5,\"cover\",null,null,-113640,null,30,30,\"cover-with-helper\",[717796,-1600863]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 79.65910000000076,
+    "ms": 78.0583000000006,
     "action": "[5,\"cover\",null,null,-113640,null,30,30,\"cover-with-helper\",[717796,-1600863]]",
     "family": "cover",
     "tier": "incremental",
@@ -4942,7 +4942,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 10
+    "cache": 11
    },
    "stability": {
     "labSame": false,
@@ -4963,7 +4963,7 @@
    },
    "tick": 6134,
    "lab": {
-    "ms": 1.1331000000027416,
+    "ms": 1.2251000000032946,
     "action": [
      "Chặn cửa",
      null,
@@ -4974,19 +4974,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 102.21169999999984,
+    "ms": 104.99560000000201,
     "action": "[5,\"press\",null,null,-145274,null,30,30,\"close\",[388800,-1674555]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 61.20170000000144,
+    "ms": 61.042200000003504,
     "action": "[5,\"cover\",null,null,-113636,null,30,30,\"cover-with-helper\",[719869,-1603865]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 111.33729999999923,
+    "ms": 109.54099999999744,
     "action": "[5,\"cover\",null,null,-113636,null,30,30,\"cover-with-helper\",[719869,-1603865]]",
     "family": "cover",
     "tier": "incremental",
@@ -4999,7 +4999,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 13
+    "cache": 14
    },
    "stability": {
     "labSame": false,
@@ -5020,7 +5020,7 @@
    },
    "tick": 6135,
    "lab": {
-    "ms": 1.1576999999997497,
+    "ms": 1.144400000001042,
     "action": [
      "Chặn cửa",
      null,
@@ -5031,19 +5031,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 90.40480000000025,
+    "ms": 87.30719999999928,
     "action": "[5,\"press\",null,null,-145188,null,30,30,\"close\",[389877,-1674356]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 169.47030000000086,
+    "ms": 163.58859999999913,
     "action": "[5,\"cover\",null,null,-133053,null,30,30,\"goal-side\",[376732,-1554928]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 91.33439999999973,
+    "ms": 90.33890000000247,
     "action": "[5,\"cover\",null,null,-113629,null,30,30,\"mark-run\",[721516,-1606679]]",
     "family": "cover",
     "tier": "incremental",
@@ -5056,7 +5056,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 16
+    "cache": 17
    },
    "stability": {
     "labSame": false,
@@ -5077,7 +5077,7 @@
    },
    "tick": 940,
    "lab": {
-    "ms": 0.936200000000099,
+    "ms": 0.8911999999982072,
     "action": [
      "Chặn cửa",
      null,
@@ -5088,19 +5088,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 52.69470000000001,
+    "ms": 51.34549999999945,
     "action": "[17,\"press\",null,null,52600,null,30,30,\"close\",[-426702,98720]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 76.66119999999864,
+    "ms": 73.90730000000258,
     "action": "[17,\"press\",null,null,52600,null,30,30,\"close\",[-426702,98720]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 71.5860999999968,
+    "ms": 69.96500000000015,
     "action": "[17,\"cover\",null,null,56357,null,30,30,\"mark-run\",[-964103,448691]]",
     "family": "cover",
     "tier": "incremental",
@@ -5129,7 +5129,7 @@
    },
    "tick": 941,
    "lab": {
-    "ms": 0.8298999999969965,
+    "ms": 0.8624999999992724,
     "action": [
      "Chặn cửa",
      null,
@@ -5140,19 +5140,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 52.467899999999645,
+    "ms": 57.14940000000206,
     "action": "[17,\"press\",null,null,53009,null,30,30,\"close\",[-426622,97789]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 77.0454000000027,
+    "ms": 79.30500000000029,
     "action": "[17,\"press\",null,null,53009,null,30,30,\"close\",[-426622,97789]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 78.87389999999868,
+    "ms": 70.43089999999938,
     "action": "[17,\"cover\",null,null,57048,null,30,30,\"cover-with-helper\",[-979197,447857]]",
     "family": "cover",
     "tier": "incremental",
@@ -5186,7 +5186,7 @@
    },
    "tick": 942,
    "lab": {
-    "ms": 1.0465000000003783,
+    "ms": 0.8325999999979103,
     "action": [
      "Chặn cửa",
      null,
@@ -5197,19 +5197,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 53.667999999997846,
+    "ms": 51.881499999999505,
     "action": "[17,\"press\",null,null,53447,null,30,30,\"close\",[-426509,96784]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 79.89789999999994,
+    "ms": 75.37850000000253,
     "action": "[17,\"press\",null,null,53447,null,30,30,\"close\",[-426509,96784]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 78.38180000000284,
+    "ms": 75.07370000000083,
     "action": "[17,\"cover\",null,null,57901,null,30,30,\"mark-run\",[-974608,431794]]",
     "family": "cover",
     "tier": "incremental",
@@ -5243,7 +5243,7 @@
    },
    "tick": 943,
    "lab": {
-    "ms": 0.9493000000002212,
+    "ms": 0.8096999999979744,
     "action": [
      "Chặn cửa",
      null,
@@ -5254,19 +5254,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 52.61030000000028,
+    "ms": 51.487199999999575,
     "action": "[17,\"press\",null,null,53874,null,30,30,\"close\",[-426368,95795]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 78.83209999999963,
+    "ms": 75.36549999999988,
     "action": "[17,\"press\",null,null,53874,null,30,30,\"close\",[-426368,95795]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 79.73860000000059,
+    "ms": 75.97509999999966,
     "action": "[17,\"cover\",null,null,56477,null,30,30,\"cover-with-helper\",[-957582,442504]]",
     "family": "cover",
     "tier": "incremental",
@@ -5300,7 +5300,7 @@
    },
    "tick": 944,
    "lab": {
-    "ms": 0.8894000000000233,
+    "ms": 0.8626000000003842,
     "action": [
      "Chặn cửa",
      null,
@@ -5311,19 +5311,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 52.8028000000013,
+    "ms": 50.41500000000087,
     "action": "[17,\"press\",null,null,54309,null,30,30,\"close\",[-426198,94781]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 77.3856999999989,
+    "ms": 76.3647000000019,
     "action": "[17,\"press\",null,null,54309,null,30,30,\"close\",[-426198,94781]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 64.7536,
+    "ms": 62.40629999999874,
     "action": "[17,\"cover\",null,null,60145,null,30,30,\"cover-with-helper\",[-1000917,413565]]",
     "family": "cover",
     "tier": "incremental",
@@ -5357,7 +5357,7 @@
    },
    "tick": 945,
    "lab": {
-    "ms": 0.8757999999979802,
+    "ms": 0.8447999999989406,
     "action": [
      "Chặn cửa",
      null,
@@ -5368,19 +5368,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 51.68999999999869,
+    "ms": 51.320700000000215,
     "action": "[17,\"press\",null,null,54796,null,30,30,\"close\",[-425986,93647]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 76.58940000000075,
+    "ms": 75.99530000000232,
     "action": "[17,\"cover\",null,null,47431,null,30,30,\"cut-lane\",[-388045,75125]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 64.29330000000118,
+    "ms": 62.64570000000094,
     "action": "[17,\"cover\",null,null,60478,null,30,30,\"cover-with-helper\",[-1009893,413627]]",
     "family": "cover",
     "tier": "incremental",
@@ -5414,7 +5414,7 @@
    },
    "tick": 6991,
    "lab": {
-    "ms": 0.8515000000006694,
+    "ms": 0.8744999999980791,
     "action": [
      "Chặn cửa",
      null,
@@ -5425,19 +5425,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 119.65910000000076,
+    "ms": 116.97969999999987,
     "action": "[21,\"press\",null,null,-176660,null,30,30,\"close\",[421240,-568907]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 176.5613000000012,
+    "ms": 171.85339999999997,
     "action": "[21,\"press\",null,null,-176660,null,30,30,\"close\",[421240,-568907]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 84.10680000000139,
+    "ms": 90.67580000000089,
     "action": "[21,\"cover\",null,null,-96567,null,30,30,\"cover-with-helper\",[1041220,-129516]]",
     "family": "cover",
     "tier": "incremental",
@@ -5466,7 +5466,7 @@
    },
    "tick": 6992,
    "lab": {
-    "ms": 0.9297999999980675,
+    "ms": 1.0506999999997788,
     "action": [
      "Chặn cửa",
      null,
@@ -5477,19 +5477,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 120.1288999999997,
+    "ms": 114.28300000000309,
     "action": "[21,\"press\",null,null,-176757,null,30,30,\"close\",[421020,-567628]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 172.70290000000023,
+    "ms": 164.92399999999907,
     "action": "[21,\"cover\",null,null,157760,null,30,30,\"cut-lane\",[324718,-221741]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 105.92050000000017,
+    "ms": 105.23589999999967,
     "action": "[21,\"cover\",null,null,-97058,null,30,30,\"cover-with-helper\",[1036478,-136773]]",
     "family": "cover",
     "tier": "incremental",
@@ -5523,7 +5523,7 @@
    },
    "tick": 6993,
    "lab": {
-    "ms": 0.9258000000008906,
+    "ms": 0.8866000000016356,
     "action": [
      "Chặn cửa",
      null,
@@ -5534,19 +5534,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 119.65369999999893,
+    "ms": 117.56619999999748,
     "action": "[21,\"press\",null,null,-176845,null,30,30,\"close\",[420865,-566735]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 178.03050000000076,
+    "ms": 175.35749999999825,
     "action": "[21,\"press\",null,null,-176845,null,30,30,\"close\",[420865,-566735]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 85.87800000000061,
+    "ms": 84.01380000000063,
     "action": "[21,\"cover\",null,null,-97808,null,30,30,\"cover-with-helper\",[1042080,-148365]]",
     "family": "cover",
     "tier": "incremental",
@@ -5580,7 +5580,7 @@
    },
    "tick": 6994,
    "lab": {
-    "ms": 0.8907999999973981,
+    "ms": 0.9546999999984109,
     "action": [
      "Chặn cửa",
      null,
@@ -5591,19 +5591,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 130.79040000000168,
+    "ms": 133.03419999999824,
     "action": "[21,\"press\",null,null,-176924,null,30,30,\"close\",[420775,-566199]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 197.35239999999976,
+    "ms": 194.23559999999998,
     "action": "[21,\"press\",null,null,-176924,null,30,30,\"close\",[420775,-566199]]",
     "family": "press",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 88.4835000000021,
+    "ms": 87.73990000000049,
     "action": "[21,\"cover\",null,null,-38840,null,30,30,\"cover-with-helper\",[856387,512920]]",
     "family": "cover",
     "tier": "incremental",
@@ -5637,7 +5637,7 @@
    },
    "tick": 6995,
    "lab": {
-    "ms": 0.9874999999992724,
+    "ms": 1.2145999999993364,
     "action": [
      "Chặn cửa",
      null,
@@ -5648,19 +5648,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 124.99829999999929,
+    "ms": 122.16200000000026,
     "action": "[21,\"press\",null,null,-177008,null,30,30,\"close\",[420552,-564901]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 195.90650000000096,
+    "ms": 201.08729999999923,
     "action": "[21,\"cover\",null,null,169985,null,30,30,\"cut-lane\",[360714,-254900]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 89.69710000000123,
+    "ms": 88.92580000000089,
     "action": "[21,\"cover\",null,null,-99214,null,30,30,\"cover-with-helper\",[1024462,-166430]]",
     "family": "cover",
     "tier": "incremental",
@@ -5694,7 +5694,7 @@
    },
    "tick": 6996,
    "lab": {
-    "ms": 0.9475999999995111,
+    "ms": 0.8937999999980093,
     "action": [
      "Chặn cửa",
      null,
@@ -5705,19 +5705,19 @@
     "family": "Chặn cửa"
    },
    "forward": {
-    "ms": 135.66270000000077,
+    "ms": 128.09979999999996,
     "action": "[21,\"press\",null,null,-177094,null,30,30,\"close\",[420248,-563137]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 203.39719999999943,
+    "ms": 196.97590000000127,
     "action": "[21,\"cover\",null,null,156097,null,30,30,\"cut-lane\",[281252,-323496]]",
     "family": "cover",
     "tier": "deep"
    },
    "incremental": {
-    "ms": 100.86409999999887,
+    "ms": 97.23630000000048,
     "action": "[21,\"cover\",null,null,-100009,null,30,30,\"cover-with-helper\",[1027321,-178322]]",
     "family": "cover",
     "tier": "incremental",
@@ -5751,7 +5751,7 @@
    },
    "tick": 13525,
    "lab": {
-    "ms": 1.5305999999982305,
+    "ms": 1.2039000000004307,
     "action": [
      "Bọc lót",
      null,
@@ -5762,32 +5762,32 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 111.78609999999753,
+    "ms": 105.76539999999659,
     "action": "[14,\"cover\",null,null,50168,null,30,30,\"mark-run\",[-717488,-565111]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 68.50870000000214,
+    "ms": 67.87039999999979,
     "action": "[14,\"cover\",null,null,127129,null,30,30,\"cover-with-helper\",[-1124212,-1192246]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 82.67459999999846,
+    "ms": 118.77709999999934,
     "action": "[14,\"cover\",null,null,127129,null,30,30,\"cover-with-helper\",[-1124212,-1192246]]",
     "family": "cover",
     "tier": "incremental",
     "reusedRoot": false,
-    "used": 2,
-    "open": 11,
+    "used": 3,
+    "open": 15,
     "interval": {
      "lower": -0.04642158301413517,
      "upper": 0.028180277543959697
     },
     "rootInvariant": true,
-    "rootEntries": 2,
-    "cache": 2
+    "rootEntries": 3,
+    "cache": 3
    },
    "stability": null
   },
@@ -5803,7 +5803,7 @@
    },
    "tick": 13526,
    "lab": {
-    "ms": 1.1828999999997905,
+    "ms": 1.198899999999412,
     "action": [
      "Bọc lót",
      null,
@@ -5814,19 +5814,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 104.39249999999811,
+    "ms": 99.93669999999838,
     "action": "[14,\"cover\",null,null,50146,null,30,30,\"mark-run\",[-718815,-566869]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 68.58699999999953,
+    "ms": 62.81510000000344,
     "action": "[14,\"cover\",null,null,126023,null,30,30,\"cover-with-helper\",[-1146339,-1186329]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 118.07939999999871,
+    "ms": 112.60540000000037,
     "action": "[14,\"cover\",null,null,126023,null,30,30,\"cover-with-helper\",[-1146339,-1186329]]",
     "family": "cover",
     "tier": "incremental",
@@ -5839,7 +5839,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 5
+    "cache": 6
    },
    "stability": {
     "labSame": false,
@@ -5860,7 +5860,7 @@
    },
    "tick": 13527,
    "lab": {
-    "ms": 1.3012000000016997,
+    "ms": 1.2843999999968219,
     "action": [
      "Bọc lót",
      null,
@@ -5871,19 +5871,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 110.21370000000024,
+    "ms": 103.7487000000001,
     "action": "[14,\"cover\",null,null,50139,null,30,30,\"mark-run\",[-720193,-568610]]",
     "family": "cover",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 62.000599999999395,
+    "ms": 59.72479999999996,
     "action": "[14,\"cover\",null,null,125771,null,30,30,\"cover-with-helper\",[-1155830,-1185102]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 115.90630000000237,
+    "ms": 109.94340000000011,
     "action": "[14,\"cover\",null,null,125771,null,30,30,\"cover-with-helper\",[-1155830,-1185102]]",
     "family": "cover",
     "tier": "incremental",
@@ -5896,7 +5896,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 8
+    "cache": 9
    },
    "stability": {
     "labSame": false,
@@ -5917,7 +5917,7 @@
    },
    "tick": 13528,
    "lab": {
-    "ms": 1.0122000000010303,
+    "ms": 0.9969999999993888,
     "action": [
      "Bọc lót",
      null,
@@ -5928,19 +5928,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 23.29190000000017,
+    "ms": 22.119800000000396,
     "action": "[14,\"press\",null,null,84271,null,30,30,\"close\",[-811647,-702215]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 22.262299999998504,
+    "ms": 20.47439999999915,
     "action": "[14,\"cover\",null,null,127160,null,30,30,\"cover-with-helper\",[-1141339,-1193808]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 64.11200000000099,
+    "ms": 62.258999999998196,
     "action": "[14,\"cover\",null,null,127160,null,30,30,\"cover-with-helper\",[-1141339,-1193808]]",
     "family": "cover",
     "tier": "incremental",
@@ -5953,7 +5953,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 12
+    "cache": 13
    },
    "stability": {
     "labSame": false,
@@ -5974,7 +5974,7 @@
    },
    "tick": 13529,
    "lab": {
-    "ms": 0.9629000000022643,
+    "ms": 0.9422000000013213,
     "action": [
      "Bọc lót",
      null,
@@ -5985,19 +5985,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 22.43760000000111,
+    "ms": 21.933199999999488,
     "action": "[14,\"press\",null,null,84945,null,30,30,\"close\",[-810236,-705571]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 21.09480000000258,
+    "ms": 28.61109999999826,
     "action": "[14,\"cover\",null,null,128411,null,30,30,\"cover-with-helper\",[-1131302,-1203232]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 62.89559999999983,
+    "ms": 63.44599999999991,
     "action": "[14,\"cover\",null,null,128411,null,30,30,\"cover-with-helper\",[-1131302,-1203232]]",
     "family": "cover",
     "tier": "incremental",
@@ -6010,7 +6010,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 16
+    "cache": 17
    },
    "stability": {
     "labSame": false,
@@ -6031,7 +6031,7 @@
    },
    "tick": 13530,
    "lab": {
-    "ms": 1.0758999999998196,
+    "ms": 1.265400000000227,
     "action": [
      "Bọc lót",
      null,
@@ -6042,19 +6042,19 @@
     "family": "Bọc lót"
    },
    "forward": {
-    "ms": 22.53150000000096,
+    "ms": 23.682800000002317,
     "action": "[14,\"press\",null,null,85614,null,30,30,\"close\",[-808790,-708873]]",
     "family": "press",
     "stage": "planned"
    },
    "hierarchical": {
-    "ms": 21.51180000000022,
+    "ms": 20.846300000001065,
     "action": "[14,\"cover\",null,null,129292,null,30,30,\"cover-with-helper\",[-1124988,-1209177]]",
     "family": "cover",
     "tier": "refined"
    },
    "incremental": {
-    "ms": 66.42950000000201,
+    "ms": 64.11799999999857,
     "action": "[14,\"cover\",null,null,129292,null,30,30,\"cover-with-helper\",[-1124988,-1209177]]",
     "family": "cover",
     "tier": "incremental",
@@ -6067,7 +6067,7 @@
     },
     "rootInvariant": true,
     "rootEntries": 3,
-    "cache": 20
+    "cache": 21
    },
    "stability": {
     "labSame": false,
@@ -6085,42 +6085,42 @@
   "available": 108,
   "incrementalLatency": {
    "n": 108,
-   "mean": 79.58859166666672,
-   "p50": 85.87800000000061,
-   "p95": 110.5723999999991,
-   "p99": 116.45449999999983,
-   "max": 118.07939999999871,
+   "mean": 79.50682685185186,
+   "p50": 85.7451000000001,
+   "p95": 109.82140000000072,
+   "p99": 112.60540000000037,
+   "max": 118.77709999999934,
    "zero": 0
   },
   "labLatency": {
    "n": 108,
-   "mean": 3.632803703703734,
-   "p50": 1.3265000000010332,
-   "p95": 11.138500000000022,
-   "p99": 12.699299999999766,
-   "max": 32.85390000000001,
+   "mean": 3.6253287037036563,
+   "p50": 1.3778999999994994,
+   "p95": 11.46140000000014,
+   "p99": 16.84179999999924,
+   "max": 31.520399999999995,
    "zero": 0
   },
   "forwardLatency": {
    "n": 108,
-   "mean": 63.58888981481478,
-   "p50": 52.61030000000028,
-   "p95": 134.78489999999874,
-   "p99": 149.9623999999967,
-   "max": 176.8913999999986,
+   "mean": 62.90354074074067,
+   "p50": 52.342499999999745,
+   "p95": 132.01419999999962,
+   "p99": 147.78319999999985,
+   "max": 179.58160000000134,
    "zero": 0
   },
   "hierarchicalLatency": {
    "n": 108,
-   "mean": 65.72784629629629,
-   "p50": 51.89300000000003,
-   "p95": 195.90650000000096,
-   "p99": 208.95870000000104,
-   "max": 234.72490000000107,
+   "mean": 64.54661666666682,
+   "p50": 52.162899999999354,
+   "p95": 194.23559999999998,
+   "p99": 204.01500000000124,
+   "max": 229.51629999999932,
    "zero": 0
   },
-  "meanExpansions": 3.314814814814815,
-  "meanOpen": 8.092592592592593,
+  "meanExpansions": 3.3425925925925926,
+  "meanOpen": 8.148148148148149,
   "actionFamilyCounts": {
    "loftPass": 42,
    "groundPass": 2,

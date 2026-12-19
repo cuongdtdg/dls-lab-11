@@ -145,7 +145,7 @@ const report = {
   baseline: {
     lab11: 'src/planner.mjs decide(all=true,deep=false)',
     forward: 'fe85008 planFrame(maxDepth=1,maxCandidates=6,maxTransitions=32)',
-    hierarchical: 'b87db3a adaptivePlan(coarse=10,refine=4,deepDepth=2,deepTransitions=32)',
+    hierarchical: 'hierarchical-planner-15 source unchanged since b87db3a, evaluated with current decision-core-14 (adaptive, coarse=10, refine=4, deepDepth=2, deepTransitions=32)',
     incremental: 'acb7adb createIncrementalPlanner(maxDepth=2,coarse=8,rootBreadth=3,maxExpansions=4,maxMs=75)'
   },
   sequences: {count: sequences.length, length: sequences[0]?.length ?? 0},
