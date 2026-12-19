@@ -1,0 +1,53 @@
+{
+  "session": 1797656437635,
+  "mode": "offline22",
+  "auto": true,
+  "seconds": 300,
+  "active": 3601,
+  "ready": 3582,
+  "frames": 6172,
+  "proposals": 3242,
+  "expired": 24,
+  "skips": 352,
+  "matched": 1260,
+  "timeout": 1,
+  "commit": 8,
+  "shots": 1,
+  "stages": {
+    "loose": 671,
+    "carry": 1616,
+    "defend": 369,
+    "pending": 100,
+    "locked": 117,
+    "incoming": 369
+  },
+  "events": {
+    "1": 9,
+    "2": 1,
+    "5": 1,
+    "8": 75,
+    "11": 1
+  },
+  "stickSamples": 3520,
+  "skippedViews": 6,
+  "stop": "ack-timeout",
+  "elapsed": 103637,
+  "diag": {
+    "hz": 59.76944236455068,
+    "p95": 19.507599999997183,
+    "epoch": 973,
+    "gaps": 3,
+    "lastGap": 92.92199999999139,
+    "missing": 13,
+    "good": 3597,
+    "rejected": 2573,
+    "backlog": 9.715199999976903,
+    "interval": 20.250400000004447,
+    "residual": 0
+  },
+  "cleaned": true,
+  "capture": {
+    "frames": 6172,
+    "missing": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "session": 1797659100720,
+  "mode": "offline22",
+  "auto": true,
+  "seconds": 300,
+  "active": 148,
+  "ready": 145,
+  "frames": 384,
+  "proposals": 144,
+  "expired": 0,
+  "skips": 3,
+  "matched": 88,
+  "timeout": 0,
+  "commit": 0,
+  "shots": 0,
+  "stages": {
+    "loose": 89,
+    "defend": 55
+  },
+  "events": {
+    "1": 1,
+    "8": 1
+  },
+  "stickSamples": 137,
+  "skippedViews": 1,
+  "stop": "DLS mất focus hoặc đổi phiên",
+  "elapsed": 6484,
+  "diag": {
+    "hz": 0,
+    "p95": 0,
+    "epoch": 4,
+    "gaps": 0,
+    "lastGap": 0,
+    "missing": 2,
+    "good": 147,
+    "rejected": 237,
+    "backlog": 0.9786000000312924,
+    "interval": 99.61000000000058,
+    "residual": null
+  },
+  "cleaned": true,
+  "capture": {
+    "frames": 384,
+    "missing": 0
+  }
+}
