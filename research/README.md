@@ -1,8 +1,10 @@
 # Research-only decision architecture
 
-This directory contains the static review and a pure algorithm model for the proposed decision architecture.
+This directory contains static reviews and pure algorithm models for the proposed decision architecture.
 
-- `decision-architecture-review.md` records the audit of DLS Lab 1.1, external comparisons, assumptions, and verification plan.
-- `decision-model-12.mjs` contains data-only primitives for belief states, typed actions, interval values, bounded chain search, replan checks, skill goals, and small-team assignment.
+- `decision-architecture-review.md` audits DLS Lab 1.1 and compares external systems.
+- `decision-model-12.mjs` contains the first typed-action and interval-search design.
+- `decision-architecture-critique.md` revises the design using set-valued belief, SMDP timing, reachable tubes and AND–OR planning.
+- `decision-model-13.mjs` contains the revised pure AND–OR event planner and state-ownership helpers.
 
-The module is intentionally not imported by the Lab 1.1 runtime. It has no device, game, replay, network, clock, or benchmark side effects.
+These modules are intentionally not imported by Lab 1.1. They have no device, game, replay, network, clock, or benchmark side effects.
