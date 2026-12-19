@@ -180,12 +180,37 @@ function normalizeRows(s,belief,limit=48){
  return candidateRows(s.f,s).slice(0,limit).map(row=>actionBounds(row,s,belief))
 }
 
-// Main entry. This is a pure planner call over a supplied decoded frame.
-export function planFrame(frame,config={}){
- if(!frame?.ok||frame.phase!==1||!frame.ground)return {stage:'unavailable',reason:'frame'}
+export function createDecisionContext(frame,config={}){
+ if(!frame?.ok||frame.phase!==1||!frame.ground)return null
  const s=prepare(build(frame))
  const belief=beliefFromFrame(frame,config.previousBelief??null)
  const candidates=normalizeRows(s,belief,config.maxCandidates??48)
+ return {frame,s,belief,candidates}
+}
+
+export function forwardAction(frame,candidate,config={}){
+ const context=createDecisionContext(frame,config)
+ if(!context)return {stage:'unavailable',reason:'frame'}
+ const row=typeof candidate==='number'?context.candidates[candidate]:
+   context.candidates.find(x=>x.action===candidate||(
+     x.action.parameters?.key===candidate?.key&&
+     x.action.parameters?.n===candidate?.n&&
+     x.action.parameters?.deg===candidate?.deg))
+ if(!row)return {stage:'unavailable',reason:'candidate'}
+ const branches=responseSet(context.s,row.row,context.belief).map(response=>{
+  const next=tacticalState(context.belief,context.s,row.row,response)
+  const field=controlField(context.s,context.belief,next.corridor??[],config.uncertaintyTicks??0)
+  next.controlField=field
+  return {...response,nextBelief:next,value:valueVector(next,context.s,field)}
+ })
+ return {stage:'predicted',action:row.action,source:row.row,branches}
+}
+
+// Main entry. This is a pure planner call over a supplied decoded frame.
+export function planFrame(frame,config={}){
+ const context=createDecisionContext(frame,config)
+ if(!context)return {stage:'unavailable',reason:'frame'}
+ const {s,belief,candidates}=context
  const result=planAndOr(belief,{
   maxEvents:config.maxEvents??3,
   horizonTicks:config.horizonTicks??180,
