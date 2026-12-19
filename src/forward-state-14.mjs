@@ -4,9 +4,10 @@ import {Q,readQueues,resolve} from '../engine/index.mjs'
 import {build,clamp,xy,reach} from './space.mjs'
 import {order,tables} from '../engine/core/scratch/DLS27-field-167/read.mjs'
 import {cap,velocity,arrival,free,flightLimit,reachHeight} from '../engine/core/scratch/DLS27-field-167/predict.mjs'
-import {speed,to,wrap} from '../engine/core/scratch/DLS27-forecast-167/engine.mjs'
+import {speed,to,wrap,project} from '../engine/core/scratch/DLS27-forecast-167/engine.mjs'
 import clips from '../engine/core/scratch/DLS27-forecast-167/clips.json' with {type:'json'}
-import {ramp,smoothTurn,request} from '../engine/core/scratch/DLS27-reactions-167/model.mjs'
+import {ramp,smoothTurn,request,lineGoal,taskOrder} from '../engine/core/scratch/DLS27-reactions-167/model.mjs'
+import {D2} from '../engine/core/scratch/DLS27-static-167/model.mjs'
 import {groups} from '../engine/core/scratch/DLS27-contact-167/load.mjs'
 
 const T=Math.trunc
@@ -23,10 +24,11 @@ export function initialState(f,config={}){
   const {w,c,s,u,...current}=p
   const k=c(0x961),group=groups[p.anim]
   const locked=k>0&&k<=55&&['CONTROL','KICK','GKSAVE','TACKLE'].includes(group)
-  const D=clamp(p.D,0,18)
+  const D=f.enabled===false?0:clamp(p.D,0,18)
   return {...current,raw:Buffer.from(p.raw),anchor:p.point.slice(),has:p.id===owner,u:Buffer.from(u.subarray(0,128)),
    orders:Array.from({length:D},(_,i)=>order(p,D-i-1)),latency:D,
-   role:'observed',plan:[...p.goal,p.target],observedTask:p.task,
+   role:'observed',plan:[...p.goal,p.target],observedTask:p.task,marker:null,
+   supportTask:[1,2].includes(p.task)?p.task:0,
    lock:locked?{due:f.tick+k,group,clip:p.anim,kind:c(0x960),
      point:[w(0x988),w(0x98c),w(0x990)],release:group==='KICK'?resolve(f,p.id):null}:null}
  })
@@ -41,12 +43,17 @@ export function initialState(f,config={}){
  }
  const state={players,team,sign:g.sign,signs:f.sign.slice(),selected:f.selected,
   phase:f.phase,tick:f.tick,time:0,head,tab:tables(f),shapes,ground:f.ground.slice(),
-  ball:f.ball.slice(),owner,queues:readQueues(f),possession:null,flight:null,
+  ball:f.ball.slice(),owner,carrierOrigin:owner==null?null:pair(players[owner]),
+  queues:readQueues(f),possession:null,flight:null,
   controlReady:f.mask===f.touch&&(owner==null||f.players[owner].team!==team||owner===f.selected),
   terminal:false,history:[],corridor:[],contactEvent:null,
   uncertaintyTicks:config.uncertaintyTicks??0,assist:config.assist??2,
   inputDelay:config.inputDelay??2,lookahead:config.lookahead??180,
-  contested:f.owners.length>1?f.owners.slice():[],handoff:null}
+  contested:f.owners.length>1?f.owners.slice():[],handoff:null,
+  lines:[0,1].map(i=>({line:f.head.readInt32LE(8+4*i),future:f.head.readInt32LE(16+4*i)})),
+  observedPass:f.bp?.map(b=>({...b})),
+  support:f.head.readInt32LE(25776)===9?{source:'gesture',slot:f.head.readInt8(25852),since:f.tick}:null,
+  roles:[],shape:'track',halfLife:config.halfLife??390}
  state.possession=state.contested.length?'contested':side(state,owner)
  if(state.contested.length)state.controlReady=false
  return refresh(state)
@@ -65,6 +72,12 @@ export function fork(s){
   ball:s.ball.slice(),queues:{...s.queues},corridor:s.corridor.slice()}
 }
 export function ownerOf(s,id){
+ if(id!==s.owner){
+  s.support=null;s.drive=null
+  // A carrier's previous task point is not the start of a dribble.
+  s.carrierOrigin=id==null?null:pair(s.players[id])
+  if(id!=null)for(const p of s.players)if(p.active)p.anchor=pair(p)
+ }
  s.owner=id;s.possession=side(s,id);s.contested=[]
  for(const p of s.players)if(p.active)p.has=p.id===id
  if(id!=null)s.flight=null
@@ -73,7 +86,10 @@ export function ownerOf(s,id){
 // Stateful equivalent of route(), retaining residual velocity, body rotation,
 // smooth turn and the unconsumed order suffix across action boundaries.
 function move(p,override){
- p.orders.push(p.plan)
+ // U+808=0 rewrites the delayed suffix too. Under a direct joystick
+ // hypothesis it must not resurrect a pre-switch order on handoff.
+ if(override)p.orders.fill(override)
+ p.orders.push(override??p.plan)
  const delayed=p.orders.shift()
  const [gx,gy,raw]=override??delayed
  const goal=[gx,gy],target=clamp(raw,0,16384)
@@ -109,7 +125,7 @@ function move(p,override){
  if(!p.delay){p.end=pair(p);p.vel=p.old}
  p.speed=T(Math.hypot(p.vx,p.vy))
  if(p.eta>0&&p.eta<390)p.eta--
- p.pred=[p.x+15*p.vx,p.y+15*p.vy]
+ p.pred=project(p,15)
 }
 export function forecastPose(p,t,immediate=false){
  const q={...p,orders:p.orders.slice()}
@@ -117,7 +133,20 @@ export function forecastPose(p,t,immediate=false){
  return q
 }
 
+// One lazy trajectory per actor per decision node, never shared with a child.
+export function projectedXY(p){
+ const q={...p,orders:p.orders.slice()},points=[xy(p)]
+ return t=>{
+  while(points.length<=t){move(q,null);points.push(xy(q))}
+  return points[t]
+ }
+}
+
 export function advancePlayers(s,override){
+ // Retain the latest issued target until an event assigns another task.
+ // Otherwise forecastPose at a carry boundary can revert to a plan that
+ // predates the joystick update as soon as the delayed suffix ends.
+ if(override)s.players[s.selected].plan=override
  for(const p of s.players)if(p.active)move(p,p.id===s.selected?override:null)
  s.time++;s.tick++
 }
@@ -160,8 +189,13 @@ export function race(s){
   }
   const a=kept??early
   if(!a||a.k<1||a.k>=path.n)continue
+  // Use a read assignment only for this original free ball. A subsequent
+  // kick has no observed Bpass record even if it targets the same slot.
+  const bp=!s.time&&s.observedPass?.[p.team]
+  const assigned=bp?.on&&p.task===4&&p.slot===bp.slot&&bp.n>0&&bp.n<path.n
+  const order=assigned?taskOrder(p,4,p.point,{...bp,ballAtN:path.ball[bp.n]}):null
   ranks.push({id:p.id,k:a.k,point:path.ball[a.k].slice(0,3),locked:!!a.lock,
-   redirect:early?.k??null,retained:kept?.k??null})
+   redirect:early?.k??null,retained:kept?.k??null,order})
  }
  return ranks.sort((a,b)=>a.k-b.k||a.id-b.id)
 }
@@ -191,40 +225,159 @@ export function meet(p,goal,k,immediate=false){
  return run
 }
 
-function pressureTime(s,p,carrier){
- const a={...s.shapes.get(p.id),base:[p.delay,p.end[0]/Q,p.end[1]/Q,p.vel[0]/Q,p.vel[1]/Q]}
- const k=reach(a,carrier.x/Q,carrier.y/Q)
- const t=Math.min(k,p.latency)
- return reach(a,(carrier.x+carrier.vx*t)/Q,(carrier.y+carrier.vy*t)/Q)
+function etaAt(s,p,goal){
+ const a={...s.shapes.get(p.id),base:[p.delay,...pos(p.end),...pos(p.vel)]}
+ return reach(a,...pos(goal))
 }
+const eligible=(s,p)=>p.active&&p.slot&&!p.lock&&s.shapes.get(p.id).valid
+const bounded=([x,y])=>[clamp(T(x),1-38*Q,38*Q-1),clamp(T(y),1-57*Q,57*Q-1)]
+
+// At t=0 the two values are observed. Subsequently the second deepest
+// defender and its projection are a proxy, not a recovered team AI update.
+function lineContext(s,team){
+ const sign=s.signs[team]
+ if(!s.time)return {sign,...s.lines[team]}
+ const rivals=s.players.filter(p=>p.active&&p.team!==team)
+ const line=fn=>rivals.map(fn).sort((a,b)=>sign*(b-a))[1]??sign*57*Q
+ return {sign,line:line(p=>p.y),future:line(p=>p.pred[1])}
+}
+
+function supportRuns(s,carrier,team){
+ const ctx=lineContext(s,team),sign=ctx.sign
+ const teammates=s.players.filter(p=>p.team===team&&eligible(s,p)&&!p.has&&p.id!==s.selected)
+ const delta=[carrier.x-s.carrierOrigin[0],carrier.y-s.carrierOrigin[1]]
+ for(const p of teammates){
+  // Bound the translation by the distance that can be covered during
+  // lineGoal's 16-tick extrapolation interval. Keep the formation anchor.
+  const r=speed(p,8192)*16,k=Math.min(1,r/(D2(...delta)||1))
+  const task=p.supportTask,run=task===2
+  const point=bounded([p.anchor[0]+k*delta[0],p.anchor[1]+k*delta[1]])
+  if(run)point[1]=sign*Math.min(57*Q-1,Math.max(sign*point[1],sign*p.y+r))
+  const goal=lineGoal(p,point,{...ctx,offset:p.latency,projectedY:p.pred[1]}).goal
+  // Apply only the unconditional part of 7c55d8. The caller argument and
+  // e49ca0 are not observed, so larger requests may still be capped in DLS.
+  const level=request(p,point,task)
+  if(task===1&&D2(point[0]-p.x,point[1]-p.y)<5*Q)p.supportTask=0
+  assign(p,run?'run':'support',bounded(goal),p.supportTask,
+   !run&&level>=5931&&level<7709?5930:level)
+  p.point=point
+  p.marker=null
+ }
+}
+
+export function pressureOrder(s,carrier){
+ const lead=pair(forecastPose(carrier,15))
+ return s.players.filter(p=>eligible(s,p)&&p.team!==carrier.team)
+  .map(p=>({id:p.id,eta:etaAt(s,p,lead)}))
+  .sort((a,b)=>a.eta-b.eta||a.id-b.id)
+}
+
+// Maximum-cardinality timely coverage. Augmenting paths can free a marker
+// with a unique alternative instead of assigning the nearest twice. Earlier
+// threats retain priority when there are too few available defenders.
+function mark(s,carrier,defenders){
+ const sign=s.signs[carrier.team],goal=[0,sign*57*Q]
+ const threats=[]
+ for(const p of s.players){
+  if(p.team!==carrier.team||p.has||!eligible(s,p))continue
+  const future=forecastPose(p,15),at=pair(future)
+  const dx=goal[0]-at[0],dy=goal[1]-at[1],d=D2(dx,dy)||1
+  const k=Math.min(1,16384/d)
+  const cover=bounded([at[0]+dx*k,at[1]+dy*k])
+  // Earliest ideal flat delivery at the top B speed. A screening
+  // deadline, not a guarantee of which teammate will receive a pass.
+  const deadline=15+Math.ceil(D2(carrier.x-at[0],carrier.y-at[1])/16020)
+  const edges=defenders.map(q=>({p:q,t:etaAt(s,q,cover)}))
+   .filter(e=>e.t<=deadline)
+   .sort((a,b)=>a.t-b.t||Number(b.p.marker===p.id)-Number(a.p.marker===p.id)||a.p.id-b.p.id)
+  threats.push({id:p.id,cover,edges,d,deadline})
+ }
+ threats.sort((a,b)=>a.d-b.d||a.deadline-b.deadline||a.id-b.id)
+ const matches=new Map()
+ function insert(threat,visited){
+  for(const {p} of threat.edges){
+   if(visited.has(p.id))continue
+   visited.add(p.id)
+   const old=matches.get(p.id)
+   if(!old||insert(old,visited)){matches.set(p.id,threat);return true}
+  }
+  return false
+ }
+ for(const t of threats)insert(t,new Set())
+ for(const [id,t] of matches){
+  const p=s.players[id]
+  assign(p,'mark',t.cover,3,request(p,t.cover,3))
+  p.marker=t.id
+ }
+ return matches
+}
+
+function defendShape(s,carrier){
+ const team=1-carrier.team
+ const available=s.players.filter(p=>p.team===team&&eligible(s,p)&&p.id!==s.selected)
+ const reported=s.support&&team===s.team&&s.tick>=s.support.since?
+  available.find(p=>p.slot===s.support.slot):null
+ const lead=pressureOrder(s,carrier).find(x=>x.id!==s.selected)
+ // A selected defender is controlled by the proposed action. Calling a
+ // helper removes him from the matching, even if he previously marked a runner.
+ const presser=reported??(s.shape==='track'&&carrier.team===s.team?s.players[lead?.id]:null)
+ if(presser){
+  const goal=bounded(pair(forecastPose(carrier,presser.latency)))
+  assign(presser,reported?'helper':'pressure',goal,3,request(presser,goal,3))
+  presser.marker=carrier.id
+ }
+ const rest=available.filter(p=>p!==presser)
+ const matches=s.shape==='track'?mark(s,carrier,rest):new Map()
+ for(const p of rest)if(!matches.has(p.id)){
+  const goal=bounded(p.anchor)
+  assign(p,'screen',goal,0,request(p,goal,0))
+  p.marker=null
+ }
+}
+
 export function react(s,ranks=[]){
- for(const team of [0,1]){
-  const ps=s.players.filter(p=>p.active&&p.team===team)
-  const carrier=s.players[s.owner],candidate=ranks.find(r=>s.players[r.id].team===team&&
-   !s.players[r.id].lock&&!s.flight?.offside.includes(r.id))
-  const rivals=ps.filter(p=>p.slot&&s.shapes.get(p.id).valid)
-  const pressure=carrier&&carrier.team!==team?rivals.reduce((best,p)=>{
-   const eta=q=>pressureTime(s,q,carrier)
-   return !best||eta(p)<eta(best)?p:best
-  },null):null
-  for(const p of ps){
-   if(p.lock)continue
-   if(p.has){
-    const goal=[0,57*Q*s.signs[team]]
-    assign(p,'carrier',goal,0,8192)
-   }else if(candidate?.id===p.id){
-    p.eta=candidate.k
-    const goal=candidate.point.slice(0,2)
-    assign(p,'intercept',goal,4,meet(p,goal,candidate.k,p.id===s.selected))
-   }else if(p===pressure){
-    const goal=[carrier.x+carrier.vx*p.latency,carrier.y+carrier.vy*p.latency]
-    assign(p,'pressure',goal,3,request(p,goal,3))
-   }else if(p.role!=='observed'||p.task===4){
-    p.eta=390
-    const point=p.anchor??p.point
-    assign(p,'recover',point,0,request(p,point,0))
+ const old=s.players.map(p=>[p.role,p.marker,p.task])
+ const carrier=s.players[s.owner]
+ for(const p of s.players){
+  if(!p.active||p.lock)continue
+  if(p.id===s.selected&&!p.has&&carrier){
+   assign(p,'controlled',p.goal,p.task,p.target)
+   p.marker=null
+  }else if(p.has){
+   const goal=s.drive??[0,57*Q*s.signs[p.team]]
+   assign(p,'carrier',goal,0,8192)
+   p.marker=null
+  }
+ }
+ if(carrier){
+  supportRuns(s,carrier,carrier.team)
+  defendShape(s,carrier)
+ }else{
+  for(const team of [0,1]){
+   const available=ranks.filter(r=>s.players[r.id].team===team&&
+    !s.players[r.id].lock&&!s.flight?.offside.includes(r.id))
+   const candidate=available.find(r=>r.order)??available[0]
+   for(const p of s.players){
+    if(!p.active||p.team!==team||p.lock)continue
+    if(candidate?.id===p.id){
+     p.eta=candidate.k
+     const goal=candidate.order?.goal??candidate.point.slice(0,2)
+     const k=clamp(candidate.order?.solverTicks??candidate.k,1,390)
+     const run=meet(p,goal,k,!!candidate.order||p.id===s.selected)
+     assign(p,'intercept',goal,4,candidate.order?Math.max(5930,run):run)
+     if(candidate.order)p.orders.fill(p.plan)
+     p.marker=null
+    }else if(['carrier','intercept','helper','pressure'].includes(p.role)||p.task===4){
+     p.eta=390
+     assign(p,'recover',p.anchor,0,request(p,p.anchor,0))
+     p.marker=null
+    }
    }
   }
  }
+ const changes=s.players.filter(p=>p.active&&
+  (old[p.id][0]!==p.role||old[p.id][1]!==p.marker||old[p.id][2]!==p.task))
+  .map(p=>({id:p.id,role:p.role,mark:p.marker,task:p.task}))
+ if(changes.length)s.roles=[...s.roles,{tick:s.tick,changes}]
 }
 

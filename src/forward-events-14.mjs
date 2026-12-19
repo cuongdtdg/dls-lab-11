@@ -4,6 +4,7 @@ import catalog from '../engine/core/scratch/DLS27-contact-167/prior-db.json' wit
 import {D2,gate,point} from '../engine/core/scratch/DLS27-static-167/model.mjs'
 import {fork,refresh,react,race,meet,pos,units,advancePlayers,limit,ownerOf} from './forward-state-14.mjs'
 import {consume,inputTick,opening,kick,controlWitness,keyOf,activeKeys,releaseSet} from './forward-kick-14.mjs'
+import {command as aim} from '../engine/core/scratch/DLS27-contact-167/model.mjs'
 
 const T=Math.trunc
 const gap=(p,b)=>D2(p.x-b[0],p.y-b[1])
@@ -218,6 +219,59 @@ function resolveDue(s,due){
  return [disputed(s,[p.id],l.group)]
 }
 
+// Joint evolution up to a visible event. AI intentions are hypotheses
+// expressed in equivalent mechanical commands. No human packet is forged
+// for the other team and no opponent intent is chosen by the maximizer.
+function defend(s,a,response){
+ const carrier=s.players[s.owner],defender=s.players[s.selected]
+ const attempt=response.intent
+ const q=attempt?.key?{aim:aim(attempt.deg),power:attempt.n,key:attempt.key,left:105}:null
+ const ready=Math.max(1,carrier.delay,carrier.latency)
+ const target=units(a.target)
+ const override=[...target,meet(defender,target,a.arrive??a.duration,true)]
+ if(!a.support)s.support=null
+ else if(!s.support&&response.helper!=null){
+  s.support={slot:s.players[response.helper].slot,since:s.tick+a.supportDelay,source:'hypothesis'}
+ }
+ s.drive=attempt?.target?units(attempt.target):carrier.goal.slice()
+ react(s)
+ let pending=null
+ const until=Math.max(a.duration,q?ready:0)
+ for(let i=1;i<=until||pending;i++){
+  // Apply the original plan, including its reaction delay. On the world
+  // clock both teams move before either side is given a contact.
+  if(i>1&&(s.support?.since===s.tick||i===16))react(s)
+  inputTick(s,a,i)
+  const end=advance(s,override,!!pending||!!carrier.lock)
+  if(end)return [end]
+  const due=scheduled(s)
+  if(due.length){
+   if(pending?.due===s.tick)return [disputed(s,[carrier.id,...due.map(d=>d.p.id)],'simultaneous-kick')]
+   return resolveDue(s,due)
+  }
+  const hit=physical(s,null)
+  if(hit)return hit
+  if(q&&i===ready&&!carrier.lock){
+   pending=opening(s,carrier,q)
+   if(pending)s.formation={opening:pending.start,due:pending.due,key:q.key,power:q.power,ai:true}
+   else return [finish(s,'opponent-clip-unknown',{attempt},true)]
+  }
+  if(pending&&s.tick>=pending.due){
+   const r=kick(s,carrier,pending,q)
+   if(!r){
+    if(!nearby(carrier,s.ball))ownerOf(s,null)
+    return [finish(s,'opponent-clip-unknown',{attempt},true)]
+   }
+   // After a visible pass the next decision may intercept in flight.
+   // Finish shots through the same moving keeper and frame gates.
+   if(r.code===2)return released(s,carrier,r)
+   flightStart(s,carrier,r)
+   return [finish(s,'opponent-release',{release:r})]
+  }
+ }
+ return [finish(s,'opponent-carry')]
+}
+
 function run(s,a,alternatives){
  const p=s.players[s.selected],incoming=s.owner==null
  const control=a.family==='intercept'
@@ -229,12 +283,14 @@ function run(s,a,alternatives){
  }else react(s)
  let pending=null,packet=null,clear=null
  const release=a.charging?a.n-a.prefix+1:a.buffered?1:s.inputDelay+a.n
- const until=a.key?release+105:control?s.lookahead:a.duration
+ const arrival=a.arrive??p.eta
+ const until=a.key?release+105:control?Math.min(s.lookahead,Math.max(15,arrival||0)):a.duration
  const target=a.target&&units(a.target)
- const command=a.key||a.family==='wait'?null:[...target,control&&p.eta>0&&p.eta<=s.lookahead?
-  meet(p,target,p.eta,true):a.run??8192]
+ const command=a.key||a.family==='wait'?null:[...target,control&&arrival>0&&arrival<=s.lookahead?
+  meet(p,target,arrival,true):a.run??8192]
  const dir=a.deg*Math.PI/180
  for(let i=1;i<=until;i++){
+  if(i===16&&s.owner!=null&&!pending&&!p.lock)react(s)
   const q=inputTick(s,a,i)
   if(q?.cleared)clear=q
   if(q?.power)packet=q
@@ -283,13 +339,16 @@ function run(s,a,alternatives){
   }
   const event=physical(s,pending&&pending.start<=s.tick?p.id:null)
   if(event)return event
+  if(control&&s.flight&&s.tick-s.flight.rankedAt>=15)revisit(s)
+  if(control&&i>=15&&(i>=arrival||s.players.some(q=>q.role==='intercept'&&q.eta===0)))
+   return [finish(s,'reassess-flight')]
   if(a.key&&i>=release&&!q?.power)return [finish(s,'queue-expired')]
   if(a.key&&packet&&!pending&&p.has&&!p.lock)return [finish(s,'no-compatible-clip',{},true)]
  }
- return [finish(s,control?'intercept-horizon':a.family+'-end',{},control||!!a.key)]
+ return [finish(s,control?'intercept-horizon':a.family+'-end',{},!!a.key)]
 }
 
-export function transitionAction(state,action){
+export function simulateResponse(state,action,response){
  if(state.terminal||!state.controlReady||action.actor!==state.selected)return []
  if(!['carry','intercept','press','cover','wait','queued',...Object.keys(keyOf)].includes(action.family))return []
  if(action.key!==keyOf[action.family]&&action.family!=='queued')return []
@@ -308,14 +367,16 @@ export function transitionAction(state,action){
     action.family==='intercept'&&state.owner!=null||
     ['press','cover'].includes(action.family)&&state.possession!=='opponent')return []
  const start=state.tick,s=fork(state)
+ s.shape=response.shape??'track'
  s.formation=null;s.corridor=[]
  const branches=[]
- const outcomes=run(s,action,branches)
+ const outcomes=s.possession==='opponent'&&['press','cover'].includes(action.family)?
+  defend(s,action,response):run(s,action,branches)
  branches.push(...outcomes)
- return branches.map(({response,state:next})=>{
+ return branches.map(({response:event,state:next})=>{
   const duration=next.tick-start
-  const history=[...state.history,{action,response:response.label,duration,tick:next.tick,
+  const history=[...state.history,{action,response:event.label,duration,tick:next.tick,
    formation:next.formation,release:next.lastKick?.tick>start?next.lastKick:null}]
-  return {response:{...response,duration},state:{...next,history}}
+  return {scenario:response.id,response:{...event,duration},state:{...next,history}}
  })
 }

@@ -176,9 +176,12 @@ export function loftProposal(distance,ground){
   for(let n=1;n<=30;n++){
    const v=loft(8192,interp(n,0,30,3471,20292))
    let b=vector([0,0,4119],v,[T(v[1]/8),0,0])
-   let ticks=0
-   do{b=step(b,ground);ticks++}while(ticks<180&&b[2]>4119)
-   rows.push({n,length:pos(b)[1],ticks,height:b[2]/Q})
+   const samples=[]
+   do{
+    b=step(b,ground)
+    samples.push([b[1]/Q,b[2]/Q])
+   }while(samples.length<180&&b[2]>4119)
+   rows.push({n,length:pos(b)[1],ticks:samples.length,height:b[2]/Q,samples})
   }
   landing.set(key,rows)
  }
