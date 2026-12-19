@@ -88,24 +88,31 @@ function flightStart(s,p,release){
  react(s,ranks)
 }
 
+const savesById=new Map(catalog.save.map(c=>[c.id,c]))
 // Same clip filters as prior.keeper, evaluated at the displaced keeper
 // and actual ball of this tick, never at a guessed action endpoint.
 function keeperOpportunity(s){
  if(!s.flight||s.flight.saveConsidered)return null
  const g=s.players[s.flight.keeper],b=s.ball,j=s.tick-s.flight.start
- if(!g||j>130||g.delay||g.lock||b[2]>=4*Q)return null
+ if(!g||j>130||g.lock||b[2]>=4*Q)return null
+ // A pose completion delay excludes opening a NEW dive. It is not a
+ // refractory period for the dive already visible before the release.
+ // No onset tick is known, so this remains a possible contact only.
+ const active=g.delay>0&&g.mode===14?savesById.get(g.anim):null
+ if(g.delay&&!active)return null
  const d=Math.hypot(b[0]-g.x,b[1]-g.y)
  if(d>=4*Q)return null
  const size=g.u.readUInt16LE(120)
  let best=null
- for(const clip of catalog.save){
-  if(j<clip.k-4||b[9]>clip.limit)continue
+ for(const clip of active?[active]:catalog.save){
+  if((!active&&j<clip.k-4)||b[9]>clip.limit)continue
   for(let i=0;i<clip.points.length;i++){
    const dz=b[2]-slotHeight(clip,i,size)
    if(dz< -4096||dz>16384)continue
    const [x,y]=clip.points[i]
    const miss=Math.max(0,d-T(Math.hypot(x,y)*381/128*size/128))
-   if(miss<=Q/2&&(!best||miss<best.miss))best={id:clip.id,i,dz,miss,j,idKeeper:g.id}
+   if(miss<=Q/2&&(!best||miss<best.miss))best={id:clip.id,i,dz,miss,j,idKeeper:g.id,
+    basis:active?'observed-dive':'prospective-dive'}
   }
  }
  if(!best)return null

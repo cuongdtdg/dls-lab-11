@@ -17,7 +17,12 @@ export {initialState,observationIssue}
 export {defaults} from './forward-state-14.mjs'
 function project(v,p,time){
  const paths=v.paths??=new Map()
- if(!paths.has(p.id))paths.set(p.id,projectedXY(p))
+ // A node's nominal view owns all of its paths. The caller may hold
+ // a pre-reaction player with the same id but different delayed orders.
+ if(!paths.has(p.id)){
+  const actor=v.people.find(a=>a.id===p.id)
+  paths.set(p.id,projectedXY(actor.p))
+ }
  return paths.get(p.id)(Math.min(LAST_TICK,Math.max(0,Math.round(time))))
 }
 const rows=18,cols=27
@@ -61,6 +66,15 @@ function cell(s,v,at,time=0,height=0,exclude=null,offside=s.flight?.offside){
  const unknown=time>LAST_TICK||own.earliest===NO_ETA&&foe.earliest===NO_ETA
  return {x:at[0],y:at[1],time,height,own,foe,...margin,attack,counter,unknown,
   classification:unknown?'unknown':margin.lower>0?'own-edge':margin.upper<0?'opponent-edge':'contested'}
+}
+
+// Same estimator as the map without rounding a predicted contact to a
+// grid centre. The input point and height are in pitch units.
+export function controlAt(s,{at,time,height}){
+ if(!Number.isInteger(time)||time<0||time>LAST_TICK||!Number.isFinite(height)||
+    at?.length!==2||!at.every(Number.isFinite))throw RangeError('control point')
+ const {preview,v}=projection(s)
+ return cell(preview,v,at,time,height,s.flight&&!s.flight.separated?s.flight.source:null)
 }
 
 export function fieldFor(s,corridor=[]){
@@ -444,12 +458,15 @@ function exposure(s,child,ctx,halfLife){
 // Reserve a representative of each materially different tactical intent.
 // Then take the Pareto front of the cheap delivery screen. No pruning
 // certificate is inferred from the proposal metrics.
+function commandId(a){
+ return [a.actor,a.family,a.key,a.n,command(a.deg??0),!!a.support,a.duration,a.run,
+  a.key?null:a.target?.map(x=>Math.round(x*Q)),a.arrive].join('/')
+}
 function shortlist(options){
  const ordered=[],seen=new Set()
  function add(a){
   if(!a)return
-  const id=[a.family,a.key,a.n,command(a.deg??0),a.support,
-   a.key?null:a.target?.map(x=>Math.round(x*Q)),a.arrive].join('/')
+  const id=commandId(a)
   if(seen.has(id))return
   seen.add(id);ordered.push(a)
  }
@@ -650,7 +667,10 @@ export function forwardAction(frame,candidate,config={}){
   ['actor','key','n','deg','receiver','arrive','duration','reason','marker','prefix'].every(k=>
    candidate[k]==null||candidate[k]===a[k])&&
   (!candidate.target||a.target&&dist(a.target,candidate.target)===0))
- if(matches.length!==1)return {stage:'unavailable',reason:matches.length?'ambiguous-candidate':'candidate'}
+ // A cut and an ordinary interception can describe the identical input.
+ // Ambiguity is mechanical, not the number of tactical descriptions.
+ if(new Set(matches.map(commandId)).size!==1)
+  return {stage:'unavailable',reason:matches.length?'ambiguous-candidate':'candidate'}
  const [action]=matches
  const menu=scenarios(ctx.state,metrics)
  const branches=simulateMenu(ctx.state,action,menu).map(x=>({
