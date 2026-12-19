@@ -1,245 +1,362 @@
-// Unified, offline decision core. It consumes a decoded DLS frame and returns
-// a plan description. It does not send controls, open devices, read replay, or
-// start a game.
-import {build, reach, control, dist, inside} from './space.mjs'
-import {prepare, valueAt, threat, windowAt} from './territory.mjs'
-import {attack} from './offense.mjs'
-import {defend} from './defense.mjs'
-import {arrivalNow} from '../engine/index.mjs'
-import {Pilot} from './pilot.mjs'
-import {beliefFromFrame, makeAction, planAndOr, controlMarginBounds, lexCompare} from '../research/decision-model-13.mjs'
-import {Q} from '../engine/index.mjs'
+// Stateful offline DLS forward model and planner.
+// This file intentionally has no actuator, device, replay, clock or game I/O.
+import {Q, step, readQueues, transition} from '../engine/index.mjs'
+import {route} from '../engine/core/scratch/DLS27-field-167/predict.mjs'
+import {liftB, shotParams, shotBall} from '../engine/core/scratch/DLS27-forecast-167/engine.mjs'
+import {build, reach, dist, angle, inside} from './space.mjs'
+import {prepare, threat} from './territory.mjs'
+import {valueAt} from './opportunity.mjs'
+import {controlMarginBounds} from '../research/decision-model-13.mjs'
 
 const GRID={cols:27,rows:18,width:76,height:114}
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x))
 const finite=(x,d=0)=>Number.isFinite(x)?x:d
-const xy=p=>[p.x/Q,p.y/Q]
-const clone=x=>x==null?x:JSON.parse(JSON.stringify(x))
+const copyArray=a=>Array.isArray(a)?a.slice():a
+const degToEngine=d=>Math.round(8192+d*16384/360)&16383
 
-function possessionMode(f,s){
- const owner=f.owners?.length===1?f.owners[0]:null
- const selected=f.players?.[f.selected]
- const own=owner!=null&&f.players?.[owner]?.team===selected?.team
- return {owner,own,contested:(f.owners?.length??0)>1,incoming:!owner&&selected?.task===4}
+function cloneActor(a){
+ return {...a,p:{...a.p},base:copyArray(a.base),keep:copyArray(a.keep),r:a.r,drift:a.drift}
 }
 
-function chaseContext(f,s){
- const arrival=arrivalNow(f)
- const rank=arrival?.ranks?.find(x=>x.id===f.selected)
- const to=rank?.xy?[rank.xy[0]/Q,rank.xy[1]/Q]:s.me?.xy??[f.ball[0]/Q,f.ball[1]/Q]
- return {intercept:true,kind:'Đón bóng',deg:0,to,eta:rank?.k??s.me?.p?.eta??0,
-   margin:rank?.margin??391,value:threat(s,to,rank?.k??0),reason:'Tiếp cận corridor',safe:true}
+function stateView(state){
+ // territory.mjs consumes the same actor shape as space.build(). Keep the
+ // state-owned position authoritative and derive xy for that read-only view.
+ const actors=state.actors.map(a=>({...a,xy:[a.x,a.y]}))
+ const friends=actors.filter(a=>a.team===state.team)
+ const foes=actors.filter(a=>a.team!==state.team)
+ const me=actors.find(a=>a.id===state.selected)??actors[0]
+ return {...state,people:actors,friends,foes,me,base:me?[me.x,me.y]:[0,0],end:[0,state.sign*57]}
 }
 
-function candidateRows(f,s){
- const mode=possessionMode(f,s),chase=chaseContext(f,s),pilot=new Pilot()
- if(!mode.own&&mode.owner!=null){
-  return defend(prepare(s),s.people.find(x=>x.id===mode.owner),null,pilot).actions
+function initialState(frame,config={}){
+ const geometry=prepare(build(frame))
+ const owner=frame.owners?.length===1?frame.owners[0]:null
+ const actors=geometry.people.map(a=>({
+  id:a.id,team:a.p.team,slot:a.p.slot,own:a.own,valid:a.valid,p:a.p,
+  x:a.xy[0],y:a.xy[1],z:a.p.z/Q,vx:a.p.vx/Q,vy:a.p.vy/Q,
+  angle:a.p.angle,mode:a.p.mode,anim:a.p.anim,task:a.task,energy:a.p.energy,
+  has:a.p.has,r:a.r,drift:a.drift,delay:0,base:[0,a.xy[0],a.xy[1],a.p.vx/Q,a.p.vy/Q],
+  keep:[0,a.xy[0],a.xy[1],a.p.vx/Q,a.p.vy/Q],
+  goal:[clamp(a.xy[0]+a.p.vx/Q*30,-37.5,37.5),clamp(a.xy[1]+a.p.vy/Q*30,-56.5,56.5)],
+  run:a.p.run,smooth:a.p.smooth
+ }))
+ const selected=frame.selected
+ const team=frame.players[selected].team
+ return {
+  frame,ground:frame.ground,sign:geometry.sign,team,selected,controlReady:true,
+  selectedHypothesis:selected,phase:frame.phase,tick:frame.tick,time:0,
+  ball:frame.ball.slice(),actors,owner,
+  possession:owner==null?'free':frame.players[owner].team===team?'ours':'opponent',
+  queues:readQueues(frame),contact:null,contactEvent:null,
+  tasks:Object.fromEntries(actors.map(a=>[a.id,{engine:a.task,role:'observed'}])),
+  history:[],terminal:false,
+  uncertaintyTicks:config.uncertaintyTicks??0
  }
- if(mode.own||mode.incoming){
-  const result=attack(s,mode.incoming,chase,pilot)
-  return result.actions
- }
- return [chase]
 }
 
-function family(row){
- if(!row)return 'wait'
- if(row.shot)return 'shot'
- if(row.kind==='Dẫn bóng')return 'carry'
- if(row.kind==='Khống chế')return 'control'
- if(row.kind==='Áp sát')return 'press'
- if(row.kind==='Bọc lót')return 'support'
- if(row.key==='C'||/bổng|Tạt|Chọc khe/.test(row.kind??''))return 'loftPass'
- if(row.key==='B')return 'groundPass'
- return 'other'
+function actorTarget(actor){
+ return actor.goal??[actor.x,actor.y]
 }
 
-function tacticalState(belief,s,action,response){
- const f=s.f, mode=possessionMode(f,s)
- const selectedHypothesis=response.owner??f.selected
- const awaitObservation=selectedHypothesis!==f.selected&&response.possession==='ours'
- const next={
-  belief,
-  family:family(action),
-  label:response.label,
-  time:finite(response.duration,action.time??action.eta??30),
-  owner:response.owner??mode.owner,
-  possession:response.possession??(mode.own?'ours':'unknown'),
-  ball:response.ball??f.ball,
-  target:response.target??action.to??null,
-  corridor:response.corridor??[],
-  responseClass:response.responseClass??'supported',
-  terminal:!!response.terminal||awaitObservation,
-  selectedHypothesis,
-  awaitObservation,
-  controlField:null,
-  history:[...(belief.history?.transitions??[]),{family:family(action),response:response.label}]
+// Uses the recovered route model when the actor has a supported movement mode.
+// The fallback is a bounded kinematic step for actors without a route clip.
+function advanceActor(actor,target,ticks){
+ const a=cloneActor(actor),dt=Math.max(0,Math.floor(ticks))
+ if(!dt)return a
+ const p={...a.p,x:Math.round(a.x*Q),y:Math.round(a.y*Q),vx:Math.round(a.vx*Q),vy:Math.round(a.vy*Q),
+  angle:a.angle,run:a.run,drift:[Math.round(a.vx*Q),Math.round(a.vy*Q)],smooth:a.smooth,
+  goal:[Math.round(target[0]*Q),Math.round(target[1]*Q)],target:a.p.target??8192}
+ let path=null
+ try{path=route(p,dt,false)}catch{path=null}
+ if(path?.length){
+  const last=path.at(-1),prev=path.at(-2)??[p.x,p.y]
+  a.x=last[0]/Q;a.y=last[1]/Q
+  a.vx=(last[0]-prev[0])/Q;a.vy=(last[1]-prev[1])/Q
+  a.run=last[2]??a.run;a.goal=target
+ }else{
+  const dx=target[0]-a.x,dy=target[1]-a.y,d=Math.hypot(dx,dy)||1
+  const speed=Math.max(.01,Math.hypot(a.vx,a.vy),finite(a.r?.[1],0)/Q)
+  const move=Math.min(d,speed*dt)
+  a.x+=dx/d*move;a.y+=dy/d*move;a.vx=dx/d*speed;a.vy=dy/d*speed;a.goal=target
  }
+ a.base=[0,a.x,a.y,a.vx,a.vy];a.keep=a.base.slice();a.p={...a.p,x:Math.round(a.x*Q),y:Math.round(a.y*Q),vx:Math.round(a.vx*Q),vy:Math.round(a.vy*Q)}
+ return a
+}
+
+function advanceAll(state,ticks,controlledTarget=null){
+ const next={...state,actors:state.actors.map(cloneActor),time:state.time+ticks,tick:state.tick+ticks}
+ next.actors=next.actors.map(a=>{
+  const target=a.id===state.selected&&controlledTarget?controlledTarget:actorTarget(a)
+  return advanceActor(a,target,ticks)
+ })
+ // A free or opponent-controlled ball continues through the physics step.
+ // A possession response may replace it with an explicit contact point later.
+ if(state.possession==='free'||state.possession==='opponent'){
+  next.ball=state.ball.slice()
+  for(let i=0;i<ticks;i++)next.ball=step(next.ball,state.ground)
+ }
+ next.queues=state.queues
  return next
 }
 
-function actionBounds(row,s,belief){
- const mode=possessionMode(s.f,s)
- const ready=mode.own||mode.incoming||family(row)==='press'||family(row)==='support'
- const selected=s.f.selected
- const target=row.to??row.fastAt??row.aimPoint??null
- const duration=Math.max(1,Math.ceil(row.time??row.eta??30))
- const action=makeAction({
-  family:family(row)==='loftPass'?'loftPass':family(row)==='groundPass'?'groundPass':
-    family(row)==='shot'?'shot':family(row)==='carry'?'carry':family(row)==='press'?'press':
-    family(row)==='support'?'support':family(row)==='control'?'intercept':'carry',
-  actor:selected,target,parameters:{key:row.key??null,n:row.n??null,deg:row.deg??null},
-  commitment:{start:0,cancelDeadline:Math.max(0,duration-2),releaseDeadline:duration},
-  interruptibility:row.key?'committed':'interruptible',
-  evidenceRequired:['selected','queue','ownership'],
-  preconditions:()=>ready,
-  transition:(state, response)=>tacticalState(state,s,row,response)
- })
- return {action,row,duration,target}
+function launchBall(state,actor,action){
+ const origin=state.ball.slice()
+ const theta=degToEngine(action.deg)
+ if(action.family==='shot'&&actor?.p){
+  try{return shotBall(origin,actor.p,theta,shotParams(actor.p,action.n,false))}catch{}
+ }
+ const n=clamp(action.n??10,1,30)
+ const speed=action.family==='groundPass'?liftB(n):action.family==='loftPass'?Math.trunc(3471+(20292-3471)*n/30):Math.trunc(5340+(21092-5340)*n/30)
+ const vz=action.family==='loftPass'?Math.trunc(speed*.44):Math.trunc(speed*215/2048)
+ const horizontal=Math.sqrt(Math.max(0,speed*speed-vz*vz))
+ const rad=theta*Math.PI/8192
+ const vx=Math.trunc(horizontal*Math.sin(rad)),vy=-Math.trunc(horizontal*Math.cos(rad))
+ return [...origin,vx,vy,vz,Math.trunc(vy/8),-Math.trunc(vx/8),0,Math.trunc(Math.hypot(vx,vy,vz))]
 }
 
-function responseSet(s,row,belief){
- const fam=family(row), duration=Math.max(1,Math.ceil(row.time??row.eta??30))
- const corridor=(row.preview??[]).map((at,i)=>({at:[at[0],at[1]],time:(i+1)*4,height:at[2]}))
- const base={duration,ball:row.launch??s.f.ball,target:row.to??null,corridor}
- if(fam==='shot'){
-  const branches=[]
-  branches.push({...base,label:'goal-corridor',responseClass:row.gk?'supported':'forced',possession:'terminal',terminal:!row.gk})
-  if(row.gk||row.uncertain)branches.push({...base,label:'keeper-intervention',responseClass:'supported',possession:'free',terminal:true})
-  if(row.frameGap<=0||row.narrow)branches.push({...base,label:'blocked-or-wide',responseClass:'supported',possession:'free',terminal:true})
-  return branches
- }
- if(fam==='groundPass'||fam==='loftPass'){
-  const branches=[]
-  if(row.receiver!=null&&row.margin>0&&row.fast>0)
-    branches.push({...base,label:'receiver-contact',owner:row.receiver,possession:'ours',responseClass:'forced'})
-  if(row.receiver!=null&&row.margin<=0)
-    branches.push({...base,label:'duel-at-contact',owner:null,possession:'contested',responseClass:'supported',terminal:true})
-  if(row.fast<=0||row.uncertain)
-    branches.push({...base,label:'opponent-interception',owner:null,possession:'opponent',responseClass:'supported',terminal:true})
-  branches.push({...base,label:'no-contact',owner:null,possession:'free',responseClass:'speculative',terminal:true})
-  return branches
- }
- if(fam==='carry'||fam==='control'){
-  const branches=[{...base,label:'continue-under-control',owner:s.f.selected,possession:'ours',responseClass:'forced'}]
-  if(row.uncertain||row.margin<=0)
-    branches.push({...base,label:'pressure-or-duel',owner:null,possession:'contested',responseClass:'supported',terminal:true})
-  branches.push({...base,label:'lost-control',owner:null,possession:'opponent',responseClass:'speculative',terminal:true})
-  return branches
- }
- if(fam==='press'||fam==='support'){
-  return [
-   {...base,label:'defensive-task-holds',possession:'free',responseClass:'forced'},
-   {...base,label:'carrier-escapes',possession:'opponent',responseClass:'supported',terminal:true},
-   {...base,label:'support-delayed',possession:'free',responseClass:'speculative'}
-  ]
- }
- return [{...base,label:'unmodeled-response',possession:'unknown',responseClass:'speculative'}]
+function ballPath(ball,ground,horizon=180){
+ const path=[ball],b0=ball.slice();let b=b0
+ for(let i=1;i<=horizon;i++){b=step(b,ground);path.push(b);if(Math.abs(b[0])>=38*Q||Math.abs(b[1])>=57*Q)break}
+ return path
 }
 
-function controlField(s,belief,corridor=[],uncertaintyTicks=0){
- const values=[]
- const own=s.people.filter(a=>a.own&&a.valid),foes=s.people.filter(a=>!a.own&&a.valid)
- const horizon= corridor.length ? Math.max(...corridor.map(x=>x.time??0)) : 0
+function targetFor(actor,lead=18){return [actor.x+actor.vx*lead,actor.y+actor.vy*lead]}
+function forwardTeammates(state){
+ const me=state.actors.find(a=>a.id===state.selected)
+ return state.actors.filter(a=>a.team===state.team&&a.id!==state.selected&&a.valid)
+  .map(a=>({...a,lead:targetFor(a),forward:((a.y-me.y)*state.sign)}))
+  .filter(a=>inside(a.lead)).sort((a,b)=>b.forward-a.forward)
+}
+
+function generateActions(state,config={}){
+ if(state.terminal||!state.controlReady)return []
+ const me=state.actors.find(a=>a.id===state.selected)
+ if(!me||!me.valid)return []
+ const actions=[]
+ if(state.possession==='ours'&&state.owner===me.id){
+  const baseAngle=angle([0,0],[me.vx,me.vy])
+  for(const d of [baseAngle,baseAngle+35,baseAngle-35,baseAngle+90,baseAngle-90]){
+   const rad=d*Math.PI/180,stepLen=clamp(Math.hypot(me.vx,me.vy)*30,4,12)
+   const to=[me.x-Math.sin(rad)*stepLen,me.y+Math.cos(rad)*stepLen]
+   if(inside(to))actions.push({family:'carry',actor:me.id,target:to,deg:d,n:0,duration:30,kind:'Dẫn bóng'})
+  }
+  const mates=forwardTeammates(state)
+  for(const a of mates.slice(0,4)){
+   const d=dist(me.xy??[me.x,me.y],a.lead),deg=angle([me.x,me.y],a.lead)
+   actions.push({family:'groundPass',actor:me.id,target:a.lead,receiver:a.id,deg,n:clamp(Math.round(5+d*.35),4,25),duration:Math.max(12,Math.ceil(d/.45)),kind:'Chuyền sệt'})
+   if(d>14)actions.push({family:'loftPass',actor:me.id,target:a.lead,receiver:a.id,deg,n:clamp(Math.round(7+d*.3),6,28),duration:Math.max(15,Math.ceil(d/.35)),kind:'Chuyền bổng'})
+  }
+  const goal=[0,state.sign*57],gd=dist([me.x,me.y],goal)
+  if(gd<40){for(const x of [-3,0,3]){const target=[x,state.sign*57],deg=angle([me.x,me.y],target)
+   actions.push({family:'shot',actor:me.id,target,deg,n:clamp(Math.round(5+gd*.27),4,20),duration:24,kind:'Sút'})}}
+ }else if(state.possession==='opponent'&&state.owner!=null){
+  const owner=state.actors.find(a=>a.id===state.owner)
+  if(owner){
+   actions.push({family:'press',actor:me.id,target:[owner.x,owner.y],deg:angle([me.x,me.y],[owner.x,owner.y]),n:0,duration:20,kind:'Áp sát'})
+   actions.push({family:'cover',actor:me.id,target:[owner.x,owner.y+state.sign*5],deg:angle([me.x,me.y],[owner.x,owner.y+state.sign*5]),n:0,duration:20,kind:'Chặn cửa'})
+  }
+ }else{
+  actions.push({family:'intercept',actor:me.id,target:[state.ball[0]/Q,state.ball[1]/Q],deg:0,n:0,duration:20,kind:'Đón bóng'})
+ }
+ return actions.slice(0,config.maxCandidates??24)
+}
+
+function contactTimes(state,target){
+ const own=state.actors.filter(a=>a.team===state.team&&a.valid).map(a=>({id:a.id,t:reach(a,target)}))
+ const opp=state.actors.filter(a=>a.team!==state.team&&a.valid).map(a=>({id:a.id,t:reach(a,target)}))
+ own.sort((a,b)=>a.t-b.t);opp.sort((a,b)=>a.t-b.t)
+ return {own:own[0]??{id:null,t:391},opp:opp[0]??{id:null,t:391}}
+}
+
+function actionKey(action){
+ if(action.key)return action.key
+ if(action.family==='loftPass')return 'C'
+ if(action.family==='groundPass'||action.family==='shot')return 'B'
+ return null
+}
+
+// Keep the input queue in the child state. This is a pure packet transition,
+// not a device call. It prevents a future action from being planned as if the
+// previous press had already disappeared.
+function queueAfter(state,action,ticks){
+ const key=actionKey(action)
+ if(!key||!state.queues?.[key])return state.queues
+ let queues=state.queues
+ const angleValue=degToEngine(action.deg??0)
+ for(let i=0;i<Math.max(1,ticks);i++){
+  const edge={}
+  edge[key]=i===ticks-1?{released:true}:i===0?{pressed:true,held:true}:{held:true}
+  queues=transition(queues,edge,angleValue,true).queues
+ }
+ return queues
+}
+
+function tasksAfter(state,action,response){
+ const tasks=Object.fromEntries(Object.entries(state.tasks??{}).map(([id,t])=>[id,{...t}]))
+ const set=(id,role)=>{if(id!=null)tasks[id]={...(tasks[id]??{}),role}}
+ if(action.family==='carry')set(action.actor,'carrier')
+ if(action.family==='press')set(action.actor,'press')
+ if(action.family==='cover')set(action.actor,'cover')
+ if(action.family==='intercept')set(action.actor,response.owner===action.actor?'intercept':'recover')
+ if(action.family==='shot')set(action.actor,'shot')
+ if(action.receiver!=null)set(action.receiver,response.owner===action.receiver?'receiver':'contested-receiver')
+ if(response.owner!=null&&response.owner!==action.actor&&action.family!=='shot')set(response.owner,'carrier')
+ return tasks
+}
+
+function nextStateFor(state,action,response,updated){
+ const next={...updated,history:[...state.history,{action:action.family,response:response.label,time:updated.time}],
+  contact:response.label}
+ if(Object.hasOwn(response,'owner'))next.owner=response.owner
+ if(Object.hasOwn(response,'possession'))next.possession=response.possession
+ if(Object.hasOwn(response,'selected')){
+  next.selected=response.selected
+  next.selectedHypothesis=response.selected
+ }
+ if(Object.hasOwn(response,'controlReady'))next.controlReady=response.controlReady
+ next.queues=queueAfter(state,action,Math.max(1,updated.time-state.time))
+ next.tasks=tasksAfter(state,action,response)
+ next.contactEvent={label:response.label,actor:response.owner??null,tick:updated.tick,ball:(response.ball??updated.ball).slice()}
+ if(!Object.hasOwn(response,'ball')&&next.owner!=null){
+  const owner=next.actors.find(a=>a.id===next.owner)
+  if(owner)next.ball=[Math.round(owner.x*Q),Math.round(owner.y*Q),owner.z??next.ball[2],Math.round(owner.vx*Q),Math.round(owner.vy*Q),next.ball[5],...next.ball.slice(6)]
+ }
+ next.terminal=!!response.terminal
+ return next
+}
+
+function transitionAction(state,action){
+ const me=state.actors.find(a=>a.id===state.selected)
+ const duration=Math.max(1,action.duration??20)
+ const moved=advanceAll(state,duration,action.target)
+ const actor=moved.actors.find(a=>a.id===state.selected)
+ if(action.family==='carry'){
+  const pressure=contactTimes(state,action.target)
+  const ball=[Math.round(actor.x*Q),Math.round(actor.y*Q),state.ball[2],Math.round(actor.vx*Q),Math.round(actor.vy*Q),state.ball[5],...state.ball.slice(6)]
+  const success={label:'carry-control',owner:state.selected,possession:'ours',ball,terminal:false}
+  const branches=[{...success,state:nextStateFor(state,action,success,moved)}]
+  if(pressure.opp.t<=duration+2){const duel={label:'carry-duel',owner:null,possession:'contested',ball,terminal:true};branches.push({response:duel,state:nextStateFor(state,action,duel,moved)})}
+  return branches
+ }
+ if(action.family==='intercept'){
+  const target=[state.ball[0]/Q,state.ball[1]/Q],near=contactTimes(state,target)
+  const ball=[...state.ball];
+  if(near.own.t<=near.opp.t){const hit={label:'intercept-control',owner:state.selected,possession:'ours',ball,terminal:false,controlReady:true};return [{response:hit,state:nextStateFor(state,action,hit,moved)}]}
+  const miss={label:'intercept-lost',owner:null,possession:'free',ball,terminal:true};return [{response:miss,state:nextStateFor(state,action,miss,moved)}]
+ }
+ if(action.family==='press'||action.family==='cover'){
+  const owner=state.actors.find(a=>a.id===state.owner),d=owner?dist([me.x,me.y],[owner.x,owner.y]):391
+  const hold={label:'pressure-applied',owner:state.owner,possession:'opponent',terminal:false}
+  const escape={label:'carrier-escapes',owner:state.owner,possession:'opponent',terminal:true}
+  return [{response:d<8?hold:escape,state:nextStateFor(state,action,d<8?hold:escape,moved)}]
+ }
+ const launch=launchBall(state,me,action),path=ballPath(launch,state.ground),times=contactTimes(state,action.target)
+ const branches=[]
+ if(action.family==='shot'){
+  const keeper=state.actors.find(a=>a.team!==state.team&&a.slot===0)
+  const keeperReach=keeper?reach(keeper,action.target):391
+  // A shot releases control. The goal and save outcomes are terminal at this
+  // decision horizon, so no later action is generated from a stale shooter.
+  const goal={label:'goal-corridor',owner:null,possession:'terminal',ball:path.at(-1),terminal:true}
+  branches.push({response:goal,state:nextStateFor(state,action,goal,moved)})
+  if(keeper&&keeperReach<=duration){const save={label:'keeper-intervention',owner:null,possession:'free',ball:path.at(-1),terminal:true};branches.push({response:save,state:nextStateFor(state,action,save,moved)})}
+  return branches
+ }
+ const receiver=action.receiver,ownWin=times.own.id===receiver&&times.own.t+2<times.opp.t,duel=Math.abs(times.own.t-times.opp.t)<=2
+ if(ownWin){
+  const handed={label:'receiver-contact',owner:receiver,possession:'ours',ball:[Math.round(action.target[0]*Q),Math.round(action.target[1]*Q),4119,0,0,0,0,0,0,0],selected:receiver,controlReady:true,terminal:false}
+  branches.push({response:handed,state:nextStateFor(state,action,handed,moved)})
+  const pending={label:'receiver-handoff-pending',owner:receiver,possession:'ours',ball:handed.ball,selected:state.selected,controlReady:false,terminal:true}
+  branches.push({response:pending,state:nextStateFor(state,action,pending,moved)})
+ }else if(duel){const r={label:'contact-duel',owner:null,possession:'contested',ball:path.at(-1),terminal:true};branches.push({response:r,state:nextStateFor(state,action,r,moved)})
+ }else{const r={label:'opponent-interception',owner:times.opp.id,possession:'opponent',ball:path.at(-1),terminal:true};branches.push({response:r,state:nextStateFor(state,action,r,moved)})}
+ return branches
+}
+
+function fieldFor(state,corridor=[]){
+ const view=stateView(state),values=[]
+ const own=view.friends.filter(a=>a.valid),foes=view.foes.filter(a=>a.valid)
  for(let j=0;j<GRID.rows;j++)for(let i=0;i<GRID.cols;i++){
-  const at=[(j+.5)*GRID.width/GRID.rows-38,((i+.5)*GRID.height/GRID.cols-57)*s.sign]
-  const targetTime=corridor.length?Math.min(horizon,Math.max(0,Math.round(corridor.reduce((best,x)=>
-    Math.abs((x.at?.[0]??at[0])-at[0])+Math.abs((x.at?.[1]??at[1])-at[1])<best.d?{d:Math.abs((x.at?.[0]??at[0])-at[0])+Math.abs((x.at?.[1]??at[1])-at[1]),time:x.time??0}:best,{d:Infinity,time:0}).time))):0
-  const ownEta=own.map(a=>reach(a,...at)).filter(Number.isFinite)
-  const foeEta=foes.map(a=>reach(a,...at)).filter(Number.isFinite)
-  const ownMin=ownEta.length?Math.min(...ownEta):391,ownMax=ownEta.length?ownMin+uncertaintyTicks:391
-  const foeMin=foeEta.length?Math.min(...foeEta):391,foeMax=foeEta.length?foeMin+uncertaintyTicks:391
-  const margin=controlMarginBounds({earliest:ownMin,latest:ownMax+uncertaintyTicks},
-    {earliest:foeMin,latest:foeMax+uncertaintyTicks})
-  values.push({x:at[0],y:at[1],t:targetTime,...margin,threat:threat(s,at,targetTime),
-    value:valueAt(s,at,targetTime),window:windowAt(s,at,targetTime,true)})
+  const at=[(j+.5)*GRID.width/GRID.rows-38,((i+.5)*GRID.height/GRID.cols-57)*state.sign]
+  const ownTimes=own.map(a=>reach(a,...at)).filter(Number.isFinite),foeTimes=foes.map(a=>reach(a,...at)).filter(Number.isFinite)
+  const ownMin=ownTimes.length?Math.min(...ownTimes):391,foeMin=foeTimes.length?Math.min(...foeTimes):391
+  const margin=controlMarginBounds({earliest:ownMin,latest:ownMin+state.uncertaintyTicks},{earliest:foeMin,latest:foeMin+state.uncertaintyTicks})
+  const t=corridor.length?corridor.reduce((best,x)=>Math.abs(x.at[0]-at[0])+Math.abs(x.at[1]-at[1])<best.d?{d:Math.abs(x.at[0]-at[0])+Math.abs(x.at[1]-at[1]),t:x.time}:best,{d:Infinity,t:0}).t:0
+  values.push({...margin,x:at[0],y:at[1],time:t,threat:threat(view,at,t),space:valueAt(view,at,t)})
  }
- const guaranteed=values.filter(x=>x.classification==='guaranteed-own')
- const contested=values.filter(x=>x.classification==='contested')
- const threatGain=guaranteed.reduce((sum,x)=>sum+Math.max(0,x.threat),0)
- return {rows:GRID.rows,cols:GRID.cols,values,guaranteedCount:guaranteed.length,
-  contestedCount:contested.length,threatGain,uncertaintyTicks}
+ return {rows:GRID.rows,cols:GRID.cols,values,guaranteedCount:values.filter(v=>v.classification==='guaranteed-own').length,
+  contestedCount:values.filter(v=>v.classification==='contested').length,threatGain:values.reduce((n,v)=>n+Math.max(0,v.threat),0)}
 }
 
-function valueVector(state,s,field){
- const own=state.possession==='ours'?1:state.possession==='opponent'?-1:0
- const safe=state.possession==='opponent'?-1:state.possession==='contested'?0.25:1
- const progress=state.target?((state.target[1]-s.me.xy[1])*s.sign)/114:0
- const threatGain=finite(field?.threatGain)/Math.max(1,field?.values?.length??1)
- const creation=finite(field?.guaranteedCount)/Math.max(1,field?.values?.length??1)
- const exposure=state.responseClass==='speculative'?0.5:0
- return [safe,1-exposure,1,1,threatGain,progress,creation,own,1-(field?.contestedCount??0)/Math.max(1,field?.values?.length??1)]
+function stateValue(state,field){
+ const possession=state.possession==='ours'?1:state.possession==='opponent'?-1:0
+ const me=state.actors.find(a=>a.id===state.selected),carrier=state.actors.find(a=>a.id===state.owner)
+ const goal=[0,state.sign*57],ballY=(carrier?.y??state.ball[1]/Q)
+ const progress=clamp((ballY*state.sign+57)/114,0,1)
+ const space=(field.guaranteedCount??0)/Math.max(1,field.values.length)
+ const exposure=(field.contestedCount??0)/Math.max(1,field.values.length)
+ const safety=state.possession==='opponent'?-1:state.possession==='contested'?0:1
+ const shooter=carrier??me
+ const shotPotential=shooter?Math.max(0,1-dist([shooter.x,shooter.y],goal)/57):0
+ return [safety,1-exposure,1,1,shotPotential,progress,space,possession,1-exposure]
 }
 
-function composeStateValue(immediate,future){
- const lower=[...(future.lower??[])],upper=[...(future.upper??[])]
- for(let i=0;i<4;i++){
-  lower[i]=Math.min(immediate.lower?.[i]??0,lower[i]??0)
-  upper[i]=Math.min(immediate.upper?.[i]??0,upper[i]??0)
+function compose(parent,bounds,gamma=.8){
+ const lower=bounds?.lower??bounds??parent,upper=bounds?.upper??bounds??parent
+ return {
+  lower:lower.map((v,i)=>(1-gamma)*(parent[i]??0)+gamma*v),
+  upper:upper.map((v,i)=>(1-gamma)*(parent[i]??0)+gamma*v)
  }
- return {lower,upper}
+}
+function compare(a,b){for(let i=0;i<Math.min(a.length,b.length);i++){if(a[i]!==b[i])return a[i]-b[i]}return 0}
+function stateKey(s,d){
+ const actors=s.actors.map(a=>[
+  a.id,Math.round(a.x*16),Math.round(a.y*16),Math.round(a.vx*16),Math.round(a.vy*16),
+  a.task??-1,a.mode??-1,a.anim??-1,a.has?1:0
+ ].join(',')).join(';')
+ const tasks=Object.entries(s.tasks??{}).map(([id,t])=>`${id}:${t.role??''}`).join(';')
+ return `${d}/${s.time}/${s.owner??'free'}/${s.selected}/${Math.round(s.ball[0]/1024)}/${Math.round(s.ball[1]/1024)}/${s.possession}/${s.controlReady}/${actors}/${tasks}`
 }
 
-function normalizeRows(s,belief,limit=48){
- return candidateRows(s.f,s).slice(0,limit).map(row=>actionBounds(row,s,belief))
+function solve(state,config,depth,memo){
+ const key=stateKey(state,depth);if(memo.has(key))return memo.get(key)
+ const field=fieldFor(state),base=stateValue(state,field)
+ if(state.terminal||depth>=config.maxDepth||!state.controlReady){const leaf={value:{lower:base,upper:base},action:null,branches:[],state,field};memo.set(key,leaf);return leaf}
+ const candidates=[]
+ for(const action of generateActions(state,config)){
+  const branches=transitionAction(state,action).map(outcome=>{
+   const child=solve(outcome.state,config,depth+1,memo)
+   const childValue=compose(base,child.value,config.futureWeight??.8)
+   return {...outcome,child,value:childValue}
+  })
+  if(!branches.length)continue
+  const guaranteed=branches.reduce((acc,b)=>acc?acc.map((v,i)=>Math.min(v,b.value.lower[i])):b.value.lower.slice(),null)
+  const possible=branches.reduce((acc,b)=>acc?acc.map((v,i)=>Math.max(v,b.value.upper[i])):b.value.upper.slice(),null)
+  candidates.push({action,branches,guaranteed,possible,state,field})
+ }
+ candidates.sort((a,b)=>compare(b.guaranteed,a.guaranteed)||compare(b.possible,a.possible))
+ const best=candidates[0]??{value:{lower:base,upper:base},action:null,branches:[],state,field}
+ if(best.action)best.value={lower:best.guaranteed,upper:best.possible}
+ memo.set(key,best);return best
 }
 
 export function createDecisionContext(frame,config={}){
  if(!frame?.ok||frame.phase!==1||!frame.ground)return null
- const s=prepare(build(frame))
- const belief=beliefFromFrame(frame,config.previousBelief??null)
- const candidates=normalizeRows(s,belief,config.maxCandidates??48)
- return {frame,s,belief,candidates}
+  return {state:initialState(frame,config),config:{maxDepth:config.maxDepth??3,maxCandidates:config.maxCandidates??24,uncertaintyTicks:config.uncertaintyTicks??0,futureWeight:config.futureWeight??.8}}
 }
 
 export function forwardAction(frame,candidate,config={}){
- const context=createDecisionContext(frame,config)
- if(!context)return {stage:'unavailable',reason:'frame'}
- const row=typeof candidate==='number'?context.candidates[candidate]:
-   context.candidates.find(x=>x.action===candidate||(
-     x.action.parameters?.key===candidate?.key&&
-     x.action.parameters?.n===candidate?.n&&
-     x.action.parameters?.deg===candidate?.deg))
- if(!row)return {stage:'unavailable',reason:'candidate'}
- const branches=responseSet(context.s,row.row,context.belief).map(response=>{
-  const next=tacticalState(context.belief,context.s,row.row,response)
-  const field=controlField(context.s,context.belief,next.corridor??[],config.uncertaintyTicks??0)
-  next.controlField=field
-  return {...response,nextBelief:next,value:valueVector(next,context.s,field)}
- })
- return {stage:'predicted',action:row.action,source:row.row,branches}
+ const context=createDecisionContext(frame,config);if(!context)return {stage:'unavailable',reason:'frame'}
+ const actions=generateActions(context.state,context.config)
+ const action=typeof candidate==='number'?actions[candidate]:actions.find(a=>a.family===candidate?.family&&a.target?.[0]===candidate?.target?.[0]&&a.target?.[1]===candidate?.target?.[1])
+ if(!action)return {stage:'unavailable',reason:'candidate'}
+ return {stage:'predicted',action,branches:transitionAction(context.state,action).map(x=>({response:x.response,state:x.state,value:stateValue(x.state,fieldFor(x.state))}))}
 }
 
-// Main entry. This is a pure planner call over a supplied decoded frame.
 export function planFrame(frame,config={}){
- const context=createDecisionContext(frame,config)
- if(!context)return {stage:'unavailable',reason:'frame'}
- const {s,belief,candidates}=context
- const result=planAndOr(belief,{
-  maxEvents:config.maxEvents??3,
-  horizonTicks:config.horizonTicks??180,
-  maxActions:config.maxActions??8,
-  maxResponses:config.maxResponses??4,
-  keyOf:(b,d,t)=>`${frame.tick}/${frame.selected}/${d}/${t}/${b.family??''}/${b.label??''}/${b.owner??''}/${b.possession??''}/${b.target?.join(',')??''}`,
-  enumerate:()=>candidates.map(x=>x.action),
-  responses:(b,action)=>{
-   const row=candidates.find(x=>x.action.actor===action.actor&&x.action.parameters?.key===action.parameters?.key&&
-     x.action.parameters?.n===action.parameters?.n&&x.action.parameters?.deg===action.parameters?.deg)
-   return row?responseSet(s,row.row,b).map(response=>({...response,nextBelief:tacticalState(b,s,row.row,response)})):[]
-  },
-  evaluate:(next,meta)=>{
-   const field=controlField(s,belief,next.corridor?.length?next.corridor:
-     (next.target?[{at:next.target,time:next.time}]:[]),config.uncertaintyTicks??0)
-   next.controlField=field
-   const v=valueVector(next,s,field)
-   return {lower:v,upper:v,terminal:!!next.terminal}
-  },
-  combineValue:composeStateValue
- })
- return {stage:'planned',tick:frame.tick,selected:frame.selected,belief,candidateCount:candidates.length,
-   control:controlField(s,belief,[],config.uncertaintyTicks??0),policy:result.policy,explored:result.explored}
+ const context=createDecisionContext(frame,config);if(!context)return {stage:'unavailable',reason:'frame'}
+ const memo=new Map(),policy=solve(context.state,context.config,0,memo)
+ return {stage:'planned',tick:frame.tick,selected:frame.selected,root:context.state,policy,explored:memo.size}
 }
 
-export {controlField,controlMarginBounds,valueVector,composeStateValue}
-
-
+export {fieldFor,generateActions,transitionAction,stateValue,initialState}
