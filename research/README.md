@@ -7,6 +7,7 @@ This directory contains static reviews and pure algorithm models for the propose
 - `decision-architecture-critique.md` revises the design using set-valued belief, SMDP timing, reachable tubes and AND–OR planning.
 - `decision-model-13.mjs` contains the revised pure AND–OR event planner and state-ownership helpers.
 - `dls-forward-model-map.md` maps recovered DLS engine functions into the conditional forward model and marks unresolved arbitration.
+- [Forward model 14](forward-model-14.md) documents the offline implementation, state transitions, scenario bounds and unresolved assumptions. No runtime validation has been performed for this revision.
 
 These modules are intentionally not imported by Lab 1.1. They have no device, game, replay, network, clock, or benchmark side effects.
 
