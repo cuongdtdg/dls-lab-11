@@ -9,6 +9,7 @@
     "stream":"node test/stream.mjs",
     "audit":"node test/audit.mjs",
     "reproduce":"node test/reproduce.mjs",
-    "replay11":"node test/replay11.mjs 1797656627860"
+    "replay11":"node test/replay11.mjs 1797656627860",
+    "bench15":"node research/validation/bench-hierarchical.mjs"
   }
 }
