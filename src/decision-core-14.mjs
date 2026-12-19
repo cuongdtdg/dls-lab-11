@@ -656,33 +656,42 @@ export function createDecisionContext(frame,config={}){
  return state?{state,config:state.config}:null
 }
 
-export function forwardAction(frame,candidate,config={}){
- const ctx=createDecisionContext(frame,config)
- if(!ctx)return {stage:'unavailable',reason:observationIssue(frame)}
- if(!ctx.state.controlReady)return {stage:'observe',reason:ctx.state.blocked}
- const metrics=analysis(ctx.state)
- const actions=propose(ctx.state,metrics)
- const matches=Number.isInteger(candidate)?[actions[candidate]].filter(Boolean):actions.filter(a=>
+function matchActionList(actions,candidate){
+ return Number.isInteger(candidate)?[actions[candidate]].filter(Boolean):actions.filter(a=>
   a.family===candidate?.family&&!!candidate.support===!!a.support&&
   ['actor','key','n','deg','receiver','arrive','duration','reason','marker','prefix'].every(k=>
    candidate[k]==null||candidate[k]===a[k])&&
   (!candidate.target||a.target&&dist(a.target,candidate.target)===0))
+}
+
+// Evaluate a command from an already materialized private state. Incremental
+// planners use this continuation API to avoid rebuilding the root frame for
+// every descendant node while preserving the native response model.
+export function evaluateStateAction(state,candidate,config=state?.config??{}){
+ if(!state)return {stage:'unavailable',reason:'state'}
+ if(!state.controlReady)return {stage:'observe',reason:state.blocked}
+ const metrics=analysis(state)
+ const actions=propose(state,metrics)
+ const matches=matchActionList(actions,candidate)
  // A cut and an ordinary interception can describe the identical input.
- // Ambiguity is mechanical, not the number of tactical descriptions.
  if(new Set(matches.map(commandId)).size!==1)
   return {stage:'unavailable',reason:matches.length?'ambiguous-candidate':'candidate'}
  const [action]=matches
- const menu=scenarios(ctx.state,metrics)
- const branches=simulateMenu(ctx.state,action,menu).map(x=>({
-  ...x,alternative:exposure(ctx.state,x.state,metrics,ctx.config.halfLife),
+ const menu=scenarios(state,metrics)
+ const branches=simulateMenu(state,action,menu).map(x=>({
+  ...x,alternative:exposure(state,x.state,metrics,config.halfLife),
   child:{value:stateValue(x.state)}}))
  if(!branches.length)return {stage:'unavailable',reason:'transition'}
  const item={branches}
- backup(item,ctx.config)
- // Preserve the endpoint field for existing consumers. oneStep and bands
- // use the same origin and alternative-interception envelope as planFrame.
+ backup(item,config)
  return {stage:'predicted',action,scenarios:menu,bands:item.bands,oneStep:item.value,
   branches:branches.map(({child,value,...b})=>({...b,value:child.value,oneStep:value}))}
+}
+
+export function forwardAction(frame,candidate,config={}){
+ const ctx=createDecisionContext(frame,config)
+ if(!ctx)return {stage:'unavailable',reason:observationIssue(frame)}
+ return evaluateStateAction(ctx.state,candidate,ctx.config)
 }
 
 export function planFrame(frame,config={}){
