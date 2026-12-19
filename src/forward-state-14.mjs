@@ -140,7 +140,7 @@ export function ownerOf(s,id){
 
 // Stateful equivalent of route(), retaining residual velocity, body rotation,
 // smooth turn and the unconsumed order suffix across action boundaries.
-function move(p,override){
+function move(p,override,publish=true){
  // U+808=0 rewrites the delayed suffix too. Under a direct joystick
  // hypothesis it must not resurrect a pre-switch order on handoff.
  if(override)p.orders.fill(override)
@@ -178,13 +178,17 @@ function move(p,override){
  }
  p.old=[p.vx,p.vy];p.blend=0
  if(!p.delay){p.end=pair(p);p.vel=p.old}
- p.speed=T(Math.hypot(p.vx,p.vy))
  if(p.eta>0&&p.eta<LAST_TICK)p.eta--
- p.pred=project(p,REVIEW)
+ // Neither speed nor the 15-tick display projection feeds the integrator.
+ // Compute them only at observable endpoints of private rollouts.
+ if(publish){
+  p.speed=T(Math.hypot(p.vx,p.vy))
+  p.pred=project(p,REVIEW)
+ }
 }
 export function forecastPose(p,t,immediate=false){
  const q={...p,orders:p.orders.slice()}
- for(let j=0;j<t;j++)move(q,immediate?q.plan:null)
+ for(let j=0;j<t;j++)move(q,immediate?q.plan:null,j+1===t)
  return q
 }
 
@@ -192,7 +196,7 @@ export function forecastPose(p,t,immediate=false){
 export function projectedXY(p){
  const q={...p,orders:p.orders.slice()},points=[xy(p)]
  return t=>{
-  while(points.length<=t){move(q,null);points.push(xy(q))}
+  while(points.length<=t){move(q,null,false);points.push(xy(q))}
   return points[t]
  }
 }
@@ -269,10 +273,17 @@ function assign(p,role,goal,task,target){
 // so retain the best physical miss across the search, including both endpoints.
 export function meet(p,goal,k,immediate=false){
  const dx=goal[0]-p.x,dy=goal[1]-p.y
+ // The requested magnitude cannot affect XY during an outstanding pose
+ // or before old orders have drained. The original tie break is zero.
+ const prefix=Math.max(p.delay,immediate?0:p.orders.length)
+ if(k<=prefix)return 0
+ const base={...p,orders:p.orders.slice()}
+ for(let t=0;t<prefix;t++)move(base,null,false)
  let best=Infinity,run=0,lo=0,hi=16384
  function evaluate(target){
-  const q={...p,orders:p.orders.slice(),plan:[...goal,target]}
-  for(let t=0;t<k;t++)move(q,immediate?q.plan:null)
+  const plan=[...goal,target]
+  const q={...base,orders:base.orders.slice().fill(plan),plan}
+  for(let t=prefix;t<k;t++)move(q,null,false)
   const x=goal[0]-q.x,y=goal[1]-q.y,d=x*x+y*y
   if(d<best){best=d;run=target}
   return dx*x+dy*y
