@@ -10,8 +10,9 @@ import {event} from './engine/frames.mjs'
 import {ArchitecturalActuator} from './src/actuator-architectural.mjs'
 import {controlIdentity as identity} from './src/control-core.mjs'
 import {N} from './src/replay.mjs'
-const [mode,limit,flag]=process.argv.slice(2),seconds=Number(limit)
-if(!['training','offline22'].includes(mode)||!Number.isInteger(seconds)||seconds<1||seconds>900||!['watch','play'].includes(flag))throw Error('node live.mjs training|offline22 1..900 watch|play')
+const [mode,limit,flag,plannerArg='legacy']=process.argv.slice(2),seconds=Number(limit)
+const planner=plannerArg==='incremental'?'incremental':'legacy'
+if(!['training','offline22'].includes(mode)||!Number.isInteger(seconds)||seconds<1||seconds>900||!['watch','play'].includes(flag))throw Error('node live.mjs training|offline22 1..900 watch|play [legacy|incremental]')
 const count=mode==='training'?12:22,auto=flag==='play'
 const dir=new URL('./evidence/',import.meta.url),file=x=>new URL(x,dir)
 const session=Date.now(),prefix='live-'+session
@@ -22,7 +23,7 @@ const capture=new Capture(file(prefix+'.raw'))
 const bridge=new Offline(),monitor=new Monitor(),timeline=new Timeline(),worker=new Worker(new URL('./src/worker.mjs',import.meta.url))
 let reader,hold=Buffer.alloc(0),current,plan,started=0,done=false,lastCheck,busy=false,next,lastView=0,until=0,verified=false,frames=0
 const start=performance.now(),now=()=>performance.now()
-const stats={session,mode,auto,seconds,active:0,ready:0,frames:0,proposals:0,expired:0,skips:0,matched:0,timeout:0,commit:0,shots:0,stages:{},events:{}}
+const stats={session,mode,planner,auto,seconds,active:0,ready:0,frames:0,proposals:0,expired:0,skips:0,matched:0,timeout:0,commit:0,shots:0,stages:{},events:{}}
 const recent=[]
 let minPlanTime=0,supportSince
 function log(type,info={}){
@@ -62,7 +63,7 @@ worker.on('error',e=>finish(e.message))
 worker.on('message',r=>{
  if(done)return
  if(r.error)return finish(r.error)
- busy=false
+ busy=!r.intermediate
  plan=r.plan;stats.proposals++
  if(now()-plan.at>55)stats.expired++
  stats.stages[plan.stage]=(stats.stages[plan.stage]??0)+1
@@ -88,6 +89,7 @@ worker.on('message',r=>{
    if(stats.skippedViews%60===1)log('dashboard-busy',{skipped:stats.skippedViews})
   }
  }
+ if(r.intermediate)return
  if(next){const item=next;next=null;work(item)}
 })
 function frame(b){
@@ -139,7 +141,7 @@ function frame(b){
   control.tick(s,plan?.at>=minPlanTime?plan:null)
  }
  if(!s.usable)return
- const item={index,b:Buffer.copyBytesFrom(b),at:ms,epoch:s.diag.epoch,identity:identity(f),supportSince,show:ms-lastView>=90}
+ const item={index,b:Buffer.copyBytesFrom(b),at:ms,epoch:s.diag.epoch,identity:identity(f),supportSince,planner,show:ms-lastView>=90}
  if(item.show)lastView=ms
  if(!busy)work(item)
  else{if(next)stats.skips++;item.show||=next?.show;next=item}

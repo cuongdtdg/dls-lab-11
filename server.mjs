@@ -3,12 +3,16 @@ import fs from 'node:fs'
 import {spawn} from 'node:child_process'
 import {randomBytes} from 'node:crypto'
 import {Tape,tapes} from './src/replay.mjs'
+import {snapshot} from './engine/index.mjs'
 import {view} from './src/view.mjs'
 import {decide} from './src/planner.mjs'
+import {Runner} from './src/runner.mjs'
+import {controlIdentity} from './src/control-core.mjs'
 if(process.argv.includes('--replay'))process.env.LAB_DEMO='1'
 const port=Number(process.env.PORT||(process.env.LAB_DEMO==='1'?5091:5090)),host='127.0.0.1:'+port
 const token=randomBytes(20).toString('hex'),file=x=>new URL('./evidence/'+x,import.meta.url)
 const data=new Map()
+const replayRunners=new Map()
 let liveChild=null
 const files=new Map(['index.html','app.js','style.css'].map(x=>['/'+x,fs.readFileSync(new URL('./web/'+x,import.meta.url))]))
 const status=()=>{
@@ -32,17 +36,18 @@ const server=http.createServer((req,res)=>{
    if(process.env.LAB_DEMO==='1')return send({ok:false,error:'Chế độ xem replay'},403)
    if(status())return send({ok:false,error:'Đang có phiên tự chơi'})
    const mode=q.get('mode')==='training'?'training':'offline22'
+   const planner=q.get('planner')==='incremental'?'incremental':'legacy'
    const seconds=Math.min(900,Math.max(30,Number(q.get('seconds')||300)))
-   liveChild=spawn(process.execPath,['live.mjs',mode,String(Math.trunc(seconds)),'play'],{cwd:new URL('./',import.meta.url),windowsHide:true,stdio:'ignore'})
+   liveChild=spawn(process.execPath,['live.mjs',mode,String(Math.trunc(seconds)),'play',planner],{cwd:new URL('./',import.meta.url),windowsHide:true,stdio:'ignore'})
    liveChild.once('exit',()=>{liveChild=null})
-   return send({ok:true,mode,seconds})
+   return send({ok:true,mode,planner,seconds})
   }
   if(req.method!=='GET')return send({},403)
   if(files.has(p)){
    res.setHeader('Content-Type',({'js':'text/javascript','html':'text/html','css':'text/css'})[p.split('.').at(-1)]+'; charset=utf-8')
    return res.end(files.get(p))
   }
-  if(p==='/list')return send({tapes,token,demo:process.env.LAB_DEMO==='1',session:status(),saved:fs.existsSync(file('latest.json'))})
+  if(p==='/list')return send({tapes,planners:['legacy','incremental'],token,demo:process.env.LAB_DEMO==='1',session:status(),saved:fs.existsSync(file('latest.json'))})
   if(p==='/live'){
    if(!fs.existsSync(file('latest.json')))return send({session:status()})
    const a=JSON.parse(fs.readFileSync(file('latest.json')))
@@ -57,8 +62,16 @@ const server=http.createServer((req,res)=>{
    const t=data.get(name)
    let i=q.has('tick')?t.find(Number(q.get('tick'))):Number(q.get('i'))
    if(i<0)i=0
+   const planner=q.get('planner')==='incremental'?'incremental':'legacy'
+   if(planner==='incremental'){
+    const key=name+'|incremental',runner=replayRunners.get(key)??new Runner()
+    replayRunners.set(key,runner)
+    const b=t.bytes(i),f=snapshot(b)
+    const result=runner.consume({b,at:performance.now(),identity:controlIdentity(f),epoch:0,show:true,index:i,planner})
+    return send({...result.view,i,n:t.n,name,planner})
+   }
    const f=t.at(i),plan=decide(f,{budget:Infinity})
-   return send({...view(f,plan,q.get('h')==='30'?30:0),i,n:t.n,name})
+   return send({...view(f,plan,q.get('h')==='30'?30:0),i,n:t.n,name,planner})
   }
   return send({},404)
  }catch(e){send({error:e.message},400)}
