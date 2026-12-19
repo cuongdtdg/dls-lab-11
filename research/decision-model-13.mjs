@@ -182,3 +182,34 @@ export function eventPlanGoal(policy, nowTick = 0) {
   }
 }
 
+
+// DLS-specific bounds for arrival intervals. The margin is not a probability.
+export function controlMarginBounds(own, opponent, contactGap = 0) {
+  const ownMin = finite(own?.earliest, Infinity)
+  const ownMax = finite(own?.latest, Infinity)
+  const oppMin = finite(opponent?.earliest, Infinity)
+  const oppMax = finite(opponent?.latest, Infinity)
+  const lower = oppMin - ownMax - Math.max(0, finite(contactGap))
+  const upper = oppMax - ownMin - Math.max(0, finite(contactGap))
+  const classification = lower > 0 ? 'guaranteed-own' : upper < 0 ? 'guaranteed-opponent' : 'contested'
+  return {lower, upper, classification}
+}
+
+// Risk policy is supplied by the match-context layer. This helper deliberately
+// contains no fixed tactical weights or engine thresholds.
+export function selectWithRiskBudget(candidates, policy = {}) {
+  const feasible = policy.feasible ?? (() => true)
+  const fallback = policy.fallback ?? (() => false)
+  const compare = policy.compare ?? ((a, b) => lexCompare(b.lower ?? [], a.lower ?? []))
+  const safe = (candidates ?? []).filter(feasible)
+  const pool = safe.length ? safe : (candidates ?? []).filter(fallback)
+  return [...pool].sort(compare)[0] ?? null
+}
+
+// Keep an unexpanded node while its admissible upper bound can still beat the
+// incumbent lower bound. The comparison is supplied by the value model.
+export function pruneByUpperBound(nodes, incumbent, canBeat) {
+  if (!incumbent) return [...(nodes ?? [])]
+  const test = canBeat ?? ((upper, lower) => lexCompare(upper, lower) > 0)
+  return (nodes ?? []).filter(node => test(node.upper, incumbent.lower))
+}
