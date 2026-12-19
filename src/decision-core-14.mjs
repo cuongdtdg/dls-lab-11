@@ -56,6 +56,8 @@ function family(row){
 
 function tacticalState(belief,s,action,response){
  const f=s.f, mode=possessionMode(f,s)
+ const selectedHypothesis=response.owner??f.selected
+ const awaitObservation=selectedHypothesis!==f.selected&&response.possession==='ours'
  const next={
   belief,
   family:family(action),
@@ -67,7 +69,9 @@ function tacticalState(belief,s,action,response){
   target:response.target??action.to??null,
   corridor:response.corridor??[],
   responseClass:response.responseClass??'supported',
-  terminal:!!response.terminal,
+  terminal:!!response.terminal||awaitObservation,
+  selectedHypothesis,
+  awaitObservation,
   controlField:null,
   history:[...(belief.history?.transitions??[]),{family:family(action),response:response.label}]
  }
