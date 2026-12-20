@@ -5,6 +5,7 @@ import {Tape} from '../src/replay.mjs'
 import {snapshot} from '../engine/index.mjs'
 import {Runner} from '../src/runner.mjs'
 import {ControlCore, controlIdentity} from '../src/control-core.mjs'
+import {acceptStrategyPlan} from '../src/strategy-gate.mjs'
 
 function sample(){
  const tape=new Tape('g6'),b=tape.bytes(2383),frame=snapshot(b)
@@ -56,4 +57,13 @@ test('strategy mode publishes a fast fallback before the incremental result',asy
   await worker.terminate()
   tape.close()
  }
+})
+
+test('stale strategy results never replace the active fallback',()=>{
+ const fallback={tick:10,at:100,best:{kind:'fallback'}}
+ const fresh={tick:11,at:140,best:{kind:'strategy'}}
+ const old={tick:9,at:20,best:{kind:'stale'}}
+ assert.equal(acceptStrategyPlan(fallback,fresh,180,55).accepted,true)
+ assert.equal(acceptStrategyPlan(fallback,fresh,210,55).plan,fallback)
+ assert.equal(acceptStrategyPlan(fallback,old,180,55).reason,'stale')
 })
