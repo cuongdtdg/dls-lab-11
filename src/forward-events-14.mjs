@@ -34,12 +34,20 @@ function acquired(s,p,info){
   return [finish(s,'offside',{offender:p.id},true)]
  }
  const before=s.ball.slice()
+ const incomingVelocity=before.slice(3,6)
  ownerOf(s,p.id)
  p.lock=null
  // Controlled-ball closure. Preserve the actual contact position and record
  // the incoming velocity separately. No teleport to the requested target.
- s.ball=[...before.slice(0,2),GROUND_Z,p.vx,p.vy,0,T(p.vy/8),-T(p.vx/8),0,T(Math.hypot(p.vx,p.vy))]
- s.contactEvent={tick:s.tick,group:'CONTROL',actor:p.id,incoming:before,...info}
+ // CONTROL does not make the ball instantly follow the player's new
+ // joystick direction. The first touch inherits the incoming flight. A
+ // later touch or a queued KICK is what changes its velocity. This keeps the
+ // ball on its measured physical trajectory between touches.
+ s.ball=preserveIncomingBall(before)
+ s.touch={tick:s.tick,actor:p.id,incoming:incomingVelocity.slice(),
+   target:info.controlTarget?.slice()??null,mode:info.controlMode??'first-touch',age:0}
+ s.contactEvent={tick:s.tick,group:'CONTROL',actor:p.id,incoming:before,
+   incomingVelocity:incomingVelocity.slice(),...info}
  const label=same(s,p.id)?'receiver-contact':'opponent-interception'
  if(!waiting(s)){
   react(s)
@@ -89,6 +97,14 @@ function flightStart(s,p,release){
 }
 
 const savesById=new Map(catalog.save.map(c=>[c.id,c]))
+// Pure contact-boundary helpers are kept public for offline regression tests.
+// CONTROL preserves the incoming flight, while the next touch is what may
+// redirect the ball.
+export function preserveIncomingBall(ball){
+ const v=ball.slice(3,6)
+ return [...ball.slice(0,3),...v,0,T(v[1]/8),-T(v[0]/8),0,T(Math.hypot(...v))]
+}
+export function integrateOwnedBall(ball,ground){return step(ball,ground)}
 // Same clip filters as prior.keeper, evaluated at the displaced keeper
 // and actual ball of this tick, never at a guessed action endpoint.
 function keeperOpportunity(s){
@@ -131,7 +147,7 @@ function revisit(s){
 
 // A reach estimate cannot award possession. Check the realized route at each
 // flight tick, including fast blocks and competing scheduled contacts.
-function physical(s,skip){
+function physical(s,skip,action=null){
  const hits=[]
  for(const p of s.players){
   if(!p.active||p.id===skip||p.id===s.owner||p.lock?.due>s.tick)continue
@@ -147,7 +163,11 @@ function physical(s,skip){
  if(s.ball[9]>CONTROL_SPEED)return [disputed(s,[p.id],'fast-block')]
  const witness=controlWitness(p,s.ball[2])
  if(!witness)return null
- return acquired(s,p,{witness})
+ const planned=action?.controlIntent?{
+  controlTarget:action.target,
+  controlMode:action.controlIntent
+ }:{}
+ return acquired(s,p,{witness,...planned})
 }
 
 function scheduled(s){
@@ -167,12 +187,12 @@ function scheduled(s){
 }
 
 function heldBall(s,previous,b){
- const p=s.players[s.owner]
- const dx=b[0]-previous[0],dy=b[1]-previous[1]
- // Approximate the dribble between touches by advection of the measured
- // offset. An observed impending touch takes priority and uses free physics.
- const v=[p.vx,p.vy,0]
- return [p.x+dx,p.y+dy,GROUND_Z,...v,T(v[1]/8),-T(v[0]/8),0,T(Math.hypot(...v))]
+ // Ownership does not mean that the ball is glued to the player's root.
+ // Between two contacts DLS keeps integrating the ball's own velocity. The
+ // next touch or a queued KICK is the only event allowed to redirect it.
+ const next=integrateOwnedBall(b,s.ground)
+ if(s.touch)s.touch.age=(s.touch.age??0)+1
+ return next
 }
 
 function advance(s,override,freeBall){
@@ -356,7 +376,7 @@ function run(s,a,alternatives){
    if(!nearby(p,s.ball))ownerOf(s,null)
    return [finish(s,'unresolved-kick',{pending},true)]
   }
-  const event=physical(s,pending&&pending.start<=s.tick?p.id:null)
+  const event=physical(s,pending&&pending.start<=s.tick?p.id:null,a)
   if(event)return event
   const missed=s.players.some(q=>q.role==='intercept'&&q.eta===0)
   if(control&&s.flight&&(s.tick-s.flight.rankedAt>=REVIEW||missed))revisit(s)

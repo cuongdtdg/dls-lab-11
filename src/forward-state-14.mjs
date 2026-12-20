@@ -98,7 +98,7 @@ export function initialState(f,config={}){
   ball:f.ball.slice(),owner,carrierOrigin:owner==null?null:pair(players[owner]),
   queues:readQueues(f),possession:null,flight:null,
   controlReady:f.mask===f.touch&&(owner==null||f.players[owner].team!==team||owner===f.selected),
-  terminal:false,history:[],corridor:[],contactEvent:null,
+  terminal:false,history:[],corridor:[],contactEvent:null,touch:null,
   uncertaintyTicks:cfg.uncertaintyTicks,assist:cfg.assist,
   inputDelay:cfg.inputDelay,lookahead:cfg.lookahead,
   contested:f.owners.length>1?f.owners.slice():[],handoff:null,
@@ -123,7 +123,8 @@ export function native(s){
 export function fork(s){
  const {actors,...rest}=s
  return {...rest,players:s.players.map(p=>p.active?{...p,orders:p.orders.slice()}:p),
-  ball:s.ball.slice(),queues:{...s.queues},corridor:s.corridor.slice()}
+  ball:s.ball.slice(),queues:{...s.queues},corridor:s.corridor.slice(),
+  touch:s.touch?{...s.touch,incoming:s.touch.incoming?.slice(),target:s.touch.target?.slice()}:null}
 }
 export function ownerOf(s,id){
  if(id!==s.owner){
@@ -135,6 +136,7 @@ export function ownerOf(s,id){
  }
  s.owner=id;s.possession=side(s,id);s.contested=[]
  for(const p of s.players)if(p.active)p.has=p.id===id
+ if(id==null)s.touch=null
  if(id!=null)s.flight=null
 }
 

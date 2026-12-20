@@ -1,6 +1,6 @@
 import {step,Q} from '../engine/index.mjs'
 import {carry,delivery,probe,timingTest} from './attack.mjs'
-import {angle,dist,point,reach,clamp} from './space.mjs'
+import {angle,dist,point,reach,clamp,control,aperture} from './space.mjs'
 import {strength,loftContext} from './passing.mjs'
 import {nominalShot,shotSeeds,shotIssue,delta} from './finishing.mjs'
 import {outlets,evaluate,valueAt} from './opportunity.mjs'
@@ -10,6 +10,26 @@ import {choose} from './search.mjs'
 import {applyBoundarySteering} from './kinematics-11.mjs'
 import {annotateContact} from './contact-11.mjs'
 import {attachHorizon} from './horizon-11.mjs'
+
+// A CONTROL action has a destination after the incoming contact.  Keep the
+// ball's measured arrival point separate from the receiver's intended first
+// touch so a pass is judged by what it enables next.
+function directedReceives(s,base,chase){
+ const p=s.me,d=Math.min(10,Math.max(4,4+(p.v??0)*10)),goal=[0,57*s.sign]
+ const targets=[
+  ['forward',point(base,goal,d),'Đỡ bước một theo hướng tấn công'],
+  ['inside',[base[0]*.35,base[1]+s.sign*d*.8],'Đưa bóng vào hành lang trong'],
+  ['escape',[base[0]+(base[0]>=0?-d:d),base[1]+s.sign*d*.35],'Thoát áp lực trước lần chạm kế tiếp']
+ ].filter(x=>Math.abs(x[1][0])<38&&Math.abs(x[1][1])<57)
+ return targets.map(([name,to,reason],i)=>{
+  const edge=control(s,to,chase.eta)
+  return {...chase,kind:'Khống chế có hướng',to,time:chase.eta,when:chase.eta,
+   deg:angle(base,to),margin:edge?.margin??chase.margin,
+   opening:edge?.margin??chase.opening,value:aperture(to,s.sign),
+   immediate:aperture(to,s.sign),controlIntent:'first-touch',
+   receiveTarget:name,receiveRank:i,reason,safe:(edge?.margin??chase.margin)>0}
+ })
+}
 
 // Fixed quotas instead of letting CPU scheduling decide which class is
 // fully tested. The incumbent is always re-probed in addition to the quota.
@@ -127,8 +147,10 @@ export function attack(s,incoming,chase,pilot,quick=false,goal=null){
  if(incoming)for(let i=0;i<p.eta;i++)ball=step(ball,f.ground)
  s.base=incoming?ball.slice(0,2).map(x=>x/Q):me.xy
  const base=valueAt(s,s.base),gap=keep=>Math.min(...s.foes.map(a=>reach(a,...s.base,keep)))-p.eta
- const moves=incoming?[{...chase,kind:'Khống chế',to:s.base,time:p.eta,when:p.eta,
-  margin:gap(true),opening:gap(false),immediate:base}]:carry(s)
+ const moves=incoming?[{...chase,receiver:p.id,turnTicks:0,kind:'Khống chế',to:s.base,time:p.eta,when:p.eta,
+  margin:gap(true),opening:gap(false),immediate:base,controlIntent:'first-touch',
+  receiveTarget:'settle',receiveRank:0},
+  ...directedReceives(s,s.base,{...chase,receiver:p.id,turnTicks:0})]:carry(s)
  const shots=[],rejected={},audit=[],seen=new Set(),checks={tested:0,accepted:0}
  const contested=incoming&&moves[0].margin<=0
  s.outlets=contested?[]:outlets(s,s.base)

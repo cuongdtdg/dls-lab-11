@@ -14,6 +14,12 @@ function check(f,z,deg,s,screen){
  if(!p.has&&(p.task!==4||p.eta<=x.n+17||p.eta>105))return {why:'deadline'}
  if(z.shot&&(x.key!=='A'||x.intended!=='shot'||!x.aimPoint))return {why:'shot-contract'}
  if(!z.shot&&z.receiver==null)return {why:'missing-recipient'}
+ // A directional CONTROL names the receiving actor for intent tracking. It
+ // is not a pass recipient and must not be sent through delivery().
+ if(z.controlIntent){
+  return {why:z.receiver===f.selected?null:'recipient',deg,when:z.time??p.eta,
+   to:z.to,first:z.receiver}
+ }
  const o=probe(s,x)
  const u=delivery(s,x,p.has?null:s.shared.path[o.when],o)
  let why=u.reject??(!!u.shot!==!!z.shot?'family':u.receiver!==z.receiver?'recipient':

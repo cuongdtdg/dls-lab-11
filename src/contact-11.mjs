@@ -27,7 +27,7 @@ export function incomingContext(s){
 }
 
 function modeOf(z){
- if(z.kind==='Khống chế')return 'control'
+ if(z.kind?.startsWith('Khống chế'))return 'control'
  if(/Đánh đầu/.test(z.kind))return 'header'
  if(/Vô lê/.test(z.kind))return 'volley'
  if(/Một chạm/.test(z.kind))return 'one-touch'
