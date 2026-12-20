@@ -1,0 +1,415 @@
+{
+ "panel": {
+  "tally": {
+   "baseline/candidate": 11,
+   "final/match": 36,
+   "baseline/match": 23,
+   "baseline/ambiguous-candidate": 2
+  },
+  "examples": [
+   {
+    "row": {
+     "pool": "contact",
+     "file": "j3.raw",
+     "i": 728,
+     "tick": 30650,
+     "role": "ours",
+     "sign": 1,
+     "selected": 10
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797656437635.raw",
+     "i": 5712,
+     "tick": 9523,
+     "role": "free",
+     "sign": -1,
+     "selected": 7
+    },
+    "name": "baseline",
+    "reason": "ambiguous-candidate",
+    "action": "intercept"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658806568.raw",
+     "i": 1281,
+     "tick": 2221,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 15
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "cover"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659169385.raw",
+     "i": 1708,
+     "tick": 3548,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 21
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659140823.raw",
+     "i": 1348,
+     "tick": 1512,
+     "role": "free",
+     "sign": -1,
+     "selected": 20
+    },
+    "name": "baseline",
+    "reason": "ambiguous-candidate",
+    "action": "intercept"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658806568.raw",
+     "i": 7755,
+     "tick": 8648,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 18
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "cover"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "q1.raw",
+     "i": 671,
+     "tick": 22173,
+     "role": "opponent",
+     "sign": 1,
+     "selected": 1
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659246383.raw",
+     "i": 793,
+     "tick": 7221,
+     "role": "ours",
+     "sign": -1,
+     "selected": 12
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659315306.raw",
+     "i": 6263,
+     "tick": 16659,
+     "role": "opponent",
+     "sign": 1,
+     "selected": 17
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "cover"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658958844.raw",
+     "i": 4396,
+     "tick": 13342,
+     "role": "opponent",
+     "sign": 1,
+     "selected": 14
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "cover"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "q4.raw",
+     "i": 5513,
+     "tick": 5622,
+     "role": "ours",
+     "sign": 1,
+     "selected": 15
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "q5.raw",
+     "i": 8345,
+     "tick": 20404,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 21
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658958844.raw",
+     "i": 3969,
+     "tick": 12912,
+     "role": "ours",
+     "sign": 1,
+     "selected": 20
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   }
+  ]
+ },
+ "reserve": {
+  "tally": {
+   "baseline/match": 39,
+   "final/match": 54,
+   "baseline/candidate": 11,
+   "baseline/ambiguous-candidate": 4
+  },
+  "examples": [
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797656437635.raw",
+     "i": 5956,
+     "tick": 9767,
+     "role": "ours",
+     "sign": -1,
+     "selected": 10
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659246383.raw",
+     "i": 1403,
+     "tick": 7833,
+     "role": "ours",
+     "sign": -1,
+     "selected": 18
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658806568.raw",
+     "i": 7511,
+     "tick": 8404,
+     "role": "ours",
+     "sign": -1,
+     "selected": 18
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "carry"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "j1.raw",
+     "i": 4650,
+     "tick": 21313,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 8
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "j3.raw",
+     "i": 1277,
+     "tick": 31198,
+     "role": "opponent",
+     "sign": 1,
+     "selected": 5
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "m2.raw",
+     "i": 5814,
+     "tick": 21979,
+     "role": "opponent",
+     "sign": 1,
+     "selected": 20
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "cover"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "n3.raw",
+     "i": 3710,
+     "tick": 3965,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 6
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "n4.raw",
+     "i": 366,
+     "tick": 12438,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 7
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "n5.raw",
+     "i": 5316,
+     "tick": 20243,
+     "role": "opponent",
+     "sign": 1,
+     "selected": 4
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "contact",
+     "file": "q2.raw",
+     "i": 4204,
+     "tick": 29623,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 10
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "press"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658806568.raw",
+     "i": 854,
+     "tick": 1794,
+     "role": "opponent",
+     "sign": -1,
+     "selected": 20
+    },
+    "name": "baseline",
+    "reason": "candidate",
+    "action": "cover"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797656627860.raw",
+     "i": 1105,
+     "tick": 12016,
+     "role": "free",
+     "sign": 1,
+     "selected": 8
+    },
+    "name": "baseline",
+    "reason": "ambiguous-candidate",
+    "action": "intercept"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659315306.raw",
+     "i": 1324,
+     "tick": 11708,
+     "role": "free",
+     "sign": 1,
+     "selected": 15
+    },
+    "name": "baseline",
+    "reason": "ambiguous-candidate",
+    "action": "intercept"
+   },
+   {
+    "row": {
+     "pool": "lab1",
+     "file": "live-1797659315306.raw",
+     "i": 10276,
+     "tick": 1714,
+     "role": "free",
+     "sign": -1,
+     "selected": 10
+    },
+    "name": "baseline",
+    "reason": "ambiguous-candidate",
+    "action": "intercept"
+   },
+   {
+    "row": {
+     "pool": "lab11",
+     "file": "live-1797658806568.raw",
+     "i": 2623,
+     "tick": 3571,
+     "role": "free",
+     "sign": -1,
+     "selected": 15
+    },
+    "name": "baseline",
+    "reason": "ambiguous-candidate",
+    "action": "intercept"
+   }
+  ]
+ }
+}
+

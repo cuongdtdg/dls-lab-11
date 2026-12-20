@@ -1,0 +1,16 @@
+✔ bad input, conflicting owners and input lag cannot authorize an action (10.4457ms)
+✔ contact clock, saturation, direction, lifetime and flat trajectory units (25.2114ms)
+✔ exact private motion equivalence on both signs and delayed poses (1187.8289ms)
+✔ response sets, parent and sibling isolation, elapsed time, finite values, consistency of handoff (1303.5687ms)
+✔ one-ply independent interval backup, local regret and complete comparisons (2443.9912ms)
+✔ world budget truncates only whole choices and recursive quotas never overrun (545.0623ms)
+✔ old and optimized one-ply rankings are identical on the panel (4452.0109ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10317.3617
+

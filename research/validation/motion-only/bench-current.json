@@ -1,0 +1,1114 @@
+{
+ "name": "current",
+ "rev": "current",
+ "config": {},
+ "rows": [
+  {
+   "pool": "contact",
+   "file": "j3.raw",
+   "i": 728,
+   "tick": 30650,
+   "role": "ours",
+   "sign": 1,
+   "selected": 10
+  },
+  {
+   "pool": "contact",
+   "file": "j1.raw",
+   "i": 451,
+   "tick": 17121,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 5
+  },
+  {
+   "pool": "contact",
+   "file": "j1.raw",
+   "i": 2159,
+   "tick": 18830,
+   "role": "free",
+   "sign": -1,
+   "selected": 1
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656437635.raw",
+   "i": 1281,
+   "tick": 5090,
+   "role": "ours",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656437635.raw",
+   "i": 1464,
+   "tick": 5274,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656437635.raw",
+   "i": 5712,
+   "tick": 9523,
+   "role": "free",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 610,
+   "tick": 1550,
+   "role": "ours",
+   "sign": -1,
+   "selected": 21
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 1281,
+   "tick": 2221,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 15
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 2074,
+   "tick": 3016,
+   "role": "free",
+   "sign": -1,
+   "selected": 15
+  },
+  {
+   "pool": "contact",
+   "file": "n3.raw",
+   "i": 7375,
+   "tick": 7627,
+   "role": "ours",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "contact",
+   "file": "m2.raw",
+   "i": 5204,
+   "tick": 21367,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 20
+  },
+  {
+   "pool": "contact",
+   "file": "m2.raw",
+   "i": 2462,
+   "tick": 18632,
+   "role": "free",
+   "sign": 1,
+   "selected": 21
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797656627860.raw",
+   "i": 7559,
+   "tick": 18485,
+   "role": "ours",
+   "sign": 1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659169385.raw",
+   "i": 1708,
+   "tick": 3548,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 21
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659140823.raw",
+   "i": 1348,
+   "tick": 1512,
+   "role": "free",
+   "sign": -1,
+   "selected": 20
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 4462,
+   "tick": 5355,
+   "role": "ours",
+   "sign": -1,
+   "selected": 19
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 7755,
+   "tick": 8648,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 18
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 5621,
+   "tick": 6514,
+   "role": "free",
+   "sign": -1,
+   "selected": 15
+  },
+  {
+   "pool": "contact",
+   "file": "n5.raw",
+   "i": 5865,
+   "tick": 20791,
+   "role": "ours",
+   "sign": 1,
+   "selected": 10
+  },
+  {
+   "pool": "contact",
+   "file": "q1.raw",
+   "i": 671,
+   "tick": 22173,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 1
+  },
+  {
+   "pool": "contact",
+   "file": "q1.raw",
+   "i": 183,
+   "tick": 21688,
+   "role": "free",
+   "sign": 1,
+   "selected": 1
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659246383.raw",
+   "i": 793,
+   "tick": 7221,
+   "role": "ours",
+   "sign": -1,
+   "selected": 12
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 6263,
+   "tick": 16659,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 17
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 2429,
+   "tick": 12823,
+   "role": "free",
+   "sign": 1,
+   "selected": 15
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658806568.raw",
+   "i": 6407,
+   "tick": 7297,
+   "role": "ours",
+   "sign": -1,
+   "selected": 20
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 4396,
+   "tick": 13342,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 14
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 3115,
+   "tick": 12057,
+   "role": "free",
+   "sign": 1,
+   "selected": 14
+  },
+  {
+   "pool": "contact",
+   "file": "q4.raw",
+   "i": 5513,
+   "tick": 5622,
+   "role": "ours",
+   "sign": 1,
+   "selected": 15
+  },
+  {
+   "pool": "contact",
+   "file": "q5.raw",
+   "i": 8345,
+   "tick": 20404,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 21
+  },
+  {
+   "pool": "contact",
+   "file": "q5.raw",
+   "i": 6822,
+   "tick": 18887,
+   "role": "free",
+   "sign": -1,
+   "selected": 11
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 11740,
+   "tick": 3183,
+   "role": "ours",
+   "sign": -1,
+   "selected": 10
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 10825,
+   "tick": 2264,
+   "role": "opponent",
+   "sign": -1,
+   "selected": 7
+  },
+  {
+   "pool": "lab1",
+   "file": "live-1797659315306.raw",
+   "i": 11923,
+   "tick": 3366,
+   "role": "free",
+   "sign": -1,
+   "selected": 1
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 3969,
+   "tick": 12912,
+   "role": "ours",
+   "sign": 1,
+   "selected": 20
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 6714,
+   "tick": 15673,
+   "role": "opponent",
+   "sign": 1,
+   "selected": 16
+  },
+  {
+   "pool": "lab11",
+   "file": "live-1797658958844.raw",
+   "i": 6653,
+   "tick": 15612,
+   "role": "free",
+   "sign": 1,
+   "selected": 16
+  }
+ ],
+ "data": [
+  {
+   "i": 0,
+   "ms": 596.6059,
+   "action": [
+    "carry",
+    null,
+    null,
+    181.69133751381435,
+    null,
+    null,
+    null
+   ],
+   "digest": "5e1bb15092224f74",
+   "stage": "planned",
+   "nodes": 204,
+   "calls": 155,
+   "ticks": 6845,
+   "lower": 0.03971588031071513,
+   "upper": 0.03972545121711345,
+   "regret": 0.002032364877338294
+  },
+  {
+   "i": 1,
+   "ms": 682.7851,
+   "action": [
+    "press",
+    null,
+    null,
+    153.31710816136072,
+    null,
+    false,
+    30
+   ],
+   "digest": "cebcc144d5bcd477",
+   "stage": "planned",
+   "nodes": 190,
+   "calls": 160,
+   "ticks": 8412,
+   "lower": -0.02336410533547725,
+   "upper": 0.034680439725985016,
+   "regret": 0.05804454506146227
+  },
+  {
+   "i": 2,
+   "ms": 515.6035999999995,
+   "action": [
+    "intercept",
+    null,
+    null,
+    107.48921551385305,
+    null,
+    null,
+    null
+   ],
+   "digest": "89b3631c758e0acf",
+   "stage": "planned",
+   "nodes": 169,
+   "calls": 114,
+   "ticks": 13174,
+   "lower": -0.03768831398537044,
+   "upper": 0.02085153638454433,
+   "regret": 0.05853985036991477
+  },
+  {
+   "i": 3,
+   "ms": 613.4512999999997,
+   "action": [
+    "carry",
+    null,
+    null,
+    169.4072728131697,
+    null,
+    null,
+    null
+   ],
+   "digest": "009d77598a6f5028",
+   "stage": "planned",
+   "nodes": 224,
+   "calls": 148,
+   "ticks": 13047,
+   "lower": -0.02095310952118302,
+   "upper": 0.7937005259840997,
+   "regret": 0.8146536355052827
+  },
+  {
+   "i": 4,
+   "ms": 658.0358999999999,
+   "action": [
+    "cover",
+    null,
+    null,
+    -155.07431429974577,
+    null,
+    false,
+    30
+   ],
+   "digest": "6c8f699bfb7e5f5e",
+   "stage": "planned",
+   "nodes": 161,
+   "calls": 160,
+   "ticks": 8462,
+   "lower": -0.02978974427325318,
+   "upper": 0.10215919479060612,
+   "regret": 0.13629699140042476
+  },
+  {
+   "i": 5,
+   "ms": 631.1660999999995,
+   "action": [
+    "intercept",
+    null,
+    null,
+    -166.8514999285267,
+    null,
+    null,
+    92
+   ],
+   "digest": "dda88a37b520b5b3",
+   "stage": "planned",
+   "nodes": 183,
+   "calls": 130,
+   "ticks": 11795,
+   "lower": -0.017078398433668318,
+   "upper": 0.6401182102255858,
+   "regret": 0.1332305518245857
+  },
+  {
+   "i": 6,
+   "ms": 527.1072000000004,
+   "action": [
+    "carry",
+    null,
+    null,
+    -158.51812785978885,
+    null,
+    null,
+    null
+   ],
+   "digest": "1d65ea819454a14a",
+   "stage": "planned",
+   "nodes": 155,
+   "calls": 96,
+   "ticks": 6062,
+   "lower": 0.05020524241303666,
+   "upper": 0.05020524241303666,
+   "regret": 0
+  },
+  {
+   "i": 7,
+   "ms": 761.815700000001,
+   "action": [
+    "cover",
+    null,
+    null,
+    -114.86062477216545,
+    null,
+    true,
+    30
+   ],
+   "digest": "eca9e1dd5eb78774",
+   "stage": "planned",
+   "nodes": 232,
+   "calls": 159,
+   "ticks": 9273,
+   "lower": -0.03267018464258003,
+   "upper": 0.02949079622542484,
+   "regret": 0.03753790167751641
+  },
+  {
+   "i": 8,
+   "ms": 681.4182000000001,
+   "action": [
+    "intercept",
+    null,
+    null,
+    151.10262192724156,
+    null,
+    null,
+    42
+   ],
+   "digest": "a67ec425961173bb",
+   "stage": "planned",
+   "nodes": 214,
+   "calls": 155,
+   "ticks": 11901,
+   "lower": -0.03650835042344168,
+   "upper": 0.029544302047813824,
+   "regret": 0.06585037539955893
+  },
+  {
+   "i": 9,
+   "ms": 672.9647000000004,
+   "action": [
+    "carry",
+    null,
+    null,
+    174.69379779376763,
+    null,
+    null,
+    null
+   ],
+   "digest": "a6e838502249fa65",
+   "stage": "planned",
+   "nodes": 217,
+   "calls": 160,
+   "ticks": 9616,
+   "lower": 0.04105917548869988,
+   "upper": 0.04105917548869988,
+   "regret": 0.005794198062626994
+  },
+  {
+   "i": 10,
+   "ms": 648.7814999999991,
+   "action": [
+    "press",
+    null,
+    null,
+    85.11531428969258,
+    null,
+    false,
+    30
+   ],
+   "digest": "7db1f7f3bdda0375",
+   "stage": "planned",
+   "nodes": 187,
+   "calls": 160,
+   "ticks": 8916,
+   "lower": -0.03383603993547034,
+   "upper": 0.04448873254290626,
+   "regret": 0.0783247724783766
+  },
+  {
+   "i": 11,
+   "ms": 146.99179999999978,
+   "action": [
+    "shot",
+    "A",
+    29,
+    -5.331820670290431,
+    null,
+    null,
+    null
+   ],
+   "digest": "20a7dc2fc014b68c",
+   "stage": "planned",
+   "nodes": 161,
+   "calls": 160,
+   "ticks": 2340,
+   "lower": -0.005022949312606758,
+   "upper": 0.010282410458204659,
+   "regret": 0.015309766256783743
+  },
+  {
+   "i": 12,
+   "ms": 858.6554000000015,
+   "action": [
+    "carry",
+    null,
+    null,
+    -169.64130851346704,
+    null,
+    null,
+    null
+   ],
+   "digest": "c8bf318c0ed76159",
+   "stage": "planned",
+   "nodes": 309,
+   "calls": 158,
+   "ticks": 15521,
+   "lower": 0.05641460578749332,
+   "upper": 0.05901040518068143,
+   "regret": 0.6828191616020814
+  },
+  {
+   "i": 13,
+   "ms": 614.3400999999994,
+   "action": [
+    "cover",
+    null,
+    null,
+    -159.72249308883983,
+    null,
+    true,
+    30
+   ],
+   "digest": "60191971c8672fff",
+   "stage": "planned",
+   "nodes": 171,
+   "calls": 157,
+   "ticks": 6201,
+   "lower": -0.025450874431803532,
+   "upper": 0.07992162490043324,
+   "regret": 0.08439132877955478
+  },
+  {
+   "i": 14,
+   "ms": 684.7295999999988,
+   "action": [
+    "intercept",
+    null,
+    null,
+    -77.00362882600538,
+    null,
+    null,
+    42
+   ],
+   "digest": "a5a39437fcc74ccb",
+   "stage": "planned",
+   "nodes": 203,
+   "calls": 156,
+   "ticks": 9453,
+   "lower": 0.042976416566779994,
+   "upper": 0.042976416566779994,
+   "regret": 0
+  },
+  {
+   "i": 15,
+   "ms": 701.8132999999998,
+   "action": [
+    "carry",
+    null,
+    null,
+    174.1460603989924,
+    null,
+    null,
+    null
+   ],
+   "digest": "fa16aca6cb67078b",
+   "stage": "planned",
+   "nodes": 236,
+   "calls": 157,
+   "ticks": 8846,
+   "lower": 0.04138062919962714,
+   "upper": 0.04138062919962714,
+   "regret": 0.0006588905267477588
+  },
+  {
+   "i": 16,
+   "ms": 532.9853000000003,
+   "action": [
+    "cover",
+    null,
+    null,
+    35.678706001544036,
+    null,
+    true,
+    30
+   ],
+   "digest": "8c62dab9393febef",
+   "stage": "planned",
+   "nodes": 164,
+   "calls": 154,
+   "ticks": 6367,
+   "lower": -0.035851060487234604,
+   "upper": 0.031461784331698134,
+   "regret": 0.03779244758006233
+  },
+  {
+   "i": 17,
+   "ms": 1.823099999999613,
+   "action": [
+    "intercept",
+    null,
+    null,
+    -166.32322578336195,
+    null,
+    null,
+    null
+   ],
+   "digest": "698907dd6f8d9239",
+   "stage": "planned",
+   "nodes": 2,
+   "calls": 1,
+   "ticks": 24,
+   "lower": 0.9582417242151066,
+   "upper": 0.9582417242151066,
+   "regret": 0
+  },
+  {
+   "i": 18,
+   "ms": 657.1430999999993,
+   "action": [
+    "carry",
+    null,
+    null,
+    -10.347273654335511,
+    null,
+    null,
+    null
+   ],
+   "digest": "8ddd19cd5f45dc74",
+   "stage": "planned",
+   "nodes": 219,
+   "calls": 158,
+   "ticks": 9786,
+   "lower": 0.030018143337268963,
+   "upper": 0.030018143337268963,
+   "regret": 0
+  },
+  {
+   "i": 19,
+   "ms": 463.3944999999985,
+   "action": [
+    "cover",
+    null,
+    null,
+    74.30830817994452,
+    null,
+    true,
+    30
+   ],
+   "digest": "24be4871c53d4f99",
+   "stage": "planned",
+   "nodes": 203,
+   "calls": 160,
+   "ticks": 11573,
+   "lower": -0.05974635590547084,
+   "upper": 0.020947327084332265,
+   "regret": 0.0806936829898031
+  },
+  {
+   "i": 20,
+   "ms": 805.1357000000007,
+   "action": [
+    "intercept",
+    null,
+    null,
+    40.510879988714464,
+    null,
+    null,
+    null
+   ],
+   "digest": "357123aac3d33668",
+   "stage": "planned",
+   "nodes": 225,
+   "calls": 158,
+   "ticks": 15999,
+   "lower": -0.0467101023356033,
+   "upper": 0.02149684558677486,
+   "regret": 0.0467101023356033
+  },
+  {
+   "i": 21,
+   "ms": 649.7330000000002,
+   "action": [
+    "carry",
+    null,
+    null,
+    -37.41533034107492,
+    null,
+    null,
+    null
+   ],
+   "digest": "0dd9600c1389f130",
+   "stage": "planned",
+   "nodes": 243,
+   "calls": 158,
+   "ticks": 9210,
+   "lower": 0.040955752283817794,
+   "upper": 0.040955752283817794,
+   "regret": 0.011927611344255518
+  },
+  {
+   "i": 22,
+   "ms": 710.8025999999991,
+   "action": [
+    "cover",
+    null,
+    null,
+    103.69743318265303,
+    null,
+    true,
+    30
+   ],
+   "digest": "c66e89b1e348529b",
+   "stage": "planned",
+   "nodes": 180,
+   "calls": 158,
+   "ticks": 8624,
+   "lower": -0.05377916911740885,
+   "upper": 0.030438896698946498,
+   "regret": 0.08171865685660741
+  },
+  {
+   "i": 23,
+   "ms": 665.2452000000012,
+   "action": [
+    "intercept",
+    null,
+    null,
+    -21.90330286770459,
+    null,
+    null,
+    72
+   ],
+   "digest": "e370e1733487105a",
+   "stage": "planned",
+   "nodes": 160,
+   "calls": 159,
+   "ticks": 6904,
+   "lower": -0.004921880005936555,
+   "upper": -0.004921880005936555,
+   "regret": 0.05067008199956419
+  },
+  {
+   "i": 24,
+   "ms": 6.753799999998591,
+   "action": [
+    "carry",
+    null,
+    null,
+    -198.1855683655646,
+    null,
+    null,
+    null
+   ],
+   "digest": "e8a76f16e98c1fda",
+   "stage": "planned",
+   "nodes": 13,
+   "calls": 12,
+   "ticks": 198,
+   "lower": 0,
+   "upper": 0,
+   "regret": 0
+  },
+  {
+   "i": 25,
+   "ms": 662.8336999999992,
+   "action": [
+    "cover",
+    null,
+    null,
+    88.27136692847014,
+    null,
+    true,
+    30
+   ],
+   "digest": "feee85b1685ce910",
+   "stage": "planned",
+   "nodes": 188,
+   "calls": 153,
+   "ticks": 9636,
+   "lower": -0.0685659693278648,
+   "upper": 0.0053140032740037904,
+   "regret": 0.07003268376892581
+  },
+  {
+   "i": 26,
+   "ms": 630.286799999998,
+   "action": [
+    "intercept",
+    null,
+    null,
+    -69.41819132335588,
+    null,
+    null,
+    77
+   ],
+   "digest": "faa572f276712d36",
+   "stage": "planned",
+   "nodes": 159,
+   "calls": 158,
+   "ticks": 9908,
+   "lower": -0.0292788365659465,
+   "upper": 0.04030440774710972,
+   "regret": 0.0292788365659465
+  },
+  {
+   "i": 27,
+   "ms": 748.1445999999996,
+   "action": [
+    "carry",
+    null,
+    null,
+    177.42963644495438,
+    null,
+    null,
+    null
+   ],
+   "digest": "551701943cb2a730",
+   "stage": "planned",
+   "nodes": 265,
+   "calls": 159,
+   "ticks": 7898,
+   "lower": 0.030716691422604914,
+   "upper": 0.031008310563121904,
+   "regret": 0.0017371703063477975
+  },
+  {
+   "i": 28,
+   "ms": 472.40699999999924,
+   "action": [
+    "cover",
+    null,
+    null,
+    -109.11489772437619,
+    null,
+    false,
+    30
+   ],
+   "digest": "189420f001ef2c4c",
+   "stage": "planned",
+   "nodes": 156,
+   "calls": 155,
+   "ticks": 8578,
+   "lower": -0.02200045520966989,
+   "upper": 0.0787997737786537,
+   "regret": 0.09961510138655683
+  },
+  {
+   "i": 29,
+   "ms": 18.4461999999985,
+   "action": [
+    "intercept",
+    null,
+    null,
+    -129.8086105569347,
+    null,
+    null,
+    null
+   ],
+   "digest": "1a12925c1405e1c6",
+   "stage": "planned",
+   "nodes": 7,
+   "calls": 6,
+   "ticks": 340,
+   "lower": -0.006884197987271704,
+   "upper": 0.031409071080247694,
+   "regret": 0.012351815456667121
+  },
+  {
+   "i": 30,
+   "ms": 895.1494000000021,
+   "action": [
+    "shot",
+    "A",
+    1,
+    132.61550469449003,
+    null,
+    null,
+    null
+   ],
+   "digest": "0499841e02ac839d",
+   "stage": "planned",
+   "nodes": 299,
+   "calls": 158,
+   "ticks": 11325,
+   "lower": -0.022606069595271977,
+   "upper": 0.8877375504052853,
+   "regret": 0.8854547553563812
+  },
+  {
+   "i": 31,
+   "ms": 523.1539000000012,
+   "action": [
+    "cover",
+    null,
+    null,
+    -93.23446771468875,
+    null,
+    false,
+    30
+   ],
+   "digest": "d79b6643080feff3",
+   "stage": "planned",
+   "nodes": 160,
+   "calls": 159,
+   "ticks": 7612,
+   "lower": -0.03802940736674075,
+   "upper": 0.007359287450053959,
+   "regret": 0.03802940736674075
+  },
+  {
+   "i": 32,
+   "ms": 829.6833999999981,
+   "action": [
+    "shot",
+    "A",
+    30,
+    -103.53746212863129,
+    null,
+    null,
+    null
+   ],
+   "digest": "df7c29b8377f611c",
+   "stage": "planned",
+   "nodes": 210,
+   "calls": 123,
+   "ticks": 14280,
+   "lower": -0.014654725355839709,
+   "upper": 0.6644609912371261,
+   "regret": 0.628042702823893
+  },
+  {
+   "i": 33,
+   "ms": 832.6510999999991,
+   "action": [
+    "carry",
+    null,
+    null,
+    104.33934818697442,
+    null,
+    null,
+    null
+   ],
+   "digest": "10327b0911f47642",
+   "stage": "planned",
+   "nodes": 240,
+   "calls": 158,
+   "ticks": 8914,
+   "lower": 0.027965851639936864,
+   "upper": 0.03151325423334388,
+   "regret": 0.04232137375739681
+  },
+  {
+   "i": 34,
+   "ms": 747.9856,
+   "action": [
+    "cover",
+    null,
+    null,
+    -166.18288456727677,
+    null,
+    false,
+    30
+   ],
+   "digest": "1eaf0b9d8e0f6cfe",
+   "stage": "planned",
+   "nodes": 205,
+   "calls": 159,
+   "ticks": 11183,
+   "lower": -0.05607373497847129,
+   "upper": 0.022990876865720846,
+   "regret": 0.07917122587213885
+  },
+  {
+   "i": 35,
+   "ms": 752.9692000000032,
+   "action": [
+    "intercept",
+    null,
+    null,
+    77.54522270406892,
+    null,
+    null,
+    54
+   ],
+   "digest": "d24a889558b20835",
+   "stage": "planned",
+   "nodes": 207,
+   "calls": 153,
+   "ticks": 9335,
+   "lower": 0.02361577110064677,
+   "upper": 0.02361577110064677,
+   "regret": 0.0035177388164986216
+  }
+ ],
+ "elapsed": 21604.7972,
+ "cpu": {
+  "user": 22625000,
+  "system": 297000
+ },
+ "latency": {
+  "n": 36,
+  "mean": 600.0831277777775,
+  "p50": 657.1430999999993,
+  "p95": 858.6554000000015,
+  "p99": 895.1494000000021,
+  "max": 895.1494000000021,
+  "zero": 0
+ },
+ "kinds": {
+  "carry": 11,
+  "press": 2,
+  "intercept": 10,
+  "cover": 10,
+  "shot": 3
+ },
+ "peakRSSKiB": 279020,
+ "node": "v26.13.1",
+ "cpuModel": "12th Gen Intel(R) Core(TM) i7-12850HX"
+}
+

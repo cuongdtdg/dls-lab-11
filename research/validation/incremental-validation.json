@@ -1,0 +1,6653 @@
+{
+ "baseline": {
+  "lab11": "src/planner.mjs decide(all=true,deep=false)",
+  "forward": "fe85008 planFrame(maxDepth=1,maxCandidates=6,maxTransitions=32)",
+  "hierarchical": "hierarchical-planner-15 source unchanged since b87db3a, evaluated with current decision-core-14 (adaptive, coarse=10, refine=4, deepDepth=2, deepTransitions=32)",
+  "incremental": "acb7adb createIncrementalPlanner(maxDepth=2,coarse=8,rootBreadth=3,maxExpansions=4,maxMs=75)"
+ },
+ "sequences": {
+  "count": 18,
+  "length": 6
+ },
+ "records": [
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2383,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "tick": 2374,
+   "lab": {
+    "ms": 31.520399999999995,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     0
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 100.29869999999997,
+    "action": "[10,\"carry\",null,null,-87,null,null,30,null,[-2681,101274]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 83.17180000000002,
+    "action": "[10,\"loftPass\",\"C\",1,-134143,9,null,null,null,[92263,-105189]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 81.8184,
+    "action": "[10,\"loftPass\",\"C\",5,24081,7,null,null,null,[-158728,313016]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04435810017813798
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 3
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2384,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "tick": 2375,
+   "lab": {
+    "ms": 10.060700000000054,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     0
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 61.004099999999994,
+    "action": "[10,\"carry\",null,null,-83,null,null,30,null,[-2551,101607]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 48.76490000000001,
+    "action": "[10,\"loftPass\",\"C\",1,-130409,9,null,null,null,[94751,-95329]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 81.29179999999997,
+    "action": "[10,\"loftPass\",\"C\",5,23461,7,null,null,null,[-157099,316256]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04444065405732123
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 6
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2385,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "tick": 2376,
+   "lab": {
+    "ms": 9.707199999999943,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     0
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 57.19380000000001,
+    "action": "[10,\"loftPass\",\"C\",1,-129087,9,null,null,null,[95880,-92773]]",
+    "family": "loftPass",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 52.11660000000006,
+    "action": "[10,\"loftPass\",\"C\",1,-129087,9,null,null,null,[95880,-92773]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 100.5426,
+    "action": "[10,\"loftPass\",\"C\",5,22765,7,null,null,null,[-154897,319354]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04452911191210031
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 10
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2386,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "tick": 2377,
+   "lab": {
+    "ms": 11.546600000000012,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     0
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 52.664499999999975,
+    "action": "[10,\"loftPass\",\"C\",1,-123845,9,null,null,null,[98994,-79596]]",
+    "family": "loftPass",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 49.05959999999993,
+    "action": "[10,\"loftPass\",\"C\",1,-123845,9,null,null,null,[98994,-79596]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 90.99360000000001,
+    "action": "[10,\"loftPass\",\"C\",5,22046,7,null,null,null,[-152379,322164]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04461898373840564
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 14
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2387,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "tick": 2378,
+   "lab": {
+    "ms": 7.2965999999998985,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     0
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 51.766099999999824,
+    "action": "[10,\"loftPass\",\"C\",1,-121280,9,null,null,null,[100729,-74001]]",
+    "family": "loftPass",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 46.509000000000015,
+    "action": "[10,\"loftPass\",\"C\",1,-121280,9,null,null,null,[100729,-74001]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 90.80430000000001,
+    "action": "[10,\"loftPass\",\"C\",5,21185,7,null,null,null,[-148731,324704]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.0447085377435184
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 18
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2388,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "tick": 2379,
+   "lab": {
+    "ms": 6.074000000000069,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     0
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 51.011799999999994,
+    "action": "[10,\"loftPass\",\"C\",1,-119196,9,null,null,null,[102100,-69670]]",
+    "family": "loftPass",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 46.38079999999991,
+    "action": "[10,\"loftPass\",\"C\",1,-119196,9,null,null,null,[102100,-69670]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 91.20389999999998,
+    "action": "[10,\"loftPass\",\"C\",5,20608,7,null,null,null,[-147129,327750]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04490103138007381
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 22
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4917,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 5170,
+   "lab": {
+    "ms": 6.410800000000108,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 10.198599999999942,
+    "action": "[7,\"carry\",null,null,-251362,null,null,30,\"draw-marker\",[-96687,84412]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 17.355999999999995,
+    "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 15.714999999999918,
+    "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 1,
+    "interval": {
+     "lower": -0.04636297524381646,
+     "upper": 0.007157302455810314
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4918,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 5171,
+   "lab": {
+    "ms": 5.432000000000016,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 8.664099999999962,
+    "action": "[7,\"carry\",null,null,-255704,null,null,30,\"draw-marker\",[-99232,92493]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 16.058500000000095,
+    "action": "[7,\"loftPass\",\"C\",11,-128701,10,null,null,null,[508064,-302423]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 14.648000000000138,
+    "action": "[7,\"loftPass\",\"C\",11,-128701,10,null,null,null,[508064,-302423]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 1,
+    "interval": {
+     "lower": -0.008084900623890152,
+     "upper": 0.007170266378334363
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4919,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 5172,
+   "lab": {
+    "ms": 3.6859000000001743,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 8.132200000000012,
+    "action": "[7,\"carry\",null,null,-254721,null,null,30,\"draw-marker\",[-98764,90234]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 14.863000000000056,
+    "action": "[7,\"loftPass\",\"C\",10,-128748,10,null,null,null,[497757,-295881]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 20.944999999999936,
+    "action": "[7,\"loftPass\",\"C\",10,-128748,10,null,null,null,[497757,-295881]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 1,
+    "interval": {
+     "lower": -0.00809917397424887,
+     "upper": 0.007183163964651316
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4920,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 5173,
+   "lab": {
+    "ms": 5.97160000000008,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 6.481299999999919,
+    "action": "[7,\"carry\",null,null,-253741,null,null,30,\"draw-marker\",[-98267,87989]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 19.65729999999985,
+    "action": "[7,\"loftPass\",\"C\",12,131506,9,null,null,null,[-541475,-382341]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 16.893699999999853,
+    "action": "[7,\"loftPass\",\"C\",12,131506,9,null,null,null,[-541475,-382341]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 1,
+    "interval": {
+     "lower": -0.008113532320742713,
+     "upper": 0.007196030764249086
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4921,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 5174,
+   "lab": {
+    "ms": 6.548100000000204,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 12.885700000000043,
+    "action": "[7,\"carry\",null,null,-252797,null,null,30,\"draw-marker\",[-97758,85824]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 15.434799999999996,
+    "action": "[7,\"loftPass\",\"C\",8,144344,9,null,null,null,[-271158,-279694]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 15.147100000000137,
+    "action": "[7,\"loftPass\",\"C\",8,144344,9,null,null,null,[-271158,-279694]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 1,
+    "interval": {
+     "lower": -0.008127980529639487,
+     "upper": 0.007208862820016013
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4922,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 5175,
+   "lab": {
+    "ms": 3.899900000000116,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 7.991700000000037,
+    "action": "[7,\"carry\",null,null,-251950,null,null,30,\"draw-marker\",[-97267,83875]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 15.614199999999983,
+    "action": "[7,\"loftPass\",\"C\",8,-144932,10,null,null,null,[279214,-298250]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 16.373199999999997,
+    "action": "[7,\"loftPass\",\"C\",8,-144932,10,null,null,null,[279214,-298250]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 1,
+    "interval": {
+     "lower": -0.008124544519424105,
+     "upper": 0.007211615615558804
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 738,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 26165,
+   "lab": {
+    "ms": 10.093700000000126,
+    "action": [
+     "Chọc khe",
+     "B",
+     8,
+     18,
+     -130.276693342016
+    ],
+    "family": "Chọc khe"
+   },
+   "forward": {
+    "ms": 53.849100000000135,
+    "action": "[7,\"carry\",null,null,-164836,null,null,30,\"draw-marker\",[245903,-45828]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 56.1259,
+    "action": "[7,\"loftPass\",\"C\",12,-51285,3,null,null,null,[723720,505694]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 91.49660000000017,
+    "action": "[7,\"loftPass\",\"C\",16,-134213,8,null,null,null,[962120,-718427]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": -0.02016091653339257,
+     "upper": 0.03535968817145461
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 739,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 26166,
+   "lab": {
+    "ms": 4.569300000000112,
+    "action": [
+     "Chọc khe",
+     "B",
+     8,
+     18,
+     -130.3405762891791
+    ],
+    "family": "Chọc khe"
+   },
+   "forward": {
+    "ms": 42.37980000000016,
+    "action": "[7,\"carry\",null,null,-164878,null,null,30,\"draw-marker\",[245030,-45922]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 43.55500000000029,
+    "action": "[7,\"groundPass\",\"B\",14,36808,2,null,null,null,[-251062,614564]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 104.26749999999993,
+    "action": "[7,\"loftPass\",\"C\",16,-134171,8,null,null,null,[964655,-722323]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04756972390179681
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 740,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 26167,
+   "lab": {
+    "ms": 5.075399999999718,
+    "action": [
+     "Chọc khe",
+     "B",
+     8,
+     18,
+     -130.35400471022967
+    ],
+    "family": "Chọc khe"
+   },
+   "forward": {
+    "ms": 42.79430000000002,
+    "action": "[7,\"carry\",null,null,-165227,null,null,30,\"draw-marker\",[243470,-46242]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 44.675300000000334,
+    "action": "[7,\"loftPass\",\"C\",12,-51946,3,null,null,null,[730279,503456]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 98.28250000000025,
+    "action": "[7,\"loftPass\",\"C\",16,-134288,8,null,null,null,[963031,-727213]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04786751952303455
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 741,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 26168,
+   "lab": {
+    "ms": 4.587799999999788,
+    "action": [
+     "Chọc khe",
+     "B",
+     8,
+     18,
+     -130.53314228928534
+    ],
+    "family": "Chọc khe"
+   },
+   "forward": {
+    "ms": 39.210199999999986,
+    "action": "[7,\"carry\",null,null,-165725,null,null,30,\"draw-marker\",[241640,-46613]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.16329999999971,
+    "action": "[7,\"loftPass\",\"C\",14,-103243,4,null,null,null,[1007376,-140015]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 78.97760000000017,
+    "action": "[7,\"loftPass\",\"C\",17,-135101,8,null,null,null,[962832,-753444]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 9,
+    "interval": {
+     "lower": 0,
+     "upper": 0.04691663078766929
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 742,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 26169,
+   "lab": {
+    "ms": 4.14240000000018,
+    "action": [
+     "Chọc khe",
+     "B",
+     8,
+     18,
+     -130.657391389775
+    ],
+    "family": "Chọc khe"
+   },
+   "forward": {
+    "ms": 40.59720000000016,
+    "action": "[7,\"carry\",null,null,173750,null,null,30,null,[199118,-49762]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 51.94240000000036,
+    "action": "[7,\"loftPass\",\"C\",12,-52412,3,null,null,null,[734733,500200]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 74.39000000000033,
+    "action": "[7,\"loftPass\",\"C\",17,-134393,8,null,null,null,[983145,-753555]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 10,
+    "interval": {
+     "lower": 0,
+     "upper": 0.027573658341061083
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 743,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "tick": 26170,
+   "lab": {
+    "ms": 4.819500000000062,
+    "action": [
+     "Chuyền sệt",
+     "B",
+     8,
+     18,
+     -118.41751615965823
+    ],
+    "family": "Chuyền sệt"
+   },
+   "forward": {
+    "ms": 43.02430000000004,
+    "action": "[7,\"carry\",null,null,173769,null,null,30,null,[198474,-49966]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.32409999999982,
+    "action": "[7,\"loftPass\",\"C\",11,39365,2,null,null,null,[-284911,608719]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 73.86059999999998,
+    "action": "[7,\"loftPass\",\"C\",3,77019,9,null,null,null,[-24019,110443]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 10,
+    "interval": {
+     "lower": 0,
+     "upper": 0.032077304867058044
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 854,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "tick": 1098,
+   "lab": {
+    "ms": 12.167699999999968,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -169.90366625883783
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 68.76919999999973,
+    "action": "[9,\"carry\",null,null,-4741,null,null,30,\"draw-marker\",[-575468,1305255]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 70.76860000000033,
+    "action": "[9,\"groundPass\",\"B\",3,-10383,6,null,null,null,[-510284,1371519]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 106.89620000000014,
+    "action": "[9,\"loftPass\",\"C\",22,-134391,10,null,null,null,[477228,-26888]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.030307043402850477
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 3
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 855,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "tick": 1099,
+   "lab": {
+    "ms": 6.496200000000044,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -169.91587489950157
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 48.740499999999884,
+    "action": "[9,\"carry\",null,null,-4911,null,null,30,\"draw-marker\",[-574281,1300674]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 63.03139999999985,
+    "action": "[9,\"groundPass\",\"B\",22,-116127,7,null,null,null,[231464,591275]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 93.83759999999984,
+    "action": "[9,\"loftPass\",\"C\",17,-173608,5,null,null,null,[-430545,-115485]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.032127487716618844
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 6
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 856,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "tick": 1100,
+   "lab": {
+    "ms": 7.018799999999828,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -170.17520842420666
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 49.77109999999993,
+    "action": "[9,\"carry\",null,null,-169109,null,null,30,null,[-560358,1044492]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 65.00700000000006,
+    "action": "[9,\"groundPass\",\"B\",22,-116150,7,null,null,null,[231200,587221]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 96.02120000000014,
+    "action": "[9,\"loftPass\",\"C\",17,-173640,5,null,null,null,[-430461,-119735]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.03217808030598054
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 9
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 857,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "tick": 1101,
+   "lab": {
+    "ms": 5.345899999999801,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -171.37388230067535
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 49.365499999999884,
+    "action": "[9,\"carry\",null,null,-169105,null,null,30,null,[-559687,1040116]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 67.36590000000024,
+    "action": "[9,\"loftPass\",\"C\",14,-114343,7,null,null,null,[271705,626123]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 96.70290000000023,
+    "action": "[9,\"loftPass\",\"C\",17,-173652,5,null,null,null,[-429964,-123499]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.03221940172502947
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 858,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "tick": 1102,
+   "lab": {
+    "ms": 5.404899999999998,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -171.67591114328502
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 56.178100000000086,
+    "action": "[9,\"carry\",null,null,-169102,null,null,30,null,[-559038,1035737]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 68.7157000000002,
+    "action": "[9,\"groundPass\",\"B\",29,-173086,5,null,null,null,[-414885,-123431]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 91.6900999999998,
+    "action": "[9,\"loftPass\",\"C\",21,-152351,10,null,null,null,[61458,-200010]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.03595147132179412
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 15
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 859,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "tick": 1103,
+   "lab": {
+    "ms": 5.352499999999964,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -169.48124589368524
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 50.68489999999974,
+    "action": "[9,\"carry\",null,null,-169101,null,null,30,null,[-558241,1031450]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 62.693600000000515,
+    "action": "[9,\"groundPass\",\"B\",3,-10321,6,null,null,null,[-504923,1357014]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 85.7451000000001,
+    "action": "[9,\"loftPass\",\"C\",17,-173520,5,null,null,null,[-426250,-127844]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.03237350365153454
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 18
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6400,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "tick": 17317,
+   "lab": {
+    "ms": 5.954399999999623,
+    "action": [
+     "Chuyền sệt",
+     "B",
+     5,
+     6,
+     64.74517864497203
+    ],
+    "family": "Chuyền sệt"
+   },
+   "forward": {
+    "ms": 56.30059999999958,
+    "action": "[1,\"carry\",null,null,101063,null,null,30,\"draw-marker\",[1027168,-1021391]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 55.21270000000004,
+    "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 89.86070000000018,
+    "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
+    "family": "groundPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 12,
+    "interval": {
+     "lower": -0.033199174503117476,
+     "upper": 0.028440813219167332
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6401,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "tick": 17318,
+   "lab": {
+    "ms": 5.956299999999828,
+    "action": [
+     "Chuyền sệt",
+     "B",
+     5,
+     7,
+     61.45644980744913
+    ],
+    "family": "Chuyền sệt"
+   },
+   "forward": {
+    "ms": 51.744699999999284,
+    "action": "[1,\"carry\",null,null,101828,null,null,30,\"draw-marker\",[1027535,-1021763]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 48.953700000000026,
+    "action": "[1,\"groundPass\",\"B\",29,33813,9,null,null,null,[431696,129301]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 81.54500000000007,
+    "action": "[1,\"groundPass\",\"B\",29,33813,9,null,null,null,[431696,129301]]",
+    "family": "groundPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 11,
+    "interval": {
+     "lower": -0.03304116719049658,
+     "upper": 0.028457419224745886
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6402,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "tick": 17319,
+   "lab": {
+    "ms": 0.4834000000000742,
+    "action": [
+     "Đang chuẩn bị",
+     null,
+     null,
+     null,
+     65.7421875
+    ],
+    "family": "Đang chuẩn bị"
+   },
+   "forward": {
+    "ms": 17.09100000000035,
+    "action": "[1,\"queued\",\"B\",1,65742,null,null,null,null,null]",
+    "family": "queued",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 16.151299999999537,
+    "action": "[1,\"queued\",\"B\",1,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 50.36269999999968,
+    "action": "[1,\"queued\",\"B\",1,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.04126854821140292,
+     "upper": 0.022338395003960777
+    },
+    "rootInvariant": true,
+    "rootEntries": 1,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6403,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "tick": 17320,
+   "lab": {
+    "ms": 0.407999999999447,
+    "action": [
+     "Đang chuẩn bị",
+     null,
+     null,
+     null,
+     65.7421875
+    ],
+    "family": "Đang chuẩn bị"
+   },
+   "forward": {
+    "ms": 12.51260000000002,
+    "action": "[1,\"queued\",\"B\",2,65742,null,null,null,null,null]",
+    "family": "queued",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 14.436699999999291,
+    "action": "[1,\"queued\",\"B\",2,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 92.88299999999981,
+    "action": "[1,\"queued\",\"B\",2,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 2,
+    "interval": {
+     "lower": -0.06432749736705984,
+     "upper": 0.020955402293908645
+    },
+    "rootInvariant": true,
+    "rootEntries": 1,
+    "cache": 14
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6404,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "tick": 17321,
+   "lab": {
+    "ms": 0.3746000000001004,
+    "action": [
+     "Đang chuẩn bị",
+     null,
+     null,
+     null,
+     65.7421875
+    ],
+    "family": "Đang chuẩn bị"
+   },
+   "forward": {
+    "ms": 12.29569999999967,
+    "action": "[1,\"queued\",\"B\",3,65742,null,null,null,null,null]",
+    "family": "queued",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 14.03060000000005,
+    "action": "[1,\"queued\",\"B\",3,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 93.4318000000003,
+    "action": "[1,\"queued\",\"B\",3,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 2,
+    "interval": {
+     "lower": -0.06482199654604917,
+     "upper": 0.0169006047890304
+    },
+    "rootInvariant": true,
+    "rootEntries": 1,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6405,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "tick": 17322,
+   "lab": {
+    "ms": 0.4195999999992637,
+    "action": [
+     "Đang chuẩn bị",
+     null,
+     null,
+     null,
+     65.7421875
+    ],
+    "family": "Đang chuẩn bị"
+   },
+   "forward": {
+    "ms": 13.064400000000205,
+    "action": "[1,\"queued\",\"B\",4,65742,null,null,null,null,null]",
+    "family": "queued",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 15.087300000000141,
+    "action": "[1,\"queued\",\"B\",4,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 48.46379999999954,
+    "action": "[1,\"queued\",\"B\",4,65742,null,null,null,null,null]",
+    "family": "queued",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.0408386897661876,
+     "upper": 0.02376439362588115
+    },
+    "rootInvariant": true,
+    "rootEntries": 1,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1403,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "tick": 7833,
+   "lab": {
+    "ms": 5.565200000000004,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 41.27350000000024,
+    "action": "[18,\"carry\",null,null,-677,null,null,30,\"draw-marker\",[306347,591457]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 46.721700000000055,
+    "action": "[18,\"groundPass\",\"B\",3,-30053,14,null,null,null,[394235,690027]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 69.18029999999999,
+    "action": "[18,\"loftPass\",\"C\",16,-163320,21,null,null,null,[532631,-528159]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 9,
+    "interval": {
+     "lower": -0.01698105686114235,
+     "upper": 0.03944694862896143
+    },
+    "rootInvariant": true,
+    "rootEntries": 4,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1404,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "tick": 7834,
+   "lab": {
+    "ms": 4.3121000000001,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 47.31009999999969,
+    "action": "[18,\"carry\",null,null,-248,null,null,30,\"draw-marker\",[304096,590937]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.303499999999985,
+    "action": "[18,\"groundPass\",\"B\",3,-31392,14,null,null,null,[404004,693577]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 100.11389999999938,
+    "action": "[18,\"loftPass\",\"C\",4,-65133,15,null,null,null,[513030,577881]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 12,
+    "interval": {
+     "lower": 0,
+     "upper": 0.029421325794718445
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1405,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "tick": 7835,
+   "lab": {
+    "ms": 4.555199999999786,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 51.94200000000001,
+    "action": "[18,\"carry\",null,null,476,null,null,30,\"draw-marker\",[301202,590408]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 48.52379999999994,
+    "action": "[18,\"groundPass\",\"B\",3,-32831,14,null,null,null,[416446,699710]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 104.7516999999998,
+    "action": "[18,\"loftPass\",\"C\",4,-65448,15,null,null,null,[516581,575890]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 12,
+    "interval": {
+     "lower": 0,
+     "upper": 0.02948030704309324
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1406,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "tick": 7836,
+   "lab": {
+    "ms": 3.963999999999942,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 52.342499999999745,
+    "action": "[18,\"carry\",null,null,1024,null,null,30,\"draw-marker\",[298759,589748]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 51.78560000000016,
+    "action": "[18,\"groundPass\",\"B\",3,-32994,14,null,null,null,[420507,703002]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 84.77369999999974,
+    "action": "[18,\"loftPass\",\"C\",4,-36984,14,null,null,null,[455300,717364]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 10,
+    "interval": {
+     "lower": 0,
+     "upper": 0.028854695445616044
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1407,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "tick": 7837,
+   "lab": {
+    "ms": 4.032500000000255,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 49.35660000000007,
+    "action": "[18,\"carry\",null,null,172708,null,null,30,null,[284960,359235]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 46.32079999999951,
+    "action": "[18,\"loftPass\",\"C\",4,-36987,14,null,null,null,[456629,717573]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 75.70839999999953,
+    "action": "[18,\"loftPass\",\"C\",4,-36987,14,null,null,null,[456629,717573]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": 0.019182534201530033,
+     "upper": 0.01918463338015818
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1408,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "tick": 7838,
+   "lab": {
+    "ms": 4.077199999999721,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     180
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 47.90769999999975,
+    "action": "[18,\"carry\",null,null,172735,null,null,30,null,[283793,358462]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.35699999999997,
+    "action": "[18,\"groundPass\",\"B\",3,-34603,14,null,null,null,[436182,709021]]",
+    "family": "groundPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 92.85429999999997,
+    "action": "[18,\"loftPass\",\"C\",4,-66242,15,null,null,null,[527279,569889]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 11,
+    "interval": {
+     "lower": 0,
+     "upper": 0.02956597061116879
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3050,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 3998,
+   "lab": {
+    "ms": 16.84179999999924,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 61.06930000000011,
+    "action": "[20,\"carry\",null,null,-231743,null,null,30,\"draw-marker\",[-261186,-750512]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 77.53620000000046,
+    "action": "[20,\"shot\",\"A\",16,-176625,null,null,null,null,[-98304,-1867776]]",
+    "family": "shot",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 93.96659999999974,
+    "action": "[20,\"loftPass\",\"C\",10,-138745,19,null,null,null,[260352,-1231129]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 7,
+    "interval": {
+     "lower": 0,
+     "upper": 0.08796653603482481
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 3
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3051,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 3999,
+   "lab": {
+    "ms": 12.11409999999978,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 68.3760999999995,
+    "action": "[20,\"shot\",\"A\",14,-171500,null,null,null,null,[7338,-1867776]]",
+    "family": "shot",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 61.589500000000044,
+    "action": "[20,\"shot\",\"A\",18,-176605,null,null,null,null,[-98304,-1867776]]",
+    "family": "shot",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 95.47599999999966,
+    "action": "[20,\"loftPass\",\"C\",10,-138948,19,null,null,null,[257142,-1235901]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 13,
+    "interval": {
+     "lower": 0,
+     "upper": 0.08866993995547616
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 6
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3052,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 4000,
+   "lab": {
+    "ms": 11.46140000000014,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 57.13670000000002,
+    "action": "[20,\"carry\",null,null,-234110,null,null,30,\"draw-marker\",[-260123,-750160]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 62.85810000000038,
+    "action": "[20,\"shot\",\"A\",16,-176584,null,null,null,null,[-98304,-1867776]]",
+    "family": "shot",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 94.1876000000002,
+    "action": "[20,\"loftPass\",\"C\",11,-42924,14,null,null,null,[304516,-265500]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 11,
+    "interval": {
+     "lower": 0.06672746973396528,
+     "upper": 0.06674158276669845
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 9
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3053,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 4001,
+   "lab": {
+    "ms": 8.082600000000639,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 55.637299999999414,
+    "action": "[20,\"carry\",null,null,-235437,null,null,30,\"draw-marker\",[-259880,-749682]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 66.72260000000006,
+    "action": "[20,\"loftPass\",\"C\",2,-147428,15,null,null,null,[-60610,-915422]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 93.32229999999981,
+    "action": "[20,\"loftPass\",\"C\",11,-42736,14,null,null,null,[304961,-265038]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 11,
+    "interval": {
+     "lower": 0.06721869263909463,
+     "upper": 0.06723768124004431
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3054,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 4002,
+   "lab": {
+    "ms": 8.554299999999785,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     -149.36159663174172
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 54.357199999999466,
+    "action": "[20,\"shot\",\"A\",13,-171312,null,null,null,null,[9068,-1867776]]",
+    "family": "shot",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 64.86789999999928,
+    "action": "[20,\"shot\",\"A\",18,-176544,null,null,null,null,[-98304,-1867776]]",
+    "family": "shot",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 92.76140000000032,
+    "action": "[20,\"loftPass\",\"C\",11,-41908,14,null,null,null,[297505,-256712]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 11,
+    "interval": {
+     "lower": 0.06706662674206414,
+     "upper": 0.06708646491304544
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 15
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3055,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 4003,
+   "lab": {
+    "ms": 8.230500000000575,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 45.58880000000045,
+    "action": "[20,\"carry\",null,null,-236523,null,null,30,\"draw-marker\",[-259138,-751266]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 56.467500000000655,
+    "action": "[20,\"shot\",\"A\",15,-176523,null,null,null,null,[-98304,-1867776]]",
+    "family": "shot",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 88.05349999999999,
+    "action": "[20,\"loftPass\",\"C\",2,-147445,15,null,null,null,[-62599,-924011]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 5,
+    "interval": {
+     "lower": -0.016932538394721256,
+     "upper": 0.09880402011679201
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 19
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7206,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "tick": 8099,
+   "lab": {
+    "ms": 5.536699999999655,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 63.4992000000002,
+    "action": "[16,\"carry\",null,null,11787,null,null,30,\"draw-marker\",[-640831,289939]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 57.78390000000036,
+    "action": "[16,\"loftPass\",\"C\",10,-57055,14,null,null,null,[-171881,430116]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 86.21100000000024,
+    "action": "[16,\"loftPass\",\"C\",8,-98657,18,null,null,null,[-122635,35864]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.02490199825295585,
+     "upper": 0.03570688485922447
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7207,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "tick": 8100,
+   "lab": {
+    "ms": 5.319800000000214,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 56.7496000000001,
+    "action": "[16,\"carry\",null,null,12380,null,null,30,\"draw-marker\",[-642453,287566]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 60.67039999999997,
+    "action": "[16,\"loftPass\",\"C\",7,25296,13,null,null,null,[-832649,487089]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 87.11530000000039,
+    "action": "[16,\"loftPass\",\"C\",3,144578,20,null,null,null,[-770865,-47755]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 10,
+    "interval": {
+     "lower": -0.005859274193849009,
+     "upper": 0.03310844101436352
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7208,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "tick": 8101,
+   "lab": {
+    "ms": 4.982600000000275,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 59.6871000000001,
+    "action": "[16,\"carry\",null,null,12898,null,null,30,\"draw-marker\",[-643973,285247]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 64.30500000000029,
+    "action": "[16,\"loftPass\",\"C\",22,-70324,15,null,null,null,[672773,559046]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 84.1922999999997,
+    "action": "[16,\"loftPass\",\"C\",11,-109129,18,null,null,null,[-47272,-110068]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 11,
+    "interval": {
+     "lower": 0,
+     "upper": 0.038238838807518355
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7209,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "tick": 8102,
+   "lab": {
+    "ms": 5.149999999999636,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 49.84679999999935,
+    "action": "[16,\"carry\",null,null,-163117,null,null,30,null,[-584740,58868]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 50.173399999999674,
+    "action": "[16,\"loftPass\",\"C\",9,-47953,14,null,null,null,[-195342,435979]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 74.70120000000134,
+    "action": "[16,\"loftPass\",\"C\",7,-96863,18,null,null,null,[-113806,25695]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.034466293099939364,
+     "upper": 0.03606506941123736
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7210,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "tick": 8103,
+   "lab": {
+    "ms": 4.502200000000812,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 52.418799999999464,
+    "action": "[16,\"carry\",null,null,-163093,null,null,30,null,[-584984,56775]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 50.013199999999415,
+    "action": "[16,\"loftPass\",\"C\",9,-47793,14,null,null,null,[-189660,434175]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 69.24139999999898,
+    "action": "[16,\"loftPass\",\"C\",3,131139,20,null,null,null,[-764201,-59388]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": 0,
+     "upper": 0.03477976467905714
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7211,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "tick": 8104,
+   "lab": {
+    "ms": 4.63130000000092,
+    "action": [
+     "Dẫn bóng",
+     null,
+     null,
+     null,
+     210
+    ],
+    "family": "Dẫn bóng"
+   },
+   "forward": {
+    "ms": 51.25630000000092,
+    "action": "[16,\"carry\",null,null,-163072,null,null,30,null,[-585123,54679]]",
+    "family": "carry",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 52.162899999999354,
+    "action": "[16,\"loftPass\",\"C\",9,-47881,14,null,null,null,[-184733,432540]]",
+    "family": "loftPass",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 70.7443000000003,
+    "action": "[16,\"loftPass\",\"C\",9,-106301,18,null,null,null,[-79028,-74202]]",
+    "family": "loftPass",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": 0,
+     "upper": 0.03803938995787393
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": true,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2566,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "tick": 2556,
+   "lab": {
+    "ms": 2.219999999999345,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -80.71570529801897
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 94.10739999999896,
+    "action": "[8,\"press\",null,null,-77242,null,30,30,\"close\",[-277276,798505]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 56.11670000000049,
+    "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 102.5580000000009,
+    "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 12,
+    "interval": {
+     "lower": -0.034899288739064546,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 3
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2567,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "tick": 2557,
+   "lab": {
+    "ms": 2.208099999999831,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -81.16428601200495
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 115.46659999999974,
+    "action": "[8,\"press\",null,null,-77773,null,30,30,\"close\",[-277753,796335]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 67.63600000000042,
+    "action": "[8,\"cover\",null,null,97387,null,30,30,\"cover-with-helper\",[-1000784,667218]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 88.23809999999867,
+    "action": "[8,\"cover\",null,null,97387,null,30,30,\"cover-with-helper\",[-1000784,667218]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 11,
+    "interval": {
+     "lower": -0.029658077370679246,
+     "upper": 0.004771084075698121
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 5
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2568,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "tick": 2558,
+   "lab": {
+    "ms": 1.1702000000004773,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -81.56505869880723
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 84.55749999999898,
+    "action": "[8,\"cover\",null,null,-94912,null,30,30,\"goal-side\",[-265747,674638]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 52.42360000000008,
+    "action": "[8,\"cover\",null,null,98087,null,30,30,\"cover-with-helper\",[-1001421,665183]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 84.83120000000054,
+    "action": "[8,\"cover\",null,null,98087,null,30,30,\"cover-with-helper\",[-1001421,665183]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 12,
+    "interval": {
+     "lower": -0.029680653180032567,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2569,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "tick": 2559,
+   "lab": {
+    "ms": 1.4887999999991735,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -80.55603114100923
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 23.611300000000483,
+    "action": "[8,\"press\",null,null,-76997,null,30,30,\"close\",[-271498,807201]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 23.98739999999998,
+    "action": "[8,\"cover\",null,null,134732,null,30,30,\"cover-with-helper\",[-1203970,194682]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 73.81800000000112,
+    "action": "[8,\"cover\",null,null,134732,null,30,30,\"cover-with-helper\",[-1203970,194682]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.030081807587543172,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2570,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "tick": 2560,
+   "lab": {
+    "ms": 1.236399999999776,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -80.8477316579818
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 24.123499999999694,
+    "action": "[8,\"press\",null,null,-77381,null,30,30,\"close\",[-272946,805690]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 25.4403999999995,
+    "action": "[8,\"cover\",null,null,96591,null,30,30,\"cover-with-helper\",[-1067759,669797]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 81.85390000000007,
+    "action": "[8,\"cover\",null,null,96591,null,30,30,\"cover-with-helper\",[-1067759,669797]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.030135319537416144,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2571,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "tick": 2561,
+   "lab": {
+    "ms": 1.2255999999997584,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -81.09364851359523
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 23.285900000000765,
+    "action": "[8,\"press\",null,null,-77772,null,30,30,\"close\",[-274344,804069]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 25.5632999999998,
+    "action": "[8,\"cover\",null,null,135745,null,30,30,\"cover-with-helper\",[-1190825,190247]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 86.96959999999854,
+    "action": "[8,\"cover\",null,null,135745,null,30,30,\"cover-with-helper\",[-1190825,190247]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.03018892667866918,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "m1.raw",
+    "i": 4335,
+    "tick": 15288,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 14
+   },
+   "tick": 15288,
+   "lab": {
+    "ms": 1.7818999999999505,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -32.62849176779473
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 81.74569999999949,
+    "action": "[14,\"press\",null,null,-41338,null,30,30,\"close\",[428292,499470]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 49.178099999999176,
+    "action": "[14,\"cover\",null,null,-15699,null,30,30,\"cover-with-helper\",[368844,1006376]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 87.79980000000069,
+    "action": "[14,\"cover\",null,null,-15699,null,30,30,\"mark-run\",[368844,1006376]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.03755969715882833,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "m1.raw",
+    "i": 4336,
+    "tick": 15288,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 14
+   },
+   "tick": 15289,
+   "lab": {
+    "ms": 1.5850000000009459,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -32.42416566036162
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 83.03820000000087,
+    "action": "[14,\"press\",null,null,-41051,null,30,30,\"close\",[428489,503484]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.9357,
+    "action": "[14,\"cover\",null,null,-15881,null,30,30,\"cover-with-helper\",[372041,1007448]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 92.06990000000042,
+    "action": "[14,\"cover\",null,null,-15881,null,30,30,\"mark-run\",[372041,1007448]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.03762651138286583,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "m1.raw",
+    "i": 4337,
+    "tick": 15288,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 14
+   },
+   "tick": 15290,
+   "lab": {
+    "ms": 1.7239000000008673,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -32.15202524925914
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 78.46270000000004,
+    "action": "[14,\"press\",null,null,-40781,null,30,30,\"close\",[428699,507325]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.08129999999983,
+    "action": "[14,\"cover\",null,null,-15721,null,30,30,\"cover-with-helper\",[369357,1007013]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 84.48070000000007,
+    "action": "[14,\"cover\",null,null,-15721,null,30,30,\"mark-run\",[369357,1007013]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.03772498877740262,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "m1.raw",
+    "i": 4338,
+    "tick": 15288,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 14
+   },
+   "tick": 15291,
+   "lab": {
+    "ms": 1.3778999999994994,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -31.94478895046564
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 77.53930000000037,
+    "action": "[14,\"press\",null,null,-40532,null,30,30,\"close\",[428934,510997]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 47.843800000000556,
+    "action": "[14,\"cover\",null,null,-15857,null,30,30,\"cover-with-helper\",[372134,1009272]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 85.94390000000021,
+    "action": "[14,\"cover\",null,null,-15857,null,30,30,\"mark-run\",[372134,1009272]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.037792097035526405,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "m1.raw",
+    "i": 4339,
+    "tick": 15288,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 14
+   },
+   "tick": 15292,
+   "lab": {
+    "ms": 1.5307000000011612,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -31.77365681175961
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 87.57519999999931,
+    "action": "[14,\"press\",null,null,-40292,null,30,30,\"close\",[429183,514665]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 57.21320000000014,
+    "action": "[14,\"cover\",null,null,12486,null,30,30,\"cover-with-helper\",[-70844,1080478]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 85.33269999999902,
+    "action": "[14,\"cover\",null,null,12486,null,30,30,\"mark-run\",[-70844,1080478]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.037859324671241916,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "m1.raw",
+    "i": 4340,
+    "tick": 15288,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 14
+   },
+   "tick": 15293,
+   "lab": {
+    "ms": 1.1449000000011438,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -31.771953773403318
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 76.01389999999992,
+    "action": "[14,\"press\",null,null,-40060,null,30,30,\"close\",[429247,518336]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 46.29370000000017,
+    "action": "[14,\"cover\",null,null,12533,null,30,30,\"cover-with-helper\",[-71429,1081479]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 83.39170000000013,
+    "action": "[14,\"cover\",null,null,12533,null,30,30,\"mark-run\",[-71429,1081479]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 8,
+    "interval": {
+     "lower": -0.03792667189690767,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 4143,
+    "tick": 29562,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 10
+   },
+   "tick": 29562,
+   "lab": {
+    "ms": 1.6078999999990629,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -42.95497808936265
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 21.194299999999203,
+    "action": "[10,\"cover\",null,null,-81854,null,30,30,\"mark-run\",[216876,208879]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 19.751000000000204,
+    "action": "[10,\"cover\",null,null,-80139,null,30,30,\"cover-with-helper\",[1221581,388600]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 101.95110000000022,
+    "action": "[10,\"press\",null,null,-46306,null,30,30,\"close\",[231040,356886]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.03740860783602881,
+     "upper": 0.026386619617548516
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 4144,
+    "tick": 29562,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 10
+   },
+   "tick": 29563,
+   "lab": {
+    "ms": 1.2221000000008644,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -43.8822056037843
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 21.330799999999726,
+    "action": "[10,\"press\",null,null,-47658,null,30,30,\"close\",[233094,353432]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 19.53859999999986,
+    "action": "[10,\"cover\",null,null,-80458,null,30,30,\"cover-with-helper\",[1239549,387843]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 72.6296999999995,
+    "action": "[10,\"press\",null,null,-47658,null,30,30,\"close\",[233094,353432]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.0367268299404096,
+     "upper": 0.022940221620648724
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 4145,
+    "tick": 29562,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 10
+   },
+   "tick": 29564,
+   "lab": {
+    "ms": 1.2056000000011409,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -44.828517165147524
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 22.98570000000109,
+    "action": "[10,\"press\",null,null,-49035,null,30,30,\"close\",[235216,350054]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 20.71600000000035,
+    "action": "[10,\"cover\",null,null,-70426,null,30,30,\"cover-with-helper\",[1037128,541350]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 68.40760000000046,
+    "action": "[10,\"press\",null,null,-49035,null,30,30,\"close\",[235216,350054]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.0370469033199714,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 4146,
+    "tick": 29562,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 10
+   },
+   "tick": 29565,
+   "lab": {
+    "ms": 1.2111999999997352,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -45.775786918845235
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 21.838299999999435,
+    "action": "[10,\"press\",null,null,-50403,null,30,30,\"close\",[237304,346824]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 20.14060000000063,
+    "action": "[10,\"cover\",null,null,-80711,null,30,30,\"cover-with-helper\",[1233229,387095]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 80.36659999999938,
+    "action": "[10,\"press\",null,null,-50403,null,30,30,\"close\",[237304,346824]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.037212887117157735,
+     "upper": 0.026436342747453087
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 4147,
+    "tick": 29562,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 10
+   },
+   "tick": 29566,
+   "lab": {
+    "ms": 1.3765000000003056,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -31.41343688969988
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 22.424199999999473,
+    "action": "[10,\"press\",null,null,-51734,null,30,30,\"close\",[239305,343828]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 21.562599999999293,
+    "action": "[10,\"cover\",null,null,-81010,null,30,30,\"cover-with-helper\",[1232675,383425]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 72.71360000000095,
+    "action": "[10,\"press\",null,null,-51734,null,30,30,\"close\",[239305,343828]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.03844484299841582,
+     "upper": 0.026479882240292324
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 4148,
+    "tick": 29562,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 10
+   },
+   "tick": 29567,
+   "lab": {
+    "ms": 0.9434000000001106,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -32.00113343765466
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 21.09360000000015,
+    "action": "[10,\"press\",null,null,-53033,null,30,30,\"close\",[241340,340925]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 23.489199999999983,
+    "action": "[10,\"cover\",null,null,-43526,null,30,30,\"cover-with-helper\",[941713,1134782]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 87.21309999999903,
+    "action": "[10,\"press\",null,null,-53033,null,30,30,\"close\",[241340,340925]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.03868118971773392,
+     "upper": 0.026404994025485604
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 122,
+    "tick": 361,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 361,
+   "lab": {
+    "ms": 1.1273000000001048,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     81.00550775719564
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 179.58160000000134,
+    "action": "[5,\"cover\",null,null,52214,null,30,30,\"goal-side\",[-958270,120175]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 229.51629999999932,
+    "action": "[5,\"cover\",null,null,52214,null,30,30,\"goal-side\",[-958270,120175]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 84.95639999999912,
+    "action": "[5,\"cover\",null,null,12167,null,30,30,\"cover-with-helper\",[-1000218,718240]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 1,
+    "open": 9,
+    "interval": {
+     "lower": -0.03313156402277302,
+     "upper": 0.03199116919655275
+    },
+    "rootInvariant": true,
+    "rootEntries": 1,
+    "cache": 1
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 123,
+    "tick": 361,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 362,
+   "lab": {
+    "ms": 1.0357000000003609,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     79.48640311882052
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 132.01419999999962,
+    "action": "[5,\"cover\",null,null,49935,null,30,30,\"goal-side\",[-957488,121678]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 184.97299999999996,
+    "action": "[5,\"cover\",null,null,49935,null,30,30,\"goal-side\",[-957488,121678]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 105.79210000000057,
+    "action": "[5,\"press\",null,null,97762,null,30,30,\"close\",[-1015257,16328]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 11,
+    "interval": {
+     "lower": -0.03315670318823845,
+     "upper": 0.026859367788632266
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 3
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 124,
+    "tick": 361,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 363,
+   "lab": {
+    "ms": 3.6145999999989726,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     74.92339353091911
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 125.76399999999921,
+    "action": "[5,\"cover\",null,null,77140,null,30,30,\"cut-lane\",[-984501,64528]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 71.0036,
+    "action": "[5,\"cover\",null,null,9831,null,30,30,\"mark-run\",[-990594,780128]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 87.86529999999948,
+    "action": "[5,\"cover\",null,null,9831,null,30,30,\"cover-with-helper\",[-990594,780128]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 10,
+    "interval": {
+     "lower": -0.0331975657663796,
+     "upper": 0.03214403511182269
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 5
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 125,
+    "tick": 361,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 364,
+   "lab": {
+    "ms": 1.0320000000010623,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     72.37352560464387
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 129.8096000000005,
+    "action": "[5,\"cover\",null,null,44603,null,30,30,\"goal-side\",[-955362,126149]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 188.22600000000057,
+    "action": "[5,\"cover\",null,null,44603,null,30,30,\"goal-side\",[-955362,126149]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 105.41649999999936,
+    "action": "[5,\"press\",null,null,95615,null,30,30,\"close\",[-1013146,20807]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 11,
+    "interval": {
+     "lower": -0.033231972100936785,
+     "upper": 0.02694091136677317
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 7
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 126,
+    "tick": 361,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 365,
+   "lab": {
+    "ms": 0.9957999999987805,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     69.67216999711461
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 79.00330000000031,
+    "action": "[5,\"cover\",null,null,42244,null,30,30,\"goal-side\",[-954494,127427]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 98.02910000000156,
+    "action": "[5,\"cover\",null,null,42244,null,30,30,\"goal-side\",[-954494,127427]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 80.30299999999988,
+    "action": "[5,\"cover\",null,null,85609,null,30,30,\"cover-with-helper\",[-1005390,44603]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 6,
+    "interval": {
+     "lower": -0.03325927205901381,
+     "upper": 0.01791102215265634
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 11
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 127,
+    "tick": 361,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 366,
+   "lab": {
+    "ms": 1.0918999999994412,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     66.78694292971608
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 135.39630000000034,
+    "action": "[5,\"cover\",null,null,74050,null,30,30,\"cut-lane\",[-985556,65091]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 204.01500000000124,
+    "action": "[5,\"cover\",null,null,74050,null,30,30,\"cut-lane\",[-985556,65091]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 109.82140000000072,
+    "action": "[5,\"cover\",null,null,84328,null,30,30,\"cover-with-helper\",[-1006120,46315]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 13,
+    "interval": {
+     "lower": -0.03331031680602194,
+     "upper": 0.02701256141802724
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 13
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 61,
+    "tick": 1898,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 1898,
+   "lab": {
+    "ms": 0.8519000000014785,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     24.612166683290223
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 21.10900000000038,
+    "action": "[20,\"press\",null,null,-6139,null,29,30,\"close\",[14292,-87529]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 26.976400000001377,
+    "action": "[20,\"press\",null,null,-6139,null,29,30,\"close\",[14292,-87529]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 14.240200000000186,
+    "action": "[20,\"cover\",null,null,-9987,null,30,30,\"cover-with-helper\",[19882,-82535]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 0,
+    "interval": {
+     "lower": -0.04032625631906733,
+     "upper": 0.01557323283608144
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 2
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 62,
+    "tick": 1898,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 1899,
+   "lab": {
+    "ms": 0.8523000000004686,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -4.8308516275639946
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 19.92779999999948,
+    "action": "[20,\"press\",null,null,-6216,null,28,30,\"close\",[14305,-87440]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 26.074000000000524,
+    "action": "[20,\"press\",null,null,-6216,null,28,30,\"close\",[14305,-87440]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 15.050100000000384,
+    "action": "[20,\"cover\",null,null,-10476,null,30,30,\"cover-with-helper\",[19957,-84826]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 0,
+    "interval": {
+     "lower": -0.040343968173741404,
+     "upper": 0.01379143531754542
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 4
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 63,
+    "tick": 1898,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 1900,
+   "lab": {
+    "ms": 0.924300000000585,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -4.802591291464024
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 19.946999999998297,
+    "action": "[20,\"press\",null,null,-6002,null,28,30,\"close\",[13882,-87986]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 30.841099999999642,
+    "action": "[20,\"press\",null,null,-6002,null,28,30,\"close\",[13882,-87986]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 18.407100000000355,
+    "action": "[20,\"cover\",null,null,-10712,null,30,30,\"cover-with-helper\",[19613,-87286]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 0,
+    "interval": {
+     "lower": -0.04045136966243696,
+     "upper": 0.013143245719434928
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 7
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 64,
+    "tick": 1898,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 1901,
+   "lab": {
+    "ms": 1.4206000000012864,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -4.585226151032291
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 18.84530000000086,
+    "action": "[20,\"cover\",null,null,-9434,null,30,30,\"cut-lane\",[19053,-80506]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 25.84479999999894,
+    "action": "[20,\"press\",null,null,-5765,null,28,30,\"close\",[13457,-88623]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 14.770399999999427,
+    "action": "[20,\"cover\",null,null,-16279,null,30,30,\"cover-with-helper\",[27119,-84459]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 0,
+    "interval": {
+     "lower": -0.04039212123312425,
+     "upper": 0.012949322046055032
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 9
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 65,
+    "tick": 1898,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 1902,
+   "lab": {
+    "ms": 0.8765999999995984,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -4.46575734201841
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 20.14599999999882,
+    "action": "[20,\"press\",null,null,-5837,null,27,30,\"close\",[13456,-88624]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 29.85240000000158,
+    "action": "[20,\"press\",null,null,-5837,null,27,30,\"close\",[13456,-88624]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 17.791699999999764,
+    "action": "[20,\"cover\",null,null,-11146,null,30,30,\"cover-with-helper\",[18828,-92271]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 0,
+    "interval": {
+     "lower": -0.040593622283075496,
+     "upper": 0.010262202215183768
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 66,
+    "tick": 1898,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 20
+   },
+   "tick": 1903,
+   "lab": {
+    "ms": 0.9386999999987893,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -4.051748288784508
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 25.144000000000233,
+    "action": "[20,\"press\",null,null,-6145,null,27,30,\"close\",[13827,-87836]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 35.64369999999872,
+    "action": "[20,\"press\",null,null,-6145,null,27,30,\"close\",[13827,-87836]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 21.053499999999985,
+    "action": "[20,\"cover\",null,null,-11342,null,30,30,\"cover-with-helper\",[18460,-94457]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 0,
+    "interval": {
+     "lower": -0.0406241056952329,
+     "upper": 0.010647978281963417
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 15
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 6446,
+    "tick": 16843,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 17
+   },
+   "tick": 16843,
+   "lab": {
+    "ms": 1.2842000000000553,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     176.02007015242398
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 132.18349999999919,
+    "action": "[17,\"cover\",null,null,169203,null,23,30,\"goal-side\",[202144,-1114091]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 202.91170000000056,
+    "action": "[17,\"cover\",null,null,169203,null,23,30,\"goal-side\",[202144,-1114091]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 83.07430000000022,
+    "action": "[17,\"cover\",null,null,-110636,null,30,30,\"cover-with-helper\",[1071141,-1218041]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 9,
+    "interval": {
+     "lower": -0.09196715617555955,
+     "upper": 0.027062963746597203
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 2
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 6447,
+    "tick": 16843,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 17
+   },
+   "tick": 16844,
+   "lab": {
+    "ms": 1.1561000000001513,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     176.1375878258802
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 115.03500000000167,
+    "action": "[17,\"press\",null,null,173141,null,22,30,\"close\",[226481,-1025217]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 71.20880000000034,
+    "action": "[17,\"cover\",null,null,138575,null,30,30,\"cover-with-helper\",[-373563,-1605208]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 110.78609999999935,
+    "action": "[17,\"press\",null,null,173141,null,22,30,\"close\",[226481,-1025217]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 12,
+    "interval": {
+     "lower": -0.09246817340356685,
+     "upper": 0.016167597468579507
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 5
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 6448,
+    "tick": 16843,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 17
+   },
+   "tick": 16845,
+   "lab": {
+    "ms": 1.136899999999514,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     176.22303054412322
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 116.70970000000125,
+    "action": "[17,\"cover\",null,null,86404,null,30,30,\"mark-run\",[-1106067,-828558]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 71.91660000000047,
+    "action": "[17,\"cover\",null,null,138600,null,30,30,\"cover-with-helper\",[-376317,-1611085]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 84.77609999999913,
+    "action": "[17,\"press\",null,null,173534,null,22,30,\"close\",[225718,-1030589]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 9,
+    "interval": {
+     "lower": -0.09333098716596525,
+     "upper": 0.01619387783803906
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 7
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 6449,
+    "tick": 16843,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 17
+   },
+   "tick": 16846,
+   "lab": {
+    "ms": 1.3315000000002328,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     176.25615277688442
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 118.64159999999902,
+    "action": "[17,\"press\",null,null,173896,null,22,30,\"close\",[225021,-1035817]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 70.42100000000028,
+    "action": "[17,\"cover\",null,null,-109116,null,30,30,\"cover-with-helper\",[1072583,-1206185]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 111.29479999999967,
+    "action": "[17,\"press\",null,null,173896,null,22,30,\"close\",[225021,-1035817]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 12,
+    "interval": {
+     "lower": -0.09413276414642813,
+     "upper": 0.015952235395029837
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 10
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 6450,
+    "tick": 16843,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 17
+   },
+   "tick": 16847,
+   "lab": {
+    "ms": 1.1221999999997934,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     176.23926566689886
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 111.76670000000013,
+    "action": "[17,\"press\",null,null,174292,null,22,30,\"close\",[224698,-1039135]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 69.35909999999967,
+    "action": "[17,\"cover\",null,null,-109030,null,30,30,\"cover-with-helper\",[1072081,-1208806]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 106.9331000000002,
+    "action": "[17,\"press\",null,null,174292,null,22,30,\"close\",[224698,-1039135]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 12,
+    "interval": {
+     "lower": -0.09460096293854346,
+     "upper": 0.015943966018070577
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 13
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 6451,
+    "tick": 16843,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 17
+   },
+   "tick": 16848,
+   "lab": {
+    "ms": 1.1740000000008877,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     176.17497904993036
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 147.78319999999985,
+    "action": "[17,\"cover\",null,null,85879,null,30,30,\"mark-run\",[-1105682,-827818]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 86.28180000000066,
+    "action": "[17,\"cover\",null,null,-125763,null,30,30,\"cover-with-helper\",[776524,-1314141]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 91.16630000000077,
+    "action": "[17,\"press\",null,null,174950,null,21,30,\"close\",[225303,-1039111]]",
+    "family": "press",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 11,
+    "interval": {
+     "lower": -0.09508360510448614,
+     "upper": 0.015855242864403925
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 15
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 1525,
+    "tick": 6130,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 6130,
+   "lab": {
+    "ms": 1.2605000000003201,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -140.09715955079514
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 117.7055999999975,
+    "action": "[5,\"press\",null,null,-145787,null,30,30,\"close\",[382614,-1674834]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 67.45200000000114,
+    "action": "[5,\"cover\",null,null,-109635,null,30,30,\"cover-with-helper\",[788714,-1574689]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 90.82660000000033,
+    "action": "[5,\"cover\",null,null,-109635,null,30,30,\"cover-with-helper\",[788714,-1574689]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 9,
+    "interval": {
+     "lower": -0.020694336744757586,
+     "upper": 0.10216835663778685
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 2
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 1526,
+    "tick": 6130,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 6131,
+   "lab": {
+    "ms": 0.9053999999996449,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     -140.01051614529658
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 113.88950000000114,
+    "action": "[5,\"press\",null,null,-145589,null,30,30,\"close\",[384806,-1674888]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 65.83619999999792,
+    "action": "[5,\"cover\",null,null,-113909,null,30,30,\"cover-with-helper\",[716634,-1599103]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 82.37090000000171,
+    "action": "[5,\"cover\",null,null,-113909,null,30,30,\"cover-with-helper\",[716634,-1599103]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 9,
+    "interval": {
+     "lower": -0.02044745860023395,
+     "upper": 0.10278193599141137
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 4
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 1527,
+    "tick": 6130,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 6132,
+   "lab": {
+    "ms": 0.9519000000000233,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -139.92275951692463
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 106.3221999999987,
+    "action": "[5,\"press\",null,null,-145491,null,30,30,\"close\",[386074,-1674813]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 62.22109999999884,
+    "action": "[5,\"cover\",null,null,-113668,null,30,30,\"cover-with-helper\",[715827,-1598183]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 107.61419999999998,
+    "action": "[5,\"cover\",null,null,-113668,null,30,30,\"cover-with-helper\",[715827,-1598183]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 9,
+    "interval": {
+     "lower": -0.03290569462305277,
+     "upper": 0.10334077165113417
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 7
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 1528,
+    "tick": 6130,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 6133,
+   "lab": {
+    "ms": 1.2137000000002445,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -139.98093216420688
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 68.82819999999992,
+    "action": "[5,\"press\",null,null,-145386,null,30,30,\"close\",[387431,-1674704]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 44.40680000000066,
+    "action": "[5,\"cover\",null,null,-113640,null,30,30,\"cover-with-helper\",[717796,-1600863]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 78.0583000000006,
+    "action": "[5,\"cover\",null,null,-113640,null,30,30,\"cover-with-helper\",[717796,-1600863]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 5,
+    "interval": {
+     "lower": -0.02111224798584532,
+     "upper": 0.10384511238668029
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 11
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 1529,
+    "tick": 6130,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 6134,
+   "lab": {
+    "ms": 1.2251000000032946,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -139.91054669428325
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 104.99560000000201,
+    "action": "[5,\"press\",null,null,-145274,null,30,30,\"close\",[388800,-1674555]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 61.042200000003504,
+    "action": "[5,\"cover\",null,null,-113636,null,30,30,\"cover-with-helper\",[719869,-1603865]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 109.54099999999744,
+    "action": "[5,\"cover\",null,null,-113636,null,30,30,\"cover-with-helper\",[719869,-1603865]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 9,
+    "interval": {
+     "lower": -0.021411876488132017,
+     "upper": 0.10428115111979704
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 14
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 1530,
+    "tick": 6130,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 5
+   },
+   "tick": 6135,
+   "lab": {
+    "ms": 1.144400000001042,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     -139.74549897763603
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 87.30719999999928,
+    "action": "[5,\"press\",null,null,-145188,null,30,30,\"close\",[389877,-1674356]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 163.58859999999913,
+    "action": "[5,\"cover\",null,null,-133053,null,30,30,\"goal-side\",[376732,-1554928]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 90.33890000000247,
+    "action": "[5,\"cover\",null,null,-113629,null,30,30,\"mark-run\",[721516,-1606679]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 8,
+    "interval": {
+     "lower": -0.021669900733048156,
+     "upper": 0.1047087345551273
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 17
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 0,
+    "tick": 940,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 17
+   },
+   "tick": 940,
+   "lab": {
+    "ms": 0.8911999999982072,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     23.79554509680179
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 51.34549999999945,
+    "action": "[17,\"press\",null,null,52600,null,30,30,\"close\",[-426702,98720]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 73.90730000000258,
+    "action": "[17,\"press\",null,null,52600,null,30,30,\"close\",[-426702,98720]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 69.96500000000015,
+    "action": "[17,\"cover\",null,null,56357,null,30,30,\"mark-run\",[-964103,448691]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.04246434226354837,
+     "upper": 0.00642242036726161
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 4
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 1,
+    "tick": 940,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 17
+   },
+   "tick": 941,
+   "lab": {
+    "ms": 0.8624999999992724,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     23.337240650533396
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 57.14940000000206,
+    "action": "[17,\"press\",null,null,53009,null,30,30,\"close\",[-426622,97789]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 79.30500000000029,
+    "action": "[17,\"press\",null,null,53009,null,30,30,\"close\",[-426622,97789]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 70.43089999999938,
+    "action": "[17,\"cover\",null,null,57048,null,30,30,\"cover-with-helper\",[-979197,447857]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.042480078960073483,
+     "upper": 0.006500450324187132
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 8
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 2,
+    "tick": 940,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 17
+   },
+   "tick": 942,
+   "lab": {
+    "ms": 0.8325999999979103,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     22.917304292550703
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 51.881499999999505,
+    "action": "[17,\"press\",null,null,53447,null,30,30,\"close\",[-426509,96784]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 75.37850000000253,
+    "action": "[17,\"press\",null,null,53447,null,30,30,\"close\",[-426509,96784]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 75.07370000000083,
+    "action": "[17,\"cover\",null,null,57901,null,30,30,\"mark-run\",[-974608,431794]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.04249620118978932,
+     "upper": 0.006431388765384682
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 12
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3,
+    "tick": 940,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 17
+   },
+   "tick": 943,
+   "lab": {
+    "ms": 0.8096999999979744,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     53.479980392195344
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 51.487199999999575,
+    "action": "[17,\"press\",null,null,53874,null,30,30,\"close\",[-426368,95795]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 75.36549999999988,
+    "action": "[17,\"press\",null,null,53874,null,30,30,\"close\",[-426368,95795]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 75.97509999999966,
+    "action": "[17,\"cover\",null,null,56477,null,30,30,\"cover-with-helper\",[-957582,442504]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.042512209793709996,
+     "upper": 0.035567579272401374
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 16
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 4,
+    "tick": 940,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 17
+   },
+   "tick": 944,
+   "lab": {
+    "ms": 0.8626000000003842,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     53.21574740618367
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 50.41500000000087,
+    "action": "[17,\"press\",null,null,54309,null,30,30,\"close\",[-426198,94781]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 76.3647000000019,
+    "action": "[17,\"press\",null,null,54309,null,30,30,\"close\",[-426198,94781]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 62.40629999999874,
+    "action": "[17,\"cover\",null,null,60145,null,30,30,\"cover-with-helper\",[-1000917,413565]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.042524316431048266,
+     "upper": 0.0064989795522529484
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 20
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 5,
+    "tick": 940,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 17
+   },
+   "tick": 945,
+   "lab": {
+    "ms": 0.8447999999989406,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     52.77268150538824
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 51.320700000000215,
+    "action": "[17,\"press\",null,null,54796,null,30,30,\"close\",[-425986,93647]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 75.99530000000232,
+    "action": "[17,\"cover\",null,null,47431,null,30,30,\"cut-lane\",[-388045,75125]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 62.64570000000094,
+    "action": "[17,\"cover\",null,null,60478,null,30,30,\"cover-with-helper\",[-1009893,413627]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 4,
+    "interval": {
+     "lower": -0.04255034776716225,
+     "upper": 0.006500966064913194
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 24
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6102,
+    "tick": 6991,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 21
+   },
+   "tick": 6991,
+   "lab": {
+    "ms": 0.8744999999980791,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     174.33536983538525
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 116.97969999999987,
+    "action": "[21,\"press\",null,null,-176660,null,30,30,\"close\",[421240,-568907]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 171.85339999999997,
+    "action": "[21,\"press\",null,null,-176660,null,30,30,\"close\",[421240,-568907]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 90.67580000000089,
+    "action": "[21,\"cover\",null,null,-96567,null,30,30,\"cover-with-helper\",[1041220,-129516]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 13,
+    "interval": {
+     "lower": -0.0334475408216163,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 2
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6103,
+    "tick": 6991,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 21
+   },
+   "tick": 6992,
+   "lab": {
+    "ms": 1.0506999999997788,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     174.2515614971285
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 114.28300000000309,
+    "action": "[21,\"press\",null,null,-176757,null,30,30,\"close\",[421020,-567628]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 164.92399999999907,
+    "action": "[21,\"cover\",null,null,157760,null,30,30,\"cut-lane\",[324718,-221741]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 105.23589999999967,
+    "action": "[21,\"cover\",null,null,-97058,null,30,30,\"cover-with-helper\",[1036478,-136773]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 16,
+    "interval": {
+     "lower": -0.038222716681731154,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 5
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6104,
+    "tick": 6991,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 21
+   },
+   "tick": 6993,
+   "lab": {
+    "ms": 0.8866000000016356,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     174.17685099256394
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 117.56619999999748,
+    "action": "[21,\"press\",null,null,-176845,null,30,30,\"close\",[420865,-566735]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 175.35749999999825,
+    "action": "[21,\"press\",null,null,-176845,null,30,30,\"close\",[420865,-566735]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 84.01380000000063,
+    "action": "[21,\"cover\",null,null,-97808,null,30,30,\"cover-with-helper\",[1042080,-148365]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 13,
+    "interval": {
+     "lower": -0.03294891317456562,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 7
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6105,
+    "tick": 6991,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 21
+   },
+   "tick": 6994,
+   "lab": {
+    "ms": 0.9546999999984109,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     174.10525822995044
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 133.03419999999824,
+    "action": "[21,\"press\",null,null,-176924,null,30,30,\"close\",[420775,-566199]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 194.23559999999998,
+    "action": "[21,\"press\",null,null,-176924,null,30,30,\"close\",[420775,-566199]]",
+    "family": "press",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 87.73990000000049,
+    "action": "[21,\"cover\",null,null,-38840,null,30,30,\"cover-with-helper\",[856387,512920]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 13,
+    "interval": {
+     "lower": -0.032964391650893,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 9
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6106,
+    "tick": 6991,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 21
+   },
+   "tick": 6995,
+   "lab": {
+    "ms": 1.2145999999993364,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     174.05056084096685
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 122.16200000000026,
+    "action": "[21,\"press\",null,null,-177008,null,30,30,\"close\",[420552,-564901]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 201.08729999999923,
+    "action": "[21,\"cover\",null,null,169985,null,30,30,\"cut-lane\",[360714,-254900]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 88.92580000000089,
+    "action": "[21,\"cover\",null,null,-99214,null,30,30,\"cover-with-helper\",[1024462,-166430]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 13,
+    "interval": {
+     "lower": -0.030757546339023632,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 11
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6107,
+    "tick": 6991,
+    "role": "opponent",
+    "sign": -1,
+    "selected": 21
+   },
+   "tick": 6996,
+   "lab": {
+    "ms": 0.8937999999980093,
+    "action": [
+     "Chặn cửa",
+     null,
+     null,
+     null,
+     174.0078205958879
+    ],
+    "family": "Chặn cửa"
+   },
+   "forward": {
+    "ms": 128.09979999999996,
+    "action": "[21,\"press\",null,null,-177094,null,30,30,\"close\",[420248,-563137]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 196.97590000000127,
+    "action": "[21,\"cover\",null,null,156097,null,30,30,\"cut-lane\",[281252,-323496]]",
+    "family": "cover",
+    "tier": "deep"
+   },
+   "incremental": {
+    "ms": 97.23630000000048,
+    "action": "[21,\"cover\",null,null,-100009,null,30,30,\"cover-with-helper\",[1027321,-178322]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 2,
+    "open": 13,
+    "interval": {
+     "lower": -0.030588597437416317,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 2,
+    "cache": 13
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 4579,
+    "tick": 13525,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 14
+   },
+   "tick": 13525,
+   "lab": {
+    "ms": 1.2039000000004307,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     85.3231729098352
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 105.76539999999659,
+    "action": "[14,\"cover\",null,null,50168,null,30,30,\"mark-run\",[-717488,-565111]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 67.87039999999979,
+    "action": "[14,\"cover\",null,null,127129,null,30,30,\"cover-with-helper\",[-1124212,-1192246]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 118.77709999999934,
+    "action": "[14,\"cover\",null,null,127129,null,30,30,\"cover-with-helper\",[-1124212,-1192246]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 15,
+    "interval": {
+     "lower": -0.04642158301413517,
+     "upper": 0.028180277543959697
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 3
+   },
+   "stability": null
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 4580,
+    "tick": 13525,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 14
+   },
+   "tick": 13526,
+   "lab": {
+    "ms": 1.198899999999412,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     87.41816840076102
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 99.93669999999838,
+    "action": "[14,\"cover\",null,null,50146,null,30,30,\"mark-run\",[-718815,-566869]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 62.81510000000344,
+    "action": "[14,\"cover\",null,null,126023,null,30,30,\"cover-with-helper\",[-1146339,-1186329]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 112.60540000000037,
+    "action": "[14,\"cover\",null,null,126023,null,30,30,\"cover-with-helper\",[-1146339,-1186329]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 15,
+    "interval": {
+     "lower": -0.04652959739828807,
+     "upper": 0.02816487281214631
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 6
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 4581,
+    "tick": 13525,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 14
+   },
+   "tick": 13527,
+   "lab": {
+    "ms": 1.2843999999968219,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     88.50514364301023
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 103.7487000000001,
+    "action": "[14,\"cover\",null,null,50139,null,30,30,\"mark-run\",[-720193,-568610]]",
+    "family": "cover",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 59.72479999999996,
+    "action": "[14,\"cover\",null,null,125771,null,30,30,\"cover-with-helper\",[-1155830,-1185102]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 109.94340000000011,
+    "action": "[14,\"cover\",null,null,125771,null,30,30,\"cover-with-helper\",[-1155830,-1185102]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 3,
+    "open": 15,
+    "interval": {
+     "lower": -0.046639201802264475,
+     "upper": 0.02817065255581186
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 9
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 4582,
+    "tick": 13525,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 14
+   },
+   "tick": 13528,
+   "lab": {
+    "ms": 0.9969999999993888,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     88.5773405704735
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 22.119800000000396,
+    "action": "[14,\"press\",null,null,84271,null,30,30,\"close\",[-811647,-702215]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 20.47439999999915,
+    "action": "[14,\"cover\",null,null,127160,null,30,30,\"cover-with-helper\",[-1141339,-1193808]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 62.258999999998196,
+    "action": "[14,\"cover\",null,null,127160,null,30,30,\"cover-with-helper\",[-1141339,-1193808]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.04670423631889169,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 13
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 4583,
+    "tick": 13525,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 14
+   },
+   "tick": 13529,
+   "lab": {
+    "ms": 0.9422000000013213,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     89.34714515141054
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 21.933199999999488,
+    "action": "[14,\"press\",null,null,84945,null,30,30,\"close\",[-810236,-705571]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 28.61109999999826,
+    "action": "[14,\"cover\",null,null,128411,null,30,30,\"cover-with-helper\",[-1131302,-1203232]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 63.44599999999991,
+    "action": "[14,\"cover\",null,null,128411,null,30,30,\"cover-with-helper\",[-1131302,-1203232]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.046799294527679565,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 17
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 4584,
+    "tick": 13525,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 14
+   },
+   "tick": 13530,
+   "lab": {
+    "ms": 1.265400000000227,
+    "action": [
+     "Bọc lót",
+     null,
+     null,
+     null,
+     90.00376869168167
+    ],
+    "family": "Bọc lót"
+   },
+   "forward": {
+    "ms": 23.682800000002317,
+    "action": "[14,\"press\",null,null,85614,null,30,30,\"close\",[-808790,-708873]]",
+    "family": "press",
+    "stage": "planned"
+   },
+   "hierarchical": {
+    "ms": 20.846300000001065,
+    "action": "[14,\"cover\",null,null,129292,null,30,30,\"cover-with-helper\",[-1124988,-1209177]]",
+    "family": "cover",
+    "tier": "refined"
+   },
+   "incremental": {
+    "ms": 64.11799999999857,
+    "action": "[14,\"cover\",null,null,129292,null,30,30,\"cover-with-helper\",[-1124988,-1209177]]",
+    "family": "cover",
+    "tier": "incremental",
+    "reusedRoot": false,
+    "used": 4,
+    "open": 3,
+    "interval": {
+     "lower": -0.04690126530041417,
+     "upper": 0
+    },
+    "rootInvariant": true,
+    "rootEntries": 3,
+    "cache": 21
+   },
+   "stability": {
+    "labSame": false,
+    "forwardSame": false,
+    "hierarchicalSame": false,
+    "incrementalSame": false
+   }
+  }
+ ],
+ "aggregate": {
+  "records": 108,
+  "rootReused": 0,
+  "rootRebuilt": 108,
+  "rootInvariantFailures": 0,
+  "available": 108,
+  "incrementalLatency": {
+   "n": 108,
+   "mean": 79.50682685185186,
+   "p50": 85.7451000000001,
+   "p95": 109.82140000000072,
+   "p99": 112.60540000000037,
+   "max": 118.77709999999934,
+   "zero": 0
+  },
+  "labLatency": {
+   "n": 108,
+   "mean": 3.6253287037036563,
+   "p50": 1.3778999999994994,
+   "p95": 11.46140000000014,
+   "p99": 16.84179999999924,
+   "max": 31.520399999999995,
+   "zero": 0
+  },
+  "forwardLatency": {
+   "n": 108,
+   "mean": 62.90354074074067,
+   "p50": 52.342499999999745,
+   "p95": 132.01419999999962,
+   "p99": 147.78319999999985,
+   "max": 179.58160000000134,
+   "zero": 0
+  },
+  "hierarchicalLatency": {
+   "n": 108,
+   "mean": 64.54661666666682,
+   "p50": 52.162899999999354,
+   "p95": 194.23559999999998,
+   "p99": 204.01500000000124,
+   "max": 229.51629999999932,
+   "zero": 0
+  },
+  "meanExpansions": 3.3425925925925926,
+  "meanOpen": 8.148148148148149,
+  "actionFamilyCounts": {
+   "loftPass": 42,
+   "groundPass": 2,
+   "queued": 4,
+   "cover": 47,
+   "press": 13
+  }
+ },
+ "anytime": [
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2383,
+    "tick": 2374,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[10,\"loftPass\",\"C\",5,24081,7,null,null,null,[-158728,313016]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.04435810017813798,
+     "width": 0.04435810017813798,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 5
+    },
+    {
+     "budget": 2,
+     "action": "[10,\"loftPass\",\"C\",5,24081,7,null,null,null,[-158728,313016]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.04435810017813798,
+     "width": 0.04435810017813798,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 13
+    },
+    {
+     "budget": 4,
+     "action": "[10,\"groundPass\",\"B\",3,22945,7,null,null,null,[-153986,323453]]",
+     "family": "groundPass",
+     "lower": 0,
+     "upper": 0.04368674675384503,
+     "width": 0.04368674675384503,
+     "rootEntries": 3,
+     "totalExpansions": 7,
+     "open": 18
+    },
+    {
+     "budget": 8,
+     "action": "[10,\"loftPass\",\"C\",5,24081,7,null,null,null,[-158728,313016]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.04435810017813798,
+     "width": 0.04435810017813798,
+     "rootEntries": 3,
+     "totalExpansions": 15,
+     "open": 19
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 4917,
+    "tick": 5170,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
+     "family": "loftPass",
+     "lower": -0.04636297524381646,
+     "upper": 0.007157302455810314,
+     "width": 0.05352027769962678,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 1
+    },
+    {
+     "budget": 2,
+     "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
+     "family": "loftPass",
+     "lower": -0.04636297524381646,
+     "upper": 0.007157302455810314,
+     "width": 0.05352027769962678,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 1
+    },
+    {
+     "budget": 4,
+     "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
+     "family": "loftPass",
+     "lower": -0.04636297524381646,
+     "upper": 0.007157302455810314,
+     "width": 0.05352027769962678,
+     "rootEntries": 7,
+     "totalExpansions": 7,
+     "open": 1
+    },
+    {
+     "budget": 8,
+     "action": "[7,\"loftPass\",\"C\",11,-128240,10,null,null,null,[516869,-300819]]",
+     "family": "loftPass",
+     "lower": -0.04636297524381646,
+     "upper": 0.007157302455810314,
+     "width": 0.05352027769962678,
+     "rootEntries": 8,
+     "totalExpansions": 8,
+     "open": 0
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "q2.raw",
+    "i": 738,
+    "tick": 26165,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[7,\"loftPass\",\"C\",9,-178493,10,null,null,null,[190600,-597953]]",
+     "family": "loftPass",
+     "lower": -0.016044245323548634,
+     "upper": 0.008048519923556213,
+     "width": 0.024092765247104846,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 5
+    },
+    {
+     "budget": 2,
+     "action": "[7,\"loftPass\",\"C\",16,-134213,8,null,null,null,[962120,-718427]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.03535968817145461,
+     "width": 0.03535968817145461,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 13
+    },
+    {
+     "budget": 4,
+     "action": "[7,\"loftPass\",\"C\",16,-134213,8,null,null,null,[962120,-718427]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.03535968817145461,
+     "width": 0.03535968817145461,
+     "rootEntries": 3,
+     "totalExpansions": 7,
+     "open": 19
+    },
+    {
+     "budget": 8,
+     "action": "[7,\"groundPass\",\"B\",29,-133257,8,null,null,null,[966522,-730916]]",
+     "family": "groundPass",
+     "lower": 0,
+     "upper": 0.03739632975506768,
+     "width": 0.03739632975506768,
+     "rootEntries": 4,
+     "totalExpansions": 15,
+     "open": 36
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 854,
+    "tick": 1098,
+    "role": "ours",
+    "sign": -1,
+    "selected": 9
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[9,\"groundPass\",\"B\",29,169379,5,null,null,null,[-749558,-132094]]",
+     "family": "groundPass",
+     "lower": 0,
+     "upper": 0.029316512898423106,
+     "width": 0.029316512898423106,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 5
+    },
+    {
+     "budget": 2,
+     "action": "[9,\"loftPass\",\"C\",22,-134391,10,null,null,null,[477228,-26888]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.030307043402850477,
+     "width": 0.030307043402850477,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 13
+    },
+    {
+     "budget": 4,
+     "action": "[9,\"groundPass\",\"B\",29,169379,5,null,null,null,[-749558,-132094]]",
+     "family": "groundPass",
+     "lower": 0,
+     "upper": 0.029316512898423106,
+     "width": 0.029316512898423106,
+     "rootEntries": 3,
+     "totalExpansions": 7,
+     "open": 15
+    },
+    {
+     "budget": 8,
+     "action": "[9,\"groundPass\",\"B\",29,169379,5,null,null,null,[-749558,-132094]]",
+     "family": "groundPass",
+     "lower": 0,
+     "upper": 0.029316512898423106,
+     "width": 0.029316512898423106,
+     "rootEntries": 3,
+     "totalExpansions": 15,
+     "open": 20
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6400,
+    "tick": 17317,
+    "role": "ours",
+    "sign": 1,
+    "selected": 1
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[1,\"loftPass\",\"C\",25,40358,10,null,null,null,[135311,257244]]",
+     "family": "loftPass",
+     "lower": -0.03489317847059782,
+     "upper": 0.004182374118692899,
+     "width": 0.03907555258929072,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 2
+    },
+    {
+     "budget": 2,
+     "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
+     "family": "groundPass",
+     "lower": -0.033199174503117476,
+     "upper": 0.028440813219167332,
+     "width": 0.06163998772228481,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 9
+    },
+    {
+     "budget": 4,
+     "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
+     "family": "groundPass",
+     "lower": -0.033199174503117476,
+     "upper": 0.028440813219167332,
+     "width": 0.06163998772228481,
+     "rootEntries": 7,
+     "totalExpansions": 7,
+     "open": 22
+    },
+    {
+     "budget": 8,
+     "action": "[1,\"groundPass\",\"B\",29,33571,9,null,null,null,[440251,127772]]",
+     "family": "groundPass",
+     "lower": -0.033199174503117476,
+     "upper": 0.028440813219167332,
+     "width": 0.06163998772228481,
+     "rootEntries": 8,
+     "totalExpansions": 15,
+     "open": 25
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1403,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[18,\"groundPass\",\"B\",29,155596,17,null,null,null,[-220217,-519659]]",
+     "family": "groundPass",
+     "lower": -0.05370763278473498,
+     "upper": 0.033282323620372874,
+     "width": 0.08698995640510784,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 1
+    },
+    {
+     "budget": 2,
+     "action": "[18,\"loftPass\",\"C\",17,155045,17,null,null,null,[-216508,-519546]]",
+     "family": "loftPass",
+     "lower": -0.053609244994333664,
+     "upper": 0.04477494107651346,
+     "width": 0.09838418607084712,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 6
+    },
+    {
+     "budget": 4,
+     "action": "[18,\"loftPass\",\"C\",16,-163320,21,null,null,null,[532631,-528159]]",
+     "family": "loftPass",
+     "lower": -0.01698105686114235,
+     "upper": 0.03944694862896143,
+     "width": 0.05642800549010378,
+     "rootEntries": 4,
+     "totalExpansions": 7,
+     "open": 9
+    },
+    {
+     "budget": 8,
+     "action": "[18,\"loftPass\",\"C\",16,-163320,21,null,null,null,[532631,-528159]]",
+     "family": "loftPass",
+     "lower": -0.01698105686114235,
+     "upper": 0.03944694862896143,
+     "width": 0.05642800549010378,
+     "rootEntries": 4,
+     "totalExpansions": 15,
+     "open": 8
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 3050,
+    "tick": 3998,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[20,\"shot\",\"A\",16,-176625,null,null,null,null,[-98304,-1867776]]",
+     "family": "shot",
+     "lower": 0,
+     "upper": 0,
+     "width": 0,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 1
+    },
+    {
+     "budget": 2,
+     "action": "[20,\"loftPass\",\"C\",10,-138745,19,null,null,null,[260352,-1231129]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.08796653603482481,
+     "width": 0.08796653603482481,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 7
+    },
+    {
+     "budget": 4,
+     "action": "[20,\"loftPass\",\"C\",10,-138745,19,null,null,null,[260352,-1231129]]",
+     "family": "loftPass",
+     "lower": -0.023363134848578975,
+     "upper": 0.08796653603482481,
+     "width": 0.11132967088340379,
+     "rootEntries": 3,
+     "totalExpansions": 7,
+     "open": 7
+    },
+    {
+     "budget": 8,
+     "action": "[20,\"loftPass\",\"C\",10,-138745,19,null,null,null,[260352,-1231129]]",
+     "family": "loftPass",
+     "lower": -0.023363134848578975,
+     "upper": 0.08796653603482481,
+     "width": 0.11132967088340379,
+     "rootEntries": 4,
+     "totalExpansions": 15,
+     "open": 15
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7206,
+    "tick": 8099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 16
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[16,\"loftPass\",\"C\",14,-136897,21,null,null,null,[-55119,-551960]]",
+     "family": "loftPass",
+     "lower": -0.029395393532869303,
+     "upper": 0,
+     "width": 0.029395393532869303,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 3
+    },
+    {
+     "budget": 2,
+     "action": "[16,\"loftPass\",\"C\",8,-98657,18,null,null,null,[-122635,35864]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.03563644661081008,
+     "width": 0.03563644661081008,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 9
+    },
+    {
+     "budget": 4,
+     "action": "[16,\"loftPass\",\"C\",10,-57055,14,null,null,null,[-171881,430116]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.02810535929236013,
+     "width": 0.02810535929236013,
+     "rootEntries": 4,
+     "totalExpansions": 7,
+     "open": 16
+    },
+    {
+     "budget": 8,
+     "action": "[16,\"loftPass\",\"C\",10,-57055,14,null,null,null,[-171881,430116]]",
+     "family": "loftPass",
+     "lower": 0,
+     "upper": 0.02810535929236013,
+     "width": 0.02810535929236013,
+     "rootEntries": 4,
+     "totalExpansions": 15,
+     "open": 18
+    }
+   ]
+  },
+  {
+   "row": {
+    "pool": "contact",
+    "file": "g6.raw",
+    "i": 2566,
+    "tick": 2556,
+    "role": "opponent",
+    "sign": 1,
+    "selected": 8
+   },
+   "slices": [
+    {
+     "budget": 1,
+     "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
+     "family": "cover",
+     "lower": -0.034899288739064546,
+     "upper": 0,
+     "width": 0.034899288739064546,
+     "rootEntries": 1,
+     "totalExpansions": 1,
+     "open": 5
+    },
+    {
+     "budget": 2,
+     "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
+     "family": "cover",
+     "lower": -0.034899288739064546,
+     "upper": 0,
+     "width": 0.034899288739064546,
+     "rootEntries": 3,
+     "totalExpansions": 3,
+     "open": 12
+    },
+    {
+     "budget": 4,
+     "action": "[8,\"cover\",null,null,97250,null,30,30,\"cover-with-helper\",[-999746,666097]]",
+     "family": "cover",
+     "lower": -0.034899288739064546,
+     "upper": 0,
+     "width": 0.034899288739064546,
+     "rootEntries": 3,
+     "totalExpansions": 7,
+     "open": 13
+    },
+    {
+     "budget": 8,
+     "action": "[8,\"press\",null,null,-77242,null,30,30,\"close\",[-277276,798505]]",
+     "family": "press",
+     "lower": -0.034899288739064546,
+     "upper": 0.041941132512036135,
+     "width": 0.07684042125110069,
+     "rootEntries": 3,
+     "totalExpansions": 15,
+     "open": 14
+    }
+   ]
+  }
+ ],
+ "interpretation": {
+  "observedReplayActionIsNotOptimalityLabel": true,
+  "counterfactualOutcomesScored": false,
+  "liveGameUsed": false
+ }
+}
+

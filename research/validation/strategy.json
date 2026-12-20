@@ -1,0 +1,3437 @@
+{
+ "summary": {
+  "tally": {
+   "carry": 19,
+   "shot": 4,
+   "groundPass": 2,
+   "loftPass": 5
+  },
+  "n": 30,
+  "havePass": 29,
+  "cleanExists": 21,
+  "cleanExpanded": 21,
+  "passes": 134,
+  "released": 121,
+  "exposed": 30,
+  "upside": 15,
+  "lostOnFloor": 15
+ },
+ "rows": [
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "j3.raw",
+    "i": 728,
+    "tick": 30650,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "proposed": 14,
+   "clean": 1,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.03973717394383811,
+    "upper": 0.03974617729552454
+   },
+   "chosenRegret": 0.002011071244215311,
+   "passes": [
+    {
+     "receiver": 6,
+     "key": "C",
+     "regret": 0.047935385471546146,
+     "value": {
+      "lower": -0.006187140283492724,
+      "upper": 0.03567828018353914
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03487410685002104
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "C",
+     "regret": 0.04924041239484781,
+     "value": {
+      "lower": -0.0074921672067943855,
+      "upper": 0.03717194622243232
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.037493650030431154
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "B",
+     "regret": 0.04953179795610746,
+     "value": {
+      "lower": -0.007783552768054037,
+      "upper": 0.03740534183872699
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03740534183872699
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "B",
+     "regret": 0.06705362626789982,
+     "value": {
+      "lower": -0.025305381079846395,
+      "upper": 0.037936143814599685
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03823094439808899
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.07746779913964888,
+     "value": {
+      "lower": -0.03759198835868189,
+      "upper": 0.04174824518805342
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03509654908666666
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656437635.raw",
+    "i": 1281,
+    "tick": 5090,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "proposed": 17,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": -0.02095310952118302,
+    "upper": 0.7937005259840997
+   },
+   "chosenRegret": 0.8146536355052827,
+   "passes": [
+    {
+     "receiver": 4,
+     "key": "B",
+     "regret": 0.8212480053802549,
+     "value": {
+      "lower": -0.029086656788920345,
+      "upper": 0.07803292919235018
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 1,
+      "contested": 1
+     },
+     "oneStep": {
+      "lower": -0.029086656788920345,
+      "upper": 0.07803292919235018
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 4,
+     "key": "C",
+     "regret": 0.8220383980221214,
+     "value": {
+      "lower": -0.029251643529829972,
+      "upper": 0.0778412983927291
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 1,
+      "contested": 1
+     },
+     "oneStep": {
+      "lower": -0.029251643529829972,
+      "upper": 0.0778412983927291
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "B",
+     "regret": 0.8225470397410612,
+     "value": {
+      "lower": -0.02944323870859831,
+      "upper": 0.7700782329534552
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 1,
+      "contested": 1
+     },
+     "oneStep": {
+      "lower": -0.02944323870859831,
+      "upper": 0.09518626996224272
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "C",
+     "regret": 0.8230280907045122,
+     "value": {
+      "lower": -0.02952906728277017,
+      "upper": 0.07737999570173416
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "contested": 2
+     },
+     "oneStep": {
+      "lower": -0.02952906728277017,
+      "upper": 0.07737999570173416
+     },
+     "reachesRelease": false
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 610,
+    "tick": 1550,
+    "role": "ours",
+    "sign": -1,
+    "selected": 21
+   },
+   "proposed": 16,
+   "clean": 2,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.05020524241303666,
+    "upper": 0.05020524241303666
+   },
+   "chosenRegret": 0,
+   "passes": [
+    {
+     "receiver": 16,
+     "key": "C",
+     "regret": 0.05020524241303666,
+     "value": {
+      "lower": 0,
+      "upper": 0.047615313710187394
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.047615313710187394
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 18,
+     "key": "B",
+     "regret": 0.05020524241303666,
+     "value": {
+      "lower": 0,
+      "upper": 0.04274921523451116
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.04274921523451116
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 13,
+     "key": "B",
+     "regret": 0.05020524241303666,
+     "value": {
+      "lower": 0,
+      "upper": 0.035933785832765214
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.035933785832765214
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 19,
+     "key": "C",
+     "regret": 0.0734288502595031,
+     "value": {
+      "lower": -0.02322360784646645,
+      "upper": -0.022904054724810993
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02322360784646645,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 14,
+     "key": "C",
+     "regret": 0.08534716238386968,
+     "value": {
+      "lower": -0.03514191997083302,
+      "upper": 0.0296293203087396
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.02867216400082018
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "n3.raw",
+    "i": 7375,
+    "tick": 7627,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "proposed": 18,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.04105917548869988,
+    "upper": 0.04105917548869988
+   },
+   "chosenRegret": 0.005794198062626994,
+   "passes": [
+    {
+     "receiver": 9,
+     "key": "C",
+     "regret": 0.0725445887285899,
+     "value": {
+      "lower": -0.031485413239890014,
+      "upper": 0.04685337355132688
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.027809617878191178
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 8,
+     "key": "C",
+     "regret": 0.07540701478959252,
+     "value": {
+      "lower": -0.028553641238265655,
+      "upper": 0.0241114198114636
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.006430582553546713
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "B",
+     "regret": 0.07906648483275681,
+     "value": {
+      "lower": -0.03221311128142994,
+      "upper": 0.03473779687506396
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03279149232715883
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 6,
+     "key": "B",
+     "regret": 0.08335023957391532,
+     "value": {
+      "lower": -0.03649686602258844,
+      "upper": 0.03403645579831515
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.033668198463070814
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 6,
+     "key": "C",
+     "regret": 0.0835105535372409,
+     "value": {
+      "lower": -0.03665717998591402,
+      "upper": 0.0344518100240074
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.015043264458559904
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 7559,
+    "tick": 18485,
+    "role": "ours",
+    "sign": 1,
+    "selected": 7
+   },
+   "proposed": 18,
+   "clean": 2,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.05641460578749332,
+    "upper": 0.05901040518068143
+   },
+   "chosenRegret": 0.6828191616020814,
+   "passes": [
+    {
+     "receiver": 8,
+     "key": "C",
+     "regret": 0.7295606064897968,
+     "value": {
+      "lower": -0.019935870372871294,
+      "upper": 0.7392337673895748
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.005266639492568283,
+      "upper": 0.10128918466947807
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "B",
+     "regret": 0.7447723641696322,
+     "value": {
+      "lower": -0.005538596780057382,
+      "upper": 0.040658629487565004
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03451290628838834
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.7626534264532295,
+     "value": {
+      "lower": -0.023419659063654726,
+      "upper": 0.710887073933468
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.021714364558361964,
+      "upper": 0.08715915282075028
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 8,
+     "key": "B",
+     "regret": 0.7696858702205792,
+     "value": {
+      "lower": -0.030452102831004392,
+      "upper": 0.09255713556952197
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.030452102831004392,
+      "upper": 0.08164805339722023
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "C",
+     "regret": 0.7700329740764993,
+     "value": {
+      "lower": -0.030799206686924534,
+      "upper": 0.03682739194332174
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03618243838136998
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 4462,
+    "tick": 5355,
+    "role": "ours",
+    "sign": -1,
+    "selected": 19
+   },
+   "proposed": 18,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.04138062919962714,
+    "upper": 0.04138062919962714
+   },
+   "chosenRegret": 0.0006588905267477588,
+   "passes": [
+    {
+     "receiver": 13,
+     "key": "B",
+     "regret": 0.002054110768480527,
+     "value": {
+      "lower": 0.039985408957894375,
+      "upper": 0.03998588712251251
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "receiver-contact": 2
+     },
+     "oneStep": {
+      "lower": 0.041512215268551124,
+      "upper": 0.041512710638333
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 16,
+     "key": "C",
+     "regret": 0.04822052084786122,
+     "value": {
+      "lower": -0.006181001121486317,
+      "upper": 0.03949316564972336
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03520374940109881,
+      "upper": 0.038622264649970366
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 13,
+     "key": "C",
+     "regret": 0.04881055472404658,
+     "value": {
+      "lower": -0.007429925524419439,
+      "upper": 0.0420395197263749
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.007429925524419439,
+      "upper": 0.0420395197263749
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 15,
+     "key": "B",
+     "regret": 0.049010899039688194,
+     "value": {
+      "lower": -0.006971379313313293,
+      "upper": 0.038526242030014944
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03738475608046766
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 16,
+     "key": "B",
+     "regret": 0.07334649416498466,
+     "value": {
+      "lower": -0.03130697443860976,
+      "upper": 0.0404315424957034
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.005888598231414825,
+      "upper": 0.03926502358000146
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "n5.raw",
+    "i": 5865,
+    "tick": 20791,
+    "role": "ours",
+    "sign": 1,
+    "selected": 10
+   },
+   "proposed": 17,
+   "clean": 1,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.030018143337268963,
+    "upper": 0.030018143337268963
+   },
+   "chosenRegret": 0,
+   "passes": [
+    {
+     "receiver": 5,
+     "key": "C",
+     "regret": 0.03455010870901593,
+     "value": {
+      "lower": -0.004531965371746969,
+      "upper": 0.026874830326059185
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.026874830326059185
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "C",
+     "regret": 0.07930358478757671,
+     "value": {
+      "lower": -0.04928544145030775,
+      "upper": 0.025576161291413695
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.04928544145030775,
+      "upper": 0.025576161291413695
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 3,
+     "key": "C",
+     "regret": 0.07930358478757671,
+     "value": {
+      "lower": -0.04928544145030775,
+      "upper": 0.025576161291413695
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.04928544145030775,
+      "upper": 0.025576161291413695
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 3,
+     "key": "B",
+     "regret": 0.08093075789955112,
+     "value": {
+      "lower": -0.05091261456228215,
+      "upper": 0.02570214022673196
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.05091261456228215,
+      "upper": 0.02570214022673196
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.08097173690266568,
+     "value": {
+      "lower": -0.05095359356539672,
+      "upper": 0.025714071557125306
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.05095359356539672,
+      "upper": 0.025714071557125306
+     },
+     "reachesRelease": false
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 793,
+    "tick": 7221,
+    "role": "ours",
+    "sign": -1,
+    "selected": 12
+   },
+   "proposed": 17,
+   "clean": 3,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.040955752283817794,
+    "upper": 0.040955752283817794
+   },
+   "chosenRegret": 0.011927611344255518,
+   "passes": [
+    {
+     "receiver": 16,
+     "key": "B",
+     "regret": 0.059015145996522876,
+     "value": {
+      "lower": -0.006131782368449565,
+      "upper": 0.03789965268531881
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "receiver-contact": 2,
+      "receiver-handoff-pending": 2
+     },
+     "oneStep": {
+      "lower": -0.006131782368449565,
+      "upper": 0.03822708034551852
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 21,
+     "key": "B",
+     "regret": 0.07370097911834157,
+     "value": {
+      "lower": -0.03274522683452378,
+      "upper": 0.05288336362807331
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03274522683452378,
+      "upper": 0.05758774769079722
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 13,
+     "key": "C",
+     "regret": 0.08697691885453654,
+     "value": {
+      "lower": -0.03409355522646322,
+      "upper": 0.03959303686106783
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.03409355522646322,
+      "upper": 0.03959303686106783
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 13,
+     "key": "B",
+     "regret": 0.08709550215100323,
+     "value": {
+      "lower": -0.034212138522929925,
+      "upper": 0.03961888367303507
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.034212138522929925,
+      "upper": 0.03961888367303507
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 16,
+     "key": "C",
+     "regret": 0.08828649569659106,
+     "value": {
+      "lower": -0.03540313206851775,
+      "upper": 0.03429384146004871
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.03540313206851775,
+      "upper": 0.03429384146004871
+     },
+     "reachesRelease": false
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 6407,
+    "tick": 7297,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "proposed": 0,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0,
+    "upper": 0
+   },
+   "chosenRegret": 0,
+   "passes": []
+  },
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "q4.raw",
+    "i": 5513,
+    "tick": 5622,
+    "role": "ours",
+    "sign": 1,
+    "selected": 15
+   },
+   "proposed": 17,
+   "clean": 2,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.030716691422604914,
+    "upper": 0.031008310563121904
+   },
+   "chosenRegret": 0.0017371703063477975,
+   "passes": [
+    {
+     "receiver": 21,
+     "key": "C",
+     "regret": 0.07016660490417767,
+     "value": {
+      "lower": -0.03771274317522495,
+      "upper": 0.03136951689316405
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.031397057219425255
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 21,
+     "key": "B",
+     "regret": 0.07200543035705453,
+     "value": {
+      "lower": -0.03955156862810183,
+      "upper": 0.032186935560820376
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03198470892121442,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 20,
+     "key": "C",
+     "regret": 0.07204334947958324,
+     "value": {
+      "lower": -0.03958948775063052,
+      "upper": 0.03163097043098869
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03161341945139617
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 16,
+     "key": "C",
+     "regret": 0.07242260175947854,
+     "value": {
+      "lower": -0.03996874003052583,
+      "upper": 0.028044247803293683
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.027697535940554564
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 20,
+     "key": "B",
+     "regret": 0.07261386360565411,
+     "value": {
+      "lower": -0.040426928044833735,
+      "upper": 0.03245386172895271
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.032304268817390014
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 11740,
+    "tick": 3183,
+    "role": "ours",
+    "sign": -1,
+    "selected": 10
+   },
+   "proposed": 15,
+   "clean": 2,
+   "chosen": "shot",
+   "chosenValue": {
+    "lower": -0.022606069595271977,
+    "upper": 0.8877375504052853
+   },
+   "chosenRegret": 0.8854547553563812,
+   "passes": [
+    {
+     "receiver": 8,
+     "key": "C",
+     "regret": 0.8877375504052853,
+     "value": {
+      "lower": 0,
+      "upper": 0.12497285057786511
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.021709917059784176
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "B",
+     "regret": 0.9052453706001738,
+     "value": {
+      "lower": -0.017507820194888453,
+      "upper": 0.7172325262416338
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.01709028736056806,
+      "upper": 0.20932129212608785
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "C",
+     "regret": 0.9103703520434737,
+     "value": {
+      "lower": -0.02263280163818835,
+      "upper": 0.20339680607073587
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.012904777140956203,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 8,
+     "key": "B",
+     "regret": 0.9111693735767872,
+     "value": {
+      "lower": -0.023431823171501883,
+      "upper": 0.016258277752792306
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 1,
+      "opponent-interception": 1
+     },
+     "oneStep": {
+      "lower": -0.0225134897948792,
+      "upper": 0.029384486663434132
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab11",
+    "file": "live-1797658958844.raw",
+    "i": 3969,
+    "tick": 12912,
+    "role": "ours",
+    "sign": 1,
+    "selected": 20
+   },
+   "proposed": 16,
+   "clean": 4,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.027965851639936864,
+    "upper": 0.03151325423334388
+   },
+   "chosenRegret": 0.04232137375739681,
+   "passes": [
+    {
+     "receiver": 21,
+     "key": "B",
+     "regret": 0.06738362121051454,
+     "value": {
+      "lower": -0.03575101304484105,
+      "upper": 0.07028722539733367
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03575101304484105,
+      "upper": 0.04375410336780759
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 12,
+     "key": "C",
+     "regret": 0.07536973050467033,
+     "value": {
+      "lower": -0.005082505107336657,
+      "upper": 0.031226151801007254
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.031226151801007254
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 13,
+     "key": "B",
+     "regret": 0.0768183680746622,
+     "value": {
+      "lower": -0.006531142677328528,
+      "upper": 0.028510120050375586
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.02951407743709866
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 18,
+     "key": "C",
+     "regret": 0.07843413793393239,
+     "value": {
+      "lower": -0.008146912536598713,
+      "upper": 0.030071668954597668
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.026351142021863914
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 18,
+     "key": "B",
+     "regret": 0.10862120516258607,
+     "value": {
+      "lower": -0.03833397976525239,
+      "upper": 0.021633093111251982
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.03833397976525239,
+      "upper": 0.021633093111251982
+     },
+     "reachesRelease": false
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "j3.raw",
+    "i": 2802,
+    "tick": 32723,
+    "role": "ours",
+    "sign": 1,
+    "selected": 8
+   },
+   "proposed": 17,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.023995871645516652,
+    "upper": 0.02435615784087014
+   },
+   "chosenRegret": 0.006243508349715807,
+   "passes": [
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.03681925404564638,
+     "value": {
+      "lower": -0.00657987405041392,
+      "upper": 0.027882807534194556
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.027965843567026808
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.04426550770100388,
+     "value": {
+      "lower": -0.014026127705771423,
+      "upper": 0.02363907974964378
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03942405972693792,
+      "upper": 0.009847281727323423
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 10,
+     "key": "B",
+     "regret": 0.08831895539493714,
+     "value": {
+      "lower": -0.06043614786074259,
+      "upper": 0.03023937999523246
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.06043614786074259,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 4,
+     "key": "C",
+     "regret": 0.10788124535740064,
+     "value": {
+      "lower": -0.07766478406268514,
+      "upper": 0.022935969005349516
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02843265819688296,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 4,
+     "key": "B",
+     "regret": 0.1276584763677398,
+     "value": {
+      "lower": -0.09744201507302429,
+      "upper": 0.0254242241534005
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "receiver-contact": 1,
+      "receiver-handoff-pending": 1,
+      "pass-flight": 1
+     },
+     "oneStep": {
+      "lower": -0.09744201507302429,
+      "upper": 0.0254242241534005
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "n4.raw",
+    "i": 0,
+    "tick": 12074,
+    "role": "ours",
+    "sign": -1,
+    "selected": 6
+   },
+   "proposed": 17,
+   "clean": 5,
+   "chosen": "groundPass",
+   "chosenValue": {
+    "lower": -0.04214081406661027,
+    "upper": 0.5562657380482434
+   },
+   "chosenRegret": 0.07099705440533899,
+   "passes": [
+    {
+     "receiver": 10,
+     "key": "B",
+     "regret": 0.07099705440533899,
+     "value": {
+      "lower": -0.04214081406661027,
+      "upper": 0.5562657380482434
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.04214081406661027,
+      "upper": 0.04150379113540229
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 8,
+     "key": "C",
+     "regret": 0.5604670516546848,
+     "value": {
+      "lower": -0.004201313606441344,
+      "upper": 0.02547499202077064
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.025360240544876435
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.5987844714941913,
+     "value": {
+      "lower": -0.0425187334459479,
+      "upper": 0.008417337058844591
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.0425187334459479,
+      "upper": 0.008417337058844591
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 2,
+     "key": "C",
+     "regret": 0.5991767128395449,
+     "value": {
+      "lower": -0.04291097479130149,
+      "upper": 0.02419188007768307
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.02282925352907424
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "B",
+     "regret": 0.6158238026089073,
+     "value": {
+      "lower": -0.05955806456066397,
+      "upper": 0.024030771072314543
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.025089908461348863
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "contact",
+    "file": "q3.raw",
+    "i": 1214,
+    "tick": 32388,
+    "role": "ours",
+    "sign": 1,
+    "selected": 8
+   },
+   "proposed": 15,
+   "clean": 3,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.02318779070346914,
+    "upper": 0.02318779070346914
+   },
+   "chosenRegret": 0.008453159158024793,
+   "passes": [
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.048108479558415046,
+     "value": {
+      "lower": -0.01646752969692111,
+      "upper": 0.023545956936482062
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.023307459209209444
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.054761587251350496,
+     "value": {
+      "lower": -0.03121563031486843,
+      "upper": 0.03164094986149393
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03121563031486843,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 4,
+     "key": "B",
+     "regret": 0.07312359954060077,
+     "value": {
+      "lower": -0.04148264967910684,
+      "upper": 0.019441561841615666
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.021830831086146536
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "B",
+     "regret": 0.07935327544517154,
+     "value": {
+      "lower": -0.047712325583677606,
+      "upper": 0.021849678959823857
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.021849678959823857
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "C",
+     "regret": 0.09556789998452456,
+     "value": {
+      "lower": -0.06392695012303062,
+      "upper": 0.021577268933288884
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.021577268933288884
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656376963.raw",
+    "i": 1342,
+    "tick": 1587,
+    "role": "ours",
+    "sign": -1,
+    "selected": 5
+   },
+   "proposed": 16,
+   "clean": 0,
+   "chosen": "loftPass",
+   "chosenValue": {
+    "lower": -0.015894880738296552,
+    "upper": 0.6539170236999189
+   },
+   "chosenRegret": 0.4003318869905168,
+   "passes": [
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.4003318869905168,
+     "value": {
+      "lower": -0.015894880738296552,
+      "upper": 0.6539170236999189
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2,
+      "incoming-selection": 1
+     },
+     "oneStep": {
+      "lower": -0.0038233091625099456,
+      "upper": 0.05620123926184522
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 8,
+     "key": "C",
+     "regret": 0.657972374396505,
+     "value": {
+      "lower": -0.004055350696586094,
+      "upper": 0.011507681037762644
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02414858283543297,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 1,
+     "key": "B",
+     "regret": 0.6579857006160967,
+     "value": {
+      "lower": -0.004068676916177852,
+      "upper": 0.03152117673089801
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03118740395802752
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 1,
+     "key": "C",
+     "regret": 0.6581182304414034,
+     "value": {
+      "lower": -0.004201206741484523,
+      "upper": 0.032340353365300216
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03203274811815916
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "C",
+     "regret": 0.6795400082081988,
+     "value": {
+      "lower": -0.02562298450827994,
+      "upper": 0.0488338438625323
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02313823514808651,
+      "upper": 0
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656437635.raw",
+    "i": 915,
+    "tick": 4724,
+    "role": "ours",
+    "sign": -1,
+    "selected": 7
+   },
+   "proposed": 18,
+   "clean": 6,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.036063600657995444,
+    "upper": 0.03879280282092825
+   },
+   "chosenRegret": 0.025931572409101482,
+   "passes": [
+    {
+     "receiver": 3,
+     "key": "B",
+     "regret": 0.06845103488784221,
+     "value": {
+      "lower": -0.006455861820745279,
+      "upper": 0.029221207195857083
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.030605798159118333
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "C",
+     "regret": 0.06865799734059473,
+     "value": {
+      "lower": -0.006662824273497801,
+      "upper": 0.02924479947368285
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.0294885224075602
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 2,
+     "key": "C",
+     "regret": 0.06928070659735784,
+     "value": {
+      "lower": -0.007285533530260913,
+      "upper": 0.03457480960543546
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.026487496208042905
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "C",
+     "regret": 0.07283634946411663,
+     "value": {
+      "lower": -0.020306159901876914,
+      "upper": 0.061995173067096926
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.020306159901876914,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 6,
+     "key": "B",
+     "regret": 0.10007247159937244,
+     "value": {
+      "lower": -0.038077298532275504,
+      "upper": 0.05253018956223972
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.038077298532275504,
+      "upper": 0.049777911605183925
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656437635.raw",
+    "i": 5956,
+    "tick": 9767,
+    "role": "ours",
+    "sign": -1,
+    "selected": 10
+   },
+   "proposed": 17,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": -0.0222281951824192,
+    "upper": 0.8491566125586654
+   },
+   "chosenRegret": 0.8683717531356954,
+   "passes": [
+    {
+     "receiver": 9,
+     "key": "C",
+     "regret": 0.8821614280637962,
+     "value": {
+      "lower": -0.02390112314132615,
+      "upper": 0.8401494843889399
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "opponent-interception": 5,
+      "incoming-selection": 1,
+      "pass-flight": 1
+     },
+     "oneStep": {
+      "lower": -0.02390112314132615,
+      "upper": 0.3126672530588276
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 6,
+     "key": "C",
+     "regret": 0.8822689324240657,
+     "value": {
+      "lower": -0.024008627501595693,
+      "upper": 0.6983640898489103
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.024008627501595693,
+      "upper": 0.06240690749399809
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.8823403572627849,
+     "value": {
+      "lower": -0.024080052340314993,
+      "upper": 0.683627364142531
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.024080052340314993,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 2,
+     "key": "B",
+     "regret": 0.882519471354048,
+     "value": {
+      "lower": -0.02427139136661001,
+      "upper": 0.6562455738392917
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02427139136661001,
+      "upper": 0.04538293998353403
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 1776,
+    "tick": 12690,
+    "role": "ours",
+    "sign": 1,
+    "selected": 9
+   },
+   "proposed": 18,
+   "clean": 0,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.13222473205103732,
+    "upper": 0.13965501074129813
+   },
+   "chosenRegret": 0.7586739860893019,
+   "passes": [
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.9080001590612038,
+     "value": {
+      "lower": -0.017101440920864557,
+      "upper": 0.17567677799775736
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.020344757321359604,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "C",
+     "regret": 0.9137718530218859,
+     "value": {
+      "lower": -0.022873134881546665,
+      "upper": 0.8007851798191048
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "opponent-interception": 1,
+      "keeper-intervention": 3,
+      "receiver-contact": 3,
+      "receiver-handoff-pending": 3,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.022873134881546665,
+      "upper": 0.26856491476652344
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "B",
+     "regret": 0.9154183592203694,
+     "value": {
+      "lower": -0.024519641080030182,
+      "upper": 0.01891837895206611
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.024519641080030182,
+      "upper": 0.03474340727726701
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "C",
+     "regret": 0.9155690520967046,
+     "value": {
+      "lower": -0.02467033395636527,
+      "upper": 0.06835173331634445
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02467033395636527,
+      "upper": 0.03486300215635668
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 6888,
+    "tick": 17807,
+    "role": "ours",
+    "sign": 1,
+    "selected": 6
+   },
+   "proposed": 18,
+   "clean": 1,
+   "chosen": "loftPass",
+   "chosenValue": {
+    "lower": 0.03541561683511529,
+    "upper": 0.03541561683511529
+   },
+   "chosenRegret": 0,
+   "passes": [
+    {
+     "receiver": 2,
+     "key": "C",
+     "regret": 0,
+     "value": {
+      "lower": 0.03541561683511529,
+      "upper": 0.03541561683511529
+     },
+     "binding": null,
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "receiver-contact": 2
+     },
+     "oneStep": {
+      "lower": 0.03783255993934705,
+      "upper": 0.03783255993934705
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.03541561683511529,
+     "value": {
+      "lower": 0,
+      "upper": 0.03217428894013053
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.033160432453838214
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "C",
+     "regret": 0.04488783798828634,
+     "value": {
+      "lower": -0.009472221153171045,
+      "upper": 0.0276737412468531
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.027407664125275403
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "B",
+     "regret": 0.08279440824846387,
+     "value": {
+      "lower": -0.04737879141334858,
+      "upper": 0.006710333946262699
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "contested": 2
+     },
+     "oneStep": {
+      "lower": -0.04737879141334858,
+      "upper": 0.006710333946262699
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.08280573122210622,
+     "value": {
+      "lower": -0.04739011438699093,
+      "upper": 0.006663812700778919
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "opponent-interception": 2
+     },
+     "oneStep": {
+      "lower": -0.04739011438699093,
+      "upper": -0.04739000372308174
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797656627860.raw",
+    "i": 8962,
+    "tick": 19895,
+    "role": "ours",
+    "sign": 1,
+    "selected": 7
+   },
+   "proposed": 18,
+   "clean": 5,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.06425811435518829,
+    "upper": 0.06425811435518829
+   },
+   "chosenRegret": 0.7085623102092543,
+   "passes": [
+    {
+     "receiver": 3,
+     "key": "C",
+     "regret": 0.7780503150199684,
+     "value": {
+      "lower": -0.005229890455525764,
+      "upper": 0.1482886002207309
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.04221329096283504
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 3,
+     "key": "B",
+     "regret": 0.7781346368147567,
+     "value": {
+      "lower": -0.0053142122503140885,
+      "upper": 0.04480619748003931
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.042985307330979196
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "C",
+     "regret": 0.7936394436796105,
+     "value": {
+      "lower": -0.020819019115167918,
+      "upper": 0.05441812141171173
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02167343347170652,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 4,
+     "key": "C",
+     "regret": 0.8009734775061922,
+     "value": {
+      "lower": -0.02815305294174967,
+      "upper": 0.6515967359336086
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.05008196104768434
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659140823.raw",
+    "i": 498,
+    "tick": 661,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "proposed": 16,
+   "clean": 4,
+   "chosen": "groundPass",
+   "chosenValue": {
+    "lower": -0.02235641494423116,
+    "upper": 0.728797413221532
+   },
+   "chosenRegret": 0.09219469449546812,
+   "passes": [
+    {
+     "receiver": 21,
+     "key": "B",
+     "regret": 0.09219469449546812,
+     "value": {
+      "lower": -0.02235641494423116,
+      "upper": 0.728797413221532
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.02193759145883562,
+      "upper": 0.10812223330934592
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 17,
+     "key": "C",
+     "regret": 0.734107085441734,
+     "value": {
+      "lower": -0.005309672220201962,
+      "upper": 0.06468636365564873
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.04991656717169449
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 18,
+     "key": "B",
+     "regret": 0.7545936245157828,
+     "value": {
+      "lower": -0.02579621129425081,
+      "upper": 0.0360295036048617
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.04507731303092908
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 17,
+     "key": "B",
+     "regret": 0.7592224509228043,
+     "value": {
+      "lower": -0.030425037701272292,
+      "upper": 0.04647602720158315
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.030089237947992942,
+      "upper": 0.043358365973887786
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659169385.raw",
+    "i": 2889,
+    "tick": 4735,
+    "role": "ours",
+    "sign": -1,
+    "selected": 17
+   },
+   "proposed": 18,
+   "clean": 2,
+   "chosen": "shot",
+   "chosenValue": {
+    "lower": -0.019916503821027814,
+    "upper": 0.8151447670427175
+   },
+   "chosenRegret": 0.10573942056366552,
+   "passes": [
+    {
+     "receiver": 13,
+     "key": "B",
+     "regret": 0.8194696115998074,
+     "value": {
+      "lower": -0.004324844557089844,
+      "upper": 0.0786398682935686
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.0791489345750897
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 15,
+     "key": "B",
+     "regret": 0.8204505199114313,
+     "value": {
+      "lower": -0.00530575286871366,
+      "upper": 0.04119348628649506
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03530115343357743
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 16,
+     "key": "C",
+     "regret": 0.8362719356758391,
+     "value": {
+      "lower": -0.021127168633121602,
+      "upper": 0.04412285346300553
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.044122853463005526
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 15,
+     "key": "C",
+     "regret": 0.8459767629836117,
+     "value": {
+      "lower": -0.030831995940894086,
+      "upper": 0.0433564834284154
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03901130717744118
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659246383.raw",
+    "i": 1403,
+    "tick": 7833,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "proposed": 18,
+   "clean": 4,
+   "chosen": "loftPass",
+   "chosenValue": {
+    "lower": -0.008679660322195458,
+    "upper": 0.029453061847673268
+   },
+   "chosenRegret": 0.053615859605508756,
+   "passes": [
+    {
+     "receiver": 15,
+     "key": "C",
+     "regret": 0.053615859605508756,
+     "value": {
+      "lower": -0.008679660322195458,
+      "upper": 0.029453061847673268
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.029453061847673268
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 15,
+     "key": "B",
+     "regret": 0.05410172110269285,
+     "value": {
+      "lower": -0.009165692450097867,
+      "upper": 0.02983707551939018
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.02974481726041363
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 17,
+     "key": "C",
+     "regret": 0.08703444949015782,
+     "value": {
+      "lower": -0.053609244994333664,
+      "upper": 0.0449361992833133
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 1,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.053609244994333664,
+      "upper": 0.04477494107651346
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 17,
+     "key": "B",
+     "regret": 0.09864383206804828,
+     "value": {
+      "lower": -0.05370763278473498,
+      "upper": 0.033282323620372874
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "contested": 2
+     },
+     "oneStep": {
+      "lower": -0.05370763278473498,
+      "upper": 0.033282323620372874
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 14,
+     "key": "B",
+     "regret": 0.10052942403697057,
+     "value": {
+      "lower": -0.05559322475365727,
+      "upper": 0.02765015479595426
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.023974224384164817
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 2734,
+    "tick": 13128,
+    "role": "ours",
+    "sign": 1,
+    "selected": 20
+   },
+   "proposed": 16,
+   "clean": 1,
+   "chosen": "shot",
+   "chosenValue": {
+    "lower": -0.022376280997039703,
+    "upper": 0.9020517150068919
+   },
+   "chosenRegret": 0.8867598717164376,
+   "passes": [
+    {
+     "receiver": 16,
+     "key": "C",
+     "regret": 0.9174718571905434,
+     "value": {
+      "lower": -0.015420142183651515,
+      "upper": 0.658582415773426
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.022801013715922164
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 21,
+     "key": "C",
+     "regret": 0.9228278332255243,
+     "value": {
+      "lower": -0.020776118218632466,
+      "upper": 0.009459856718805577
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.020776118218632466,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 15,
+     "key": "B",
+     "regret": 0.9231519753954,
+     "value": {
+      "lower": -0.021100260388508044,
+      "upper": 0.7313926068877397
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.06534563926122774
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 21,
+     "key": "B",
+     "regret": 0.923679678905024,
+     "value": {
+      "lower": -0.021627963898132145,
+      "upper": 0.0806031442256843
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.021142014010570562,
+      "upper": 0.13807788125760365
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 9666,
+    "tick": 1099,
+    "role": "ours",
+    "sign": -1,
+    "selected": 6
+   },
+   "proposed": 17,
+   "clean": 2,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.04215853203551247,
+    "upper": 0.043250157586897355
+   },
+   "chosenRegret": 0.005712885745604836,
+   "passes": [
+    {
+     "receiver": 2,
+     "key": "B",
+     "regret": 0.05536202243076902,
+     "value": {
+      "lower": -0.006775420168140728,
+      "upper": 0.030262263308723555
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.029892349825639746
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 7,
+     "key": "B",
+     "regret": 0.0555139291920469,
+     "value": {
+      "lower": -0.006927326929418609,
+      "upper": 0.04168224261638835
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.04147438797488085
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 2,
+     "key": "C",
+     "regret": 0.05574933514971553,
+     "value": {
+      "lower": -0.007162732887087233,
+      "upper": 0.0312611920422923
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.0312611920422923
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "C",
+     "regret": 0.08067462633549638,
+     "value": {
+      "lower": -0.037424468748599025,
+      "upper": 0.048586602262628294
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2,
+      "incoming-selection": 1
+     },
+     "oneStep": {
+      "lower": -0.037424468748599025,
+      "upper": 0.048586602262628294
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 5,
+     "key": "B",
+     "regret": 0.08465824027252777,
+     "value": {
+      "lower": -0.03607163800989947,
+      "upper": 0.01844064639833845
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.03607163800989947,
+      "upper": 0.03578345348884971
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659315306.raw",
+    "i": 12289,
+    "tick": 3734,
+    "role": "ours",
+    "sign": -1,
+    "selected": 5
+   },
+   "proposed": 16,
+   "clean": 1,
+   "chosen": "carry",
+   "chosenValue": {
+    "lower": 0.024040131151864094,
+    "upper": 0.02886198775001293
+   },
+   "chosenRegret": 0.8027774812285998,
+   "passes": [
+    {
+     "receiver": 6,
+     "key": "C",
+     "regret": 0.8428058311356801,
+     "value": {
+      "lower": -0.01598821875521621,
+      "upper": 0.7287974132215319
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.05167983459318623
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 1,
+     "key": "C",
+     "regret": 0.844072366348948,
+     "value": {
+      "lower": -0.01725475396848408,
+      "upper": 0.030701485016411272
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.02641801664124612
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "B",
+     "regret": 0.8482660446507276,
+     "value": {
+      "lower": -0.021448432270263763,
+      "upper": -0.020374021256612838
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.021448432270263763,
+      "upper": 0
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 10,
+     "key": "C",
+     "regret": 0.8483530344689197,
+     "value": {
+      "lower": -0.021535422088455797,
+      "upper": 0.05557475831322777
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": true,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.021535422088455797,
+      "upper": 0
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab1",
+    "file": "live-1797659541389.raw",
+    "i": 2257,
+    "tick": 6867,
+    "role": "ours",
+    "sign": -1,
+    "selected": 8
+   },
+   "proposed": 14,
+   "clean": 3,
+   "chosen": "shot",
+   "chosenValue": {
+    "lower": -0.021380132646545345,
+    "upper": 0.9264233939848832
+   },
+   "chosenRegret": 0.8645213271884015,
+   "passes": [
+    {
+     "receiver": 4,
+     "key": "C",
+     "regret": 0.9434975221111276,
+     "value": {
+      "lower": -0.017074128126244415,
+      "upper": 0.7020976429328384
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.02349106130093023
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 4,
+     "key": "B",
+     "regret": 0.9444961038602188,
+     "value": {
+      "lower": -0.018072709875335595,
+      "upper": 0.6983640898489103
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.019363589426229615
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 6,
+     "key": "C",
+     "regret": 0.9463862502200739,
+     "value": {
+      "lower": -0.019962856235190833,
+      "upper": 0.7058511561190014
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.09113899703195172
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 9,
+     "key": "B",
+     "regret": 0.9474043749232096,
+     "value": {
+      "lower": -0.020980980938326427,
+      "upper": 0.8431411945418561
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.17062017144041555
+     },
+     "reachesRelease": true
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 2989,
+    "tick": 3937,
+    "role": "ours",
+    "sign": -1,
+    "selected": 20
+   },
+   "proposed": 16,
+   "clean": 0,
+   "chosen": "loftPass",
+   "chosenValue": {
+    "lower": 0.06117429923510496,
+    "upper": 0.06117429923510496
+   },
+   "chosenRegret": 0.0015424480266472487,
+   "passes": [
+    {
+     "receiver": 15,
+     "key": "C",
+     "regret": 0.0015424480266472487,
+     "value": {
+      "lower": 0.06117429923510496,
+      "upper": 0.06117429923510496
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "receiver-contact": 2
+     },
+     "oneStep": {
+      "lower": 0.04971344664418672,
+      "upper": 0.05111496629000292
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 21,
+     "key": "B",
+     "regret": 0.0021407395279231245,
+     "value": {
+      "lower": 0.06057600773382908,
+      "upper": 0.06057600773382908
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "receiver-contact": 2
+     },
+     "oneStep": {
+      "lower": 0.0489822055396281,
+      "upper": 0.050542603891188524
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 16,
+     "key": "B",
+     "regret": 0.08486270486550275,
+     "value": {
+      "lower": -0.022145957603750547,
+      "upper": 0.046526269560755056
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.023537495503807158,
+      "upper": 0.007708889471899576
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 14,
+     "key": "C",
+     "regret": 0.09496415154766433,
+     "value": {
+      "lower": -0.03224740428591213,
+      "upper": 0.04659085481489125
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.03224740428591213,
+      "upper": 0.04659085481489125
+     },
+     "reachesRelease": false
+    },
+    {
+     "receiver": 19,
+     "key": "C",
+     "regret": 0.09518117045609881,
+     "value": {
+      "lower": -0.03246442319434661,
+      "upper": 0.046289732436996286
+     },
+     "binding": "screen",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "unresolved-kick": 2
+     },
+     "oneStep": {
+      "lower": -0.03246442319434661,
+      "upper": 0.046289732436996286
+     },
+     "reachesRelease": false
+    }
+   ]
+  },
+  {
+   "frame": {
+    "pool": "lab11",
+    "file": "live-1797658806568.raw",
+    "i": 7511,
+    "tick": 8404,
+    "role": "ours",
+    "sign": -1,
+    "selected": 18
+   },
+   "proposed": 18,
+   "clean": 6,
+   "chosen": "loftPass",
+   "chosenValue": {
+    "lower": -0.02255962525473887,
+    "upper": 0.7249218784478703
+   },
+   "chosenRegret": 0.08507575345451411,
+   "passes": [
+    {
+     "receiver": 17,
+     "key": "C",
+     "regret": 0.08507575345451411,
+     "value": {
+      "lower": -0.02255962525473887,
+      "upper": 0.7249218784478703
+     },
+     "binding": "track",
+     "clean": false,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": -0.022474833983726985,
+      "upper": 0.08126966054164916
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 14,
+     "key": "C",
+     "regret": 0.7303935575073929,
+     "value": {
+      "lower": -0.005471679059522651,
+      "upper": 0.04295869235636256
+     },
+     "binding": "screen",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.0421614243654309
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 12,
+     "key": "B",
+     "regret": 0.7503716166234161,
+     "value": {
+      "lower": -0.025449738175545897,
+      "upper": 0.03551180564789474
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.03469845703277113
+     },
+     "reachesRelease": true
+    },
+    {
+     "receiver": 15,
+     "key": "C",
+     "regret": 0.750578672199624,
+     "value": {
+      "lower": -0.025656793751753813,
+      "upper": 0.031182589768545474
+     },
+     "binding": "track",
+     "clean": true,
+     "intercept": false,
+     "events": {
+      "incoming-selection": 2,
+      "pass-flight": 2
+     },
+     "oneStep": {
+      "lower": 0,
+      "upper": 0.031182589768545474
+     },
+     "reachesRelease": true
+    }
+   ]
+  }
+ ]
+}
+

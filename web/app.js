@@ -120,6 +120,8 @@ function choices(){
  if(p.campaign)parts.push('Kế hoạch từ #'+p.campaign.src+' · '+p.campaign.reason+' · '+p.campaign.legs.map(q=>q.kind+' #'+q.id).join(' → '))
  if(p.checks)parts.push('Thử lệch thời điểm chạm · '+p.checks.accepted+'/'+p.checks.tested+' qua cả hai phía')
  if(p.strategy)parts.push('Đã xét '+p.strategy.visited+' bước tiếp nối')
+ if(p.advisor)parts.push('Incremental · '+(p.advisor.tier||'—')+' · '+(p.advisor.expansions??0)+' lượt · '+(p.advisor.open??0)+' node mở · '+(p.advisor.reusedRoot?'giữ cây':'root mới'))
+ if(p.search?.interval)parts.push('Khoảng giá trị '+fmt(p.search.interval.lower)+' → '+fmt(p.search.interval.upper))
  if(p.advisor?.fault)parts.push('Luồng chiến thuật tạm ngưng')
  else if(p.advisor?.age!=null)parts.push('Gợi ý cách '+p.advisor.age+' tick')
  if(p.field?.rejected)parts.push('Loại '+Object.values(p.field.rejected).reduce((n,x)=>n+x,0)+' lệnh')
@@ -135,6 +137,7 @@ function render(d){
  text('tick',d.tick);text('owner',d.owners.map(id).join(', ')||'Tự do');text('selected',id(d.sel));text('cost',fmt(p.ms)+' ms')
   text('stage',stages[p.stage]);text('state',live?(d.connected?'Trực tiếp':d.session?'Chờ pha':'Đã dừng'):'Phát lại')
  text('mode','DLS 27.020   /   '+d.count+' CẦU THỦ   /   PHA '+d.phase)
+ if(p?.planner)$('planner').value=p.planner
  if(!live){$('seek').max=d.n-1;$('seek').value=d.i}
  text('counter',live?(d.connected?'Đang nhận':'Khung cuối'):(d.i+1)+' / '+d.n)
  $('stop').hidden=!live||!d.session
@@ -154,7 +157,8 @@ async function load(i,tick){
  const request=++seq,source=$('source').value,live=source==='live'
  busy=true
  try{
-  const path=live?'/live':'/frame?name='+encodeURIComponent(source)+'&h='+$('horizon').value+'&'+(tick?'tick='+tick:'i='+i)
+  const planner=$('planner').value
+  const path=live?'/live':'/frame?name='+encodeURIComponent(source)+'&planner='+planner+'&h='+$('horizon').value+'&'+(tick?'tick='+tick:'i='+i)
   const d=await fetch(path).then(x=>x.json())
   if(request!==seq)return
   if(d.error)throw Error(d.error)
@@ -167,17 +171,18 @@ async function load(i,tick){
 function pause(){playing=false;text('play','▶')}
 function change(tick){
  pause();chosen=0;const live=$('source').value==='live'
- for(const el of ['play','seek','back','next','speed','horizon'])$(el).disabled=live
+ for(const el of ['play','seek','back','next','speed','horizon','planner'])$(el).disabled=live
  $('stop').hidden=!live
  $('samples').hidden=live||!list.tapes.includes('g6')
  load(0,tick??($('source').value==='j4'?35947:null))
 }
 $('source').onchange=()=>change()
+$('planner').onchange=()=>change()
 $('samples').onclick=e=>{if(e.target.dataset.tick){$('source').value=e.target.dataset.name||'g6';change(Number(e.target.dataset.tick))}}
 $('start').onclick=async()=>{
  $('start').disabled=true;text('message','Đang khởi động phiên ngoại tuyến…')
  try{
-  const r=await fetch('/start?mode=offline22&seconds=300',{method:'POST',headers:{'X-Session':token}}).then(x=>x.json())
+  const r=await fetch('/start?mode=offline22&seconds=300&planner='+encodeURIComponent($('planner').value),{method:'POST',headers:{'X-Session':token}}).then(x=>x.json())
   if(!r.ok)throw Error(r.error||'Không khởi động được')
   $('source').value='live';change();text('message','Đã yêu cầu tự chơi. Game phải đang ở Exhibition ngoại tuyến.')
  }catch(e){text('message',e.message)}finally{$('start').disabled=false}
@@ -223,3 +228,4 @@ setInterval(()=>{
   load(Math.min(data.n-1,data.i+Math.floor(dt)))
  }
 },25)
+
