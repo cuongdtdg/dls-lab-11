@@ -9,7 +9,7 @@ const familyLabels=Object.freeze({
  shot:'Sút',groundPass:'Chuyền sệt',loftPass:'Chuyền bổng',carry:'Dẫn bóng',
  intercept:'Đón bóng',press:'Áp sát',cover:'Bọc lót',wait:'Chờ',queued:'Lệnh chờ'
 })
-const keyForFamily=family=>family==='shot'?'A':family==='groundPass'?'B':family==='loftPass'?'C':undefined
+const keyForFamily=family=>family==='shot'?'A':family==='groundPass'?'B':family==='loftPass'?'C':family==='press'?'B':undefined
 
 function tacticalChoice(action,result){
  const value=result?.oneStep??result?.value
@@ -24,7 +24,7 @@ function tacticalChoice(action,result){
   payoff:Number.isFinite(lower)&&Number.isFinite(upper)?[lower,upper]:undefined,
   interval:Number.isFinite(lower)&&Number.isFinite(upper)?{lower,upper}:undefined,
   objective:family,proposal:action.proposal,intercept:family==='intercept',
-  secondary:family==='press',support:family==='cover',
+  secondary:family==='cover',support:family==='cover',
   amount:action.family==='carry'?1:undefined}
 }
 

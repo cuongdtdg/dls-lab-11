@@ -12,7 +12,7 @@ parentPort.on('message',msg=>{
     try{
      const result=strategyRunner.consume({...msg,planner:'incremental'})
      if(result)parentPort.postMessage({...result,intermediate:false,planner:'incremental'})
-    }catch(e){parentPort.postMessage({error:e.message})}
+    }catch(e){parentPort.postMessage({error:e.message,planner:'incremental'})}
    })
   }else{
    const result=fastRunner.consume(msg)

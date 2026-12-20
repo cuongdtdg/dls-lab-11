@@ -62,7 +62,14 @@ function work(item){
 worker.on('error',e=>finish(e.message))
 worker.on('message',r=>{
  if(done)return
- if(r.error)return finish(r.error)
+ if(r.error){
+  if(r.planner==='incremental'){
+   busy=false;log('strategy-error',{why:r.error})
+   if(next){const item=next;next=null;work(item)}
+   return
+  }
+  return finish(r.error)
+ }
  busy=!r.intermediate
  plan=r.plan;stats.proposals++
  if(now()-plan.at>55)stats.expired++
