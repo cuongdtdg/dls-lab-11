@@ -11,7 +11,7 @@ import {ArchitecturalActuator} from './src/actuator-architectural.mjs'
 import {controlIdentity as identity} from './src/control-core.mjs'
 import {N} from './src/replay.mjs'
 import {LIMITS} from './adapter/continuous.mjs'
-import {acceptStrategyPlan} from './src/strategy-gate.mjs'
+import {acceptStrategyPlan,workerBusyForResult} from './src/strategy-gate.mjs'
 const [mode,limit,flag,plannerArg='legacy']=process.argv.slice(2),seconds=Number(limit)
 const planner=plannerArg==='incremental'?'incremental':'legacy'
 if(!['training','offline22'].includes(mode)||!Number.isInteger(seconds)||seconds<1||seconds>900||!['watch','play'].includes(flag))throw Error('node live.mjs training|offline22 1..900 watch|play [legacy|incremental]')
@@ -72,7 +72,10 @@ worker.on('message',r=>{
   }
   return finish(r.error)
  }
- busy=!r.intermediate
+ // Keep the mailbox occupied between the fast fallback and the strategic
+ // result. The previous inverse assignment released it on the fallback,
+ // allowing a new frame to start another slow search before this one ended.
+ busy=workerBusyForResult(r.intermediate)
  const candidatePlan=r.plan
  const strategic=!r.intermediate&&r.planner==='incremental'
  const gate=strategic?acceptStrategyPlan(plan,candidatePlan,now(),LIMITS.age):

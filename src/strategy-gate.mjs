@@ -8,3 +8,11 @@ export function acceptStrategyPlan(active,candidate,now,age=55){
  if(elapsed<0||elapsed>age)return {plan:active,accepted:false,reason:'stale',elapsed}
  return {plan:candidate,accepted:true,reason:'fresh',elapsed}
 }
+
+// An intermediate worker result is the fast fallback published while the
+// strategic pass is still running. It must keep the single worker mailbox
+// busy until the final result arrives, otherwise each frame queues another
+// strategic pass and its plan ages out before it can be considered.
+export function workerBusyForResult(intermediate){
+ return Boolean(intermediate)
+}

@@ -5,7 +5,7 @@ import {Tape} from '../src/replay.mjs'
 import {snapshot} from '../engine/index.mjs'
 import {Runner} from '../src/runner.mjs'
 import {ControlCore, controlIdentity} from '../src/control-core.mjs'
-import {acceptStrategyPlan} from '../src/strategy-gate.mjs'
+import {acceptStrategyPlan,workerBusyForResult} from '../src/strategy-gate.mjs'
 
 function sample(){
  const tape=new Tape('g6'),b=tape.bytes(2383),frame=snapshot(b)
@@ -66,4 +66,10 @@ test('stale strategy results never replace the active fallback',()=>{
  assert.equal(acceptStrategyPlan(fallback,fresh,180,55).accepted,true)
  assert.equal(acceptStrategyPlan(fallback,fresh,210,55).plan,fallback)
  assert.equal(acceptStrategyPlan(fallback,old,180,55).reason,'stale')
+})
+
+test('the worker remains busy until the strategic result is final',()=>{
+ assert.equal(workerBusyForResult(true),true)
+ assert.equal(workerBusyForResult(false),false)
+ assert.equal(workerBusyForResult(undefined),false)
 })

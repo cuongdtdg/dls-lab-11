@@ -16,22 +16,39 @@
 
 ## Integration tests
 
-The suite has 39 passing tests. The integration cases verify
+The suite has 40 passing tests. The integration cases verify
 
 - both planners return the same Runner contract
 - an incremental result is accepted by `ControlCore` when fresh
 - the worker publishes fallback before the strategic result
 - stale strategic results cannot replace the active fallback
+- the worker mailbox remains busy from the intermediate fallback until the
+  final strategic result
 - the dashboard view contains incremental metadata
 - existing actuator and 1.1 tests remain green
 
 The replay endpoint was exercised for both planner values on `g6` frame 2383.
 It returned the expected planner marker and tactical choice for each path.
 
-The latest local live evidence showed that slow strategic results had been
-counted as expired. The integration now keeps those results for diagnostics but
-prevents them from overwriting a fresh fallback. The evidence files were
-preserved and were not used to claim a new gameplay result.
+The latest local live evidence showed a second integration defect. The
+intermediate fallback cleared `busy`, so every incoming frame could enqueue a
+new strategic pass while the previous pass was still running. The resulting
+queue explains the high plan age and the low action throughput. `busy` now
+remains true for the intermediate message and is cleared only by the final
+strategy result or an error.
+
+The strategic acceptance gate still rejects a candidate when its capture time
+is older than `LIMITS.age` (55 ms), has a future timestamp, or has invalid time
+metadata. A rejected candidate is retained only for diagnostics. The active
+fallback remains in place and the existing `ControlCore` identity, epoch,
+handoff and queue checks remain the final execution gate.
+
+The two newest live records were created before this busy fix and are therefore
+historical evidence, not a post-fix result. They contain 516 dispatches,
+1,032 decisions, a median decision age of about 2.9 s and a maximum of about
+13.4 s in `live-1797699788312.ndjson`. The summary reports 989 expired plans,
+zero commits and ten matched joystick samples. This is consistent with the
+queueing defect. No new game run was started for this change.
 
 ## Safety behavior
 
