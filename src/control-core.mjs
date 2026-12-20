@@ -53,7 +53,7 @@ export class StateEstimator {
 // integral and speed cap. Explicit planner amplitudes always take priority.
 export function steeringTarget(f,z){
   const p=f.players[f.selected],j=z.eta-p.delay
-  if(z.amount!=null||!z.intercept||!z.to||!Number.isInteger(j)||j<1||j>390||p.raw[3]<40||p.raw[3]>99)
+  if(z.amount!=null||z.boundaryBrake||!z.intercept||!z.to||!Number.isInteger(j)||j<1||j>390||p.raw[3]<40||p.raw[3]>99)
     return {angle:z.deg,amount:z.amount??1}
   const v=speed(p,8192),w=alpha(p.raw[3],j,tables(f))
   if(!v||!w)return {angle:z.deg,amount:1}

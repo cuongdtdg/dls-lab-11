@@ -11,28 +11,25 @@ import {
   stateValue,
   observationIssue
 } from './decision-core-14.mjs'
+import {rootReadiness} from './recheck.mjs'
 import {screenActions, actionKey} from './hierarchical-planner-15.mjs'
 
 const finite = value => Number.isFinite(value) ? value : 0
 const clamp = (value, lo, hi) => Math.max(lo, Math.min(hi, value))
 
+// Repeated slices may share a tree only on the same measured input.
 function stateKey(state) {
-  const playerKey = state.players?.map(player => player.active ? [
-    player.id, player.x, player.y, player.vx, player.vy, player.angle,
-    player.anim, player.task, player.mode, player.has, player.latency,
-    player.lock, player.orders
-  ] : null)
-  return JSON.stringify([
-    state.tick, state.phase, state.selected, state.owner, state.possession,
-    state.time, state.ball, state.queues, state.flight, state.corridor,
-    state.handoff, state.support, state.terminal, state.event, playerKey
-  ])
+  return JSON.stringify([state.tick,state.time,state.phase,state.selected,state.owner,state.signs,
+    state.ground,state.controlReady,state.contested,state.ball,state.queues,state.support,
+    state.lines,state.observedPass,state.players,state.head.toString('base64')])
 }
 
-function continuityKey(state) {
-  // Clock is part of identity. A delayed order, contact window or flight can
-  // expire between two otherwise similar spatial observations.
-  return stateKey(state)
+// A predicted event has relative time, hypothetical orders and contact
+// history. Match physical observations for ordering only. Never import a
+// simulated value, deadline or parent link into an observed root.
+export function continuationKey(s) {
+  return JSON.stringify([s.tick,s.phase,s.selected,s.owner,s.signs,s.ground,s.ball,s.queues,
+    s.contested,s.players.map(p=>p.active?[p.id,p.attrs,p.x,p.y,p.vx,p.vy,p.angle,p.task,p.anim]:null)])
 }
 
 function actionOrder(action, preferredFamilies) {
@@ -86,16 +83,27 @@ function nodePriority(node) {
   return value.upper + .25 * width - node.depth * 1e-9
 }
 
-function createNode(state, depth, path, config, preferredFamilies) {
-  const actions = screenActions(generateActions(state), {
-    maxCandidates: config.coarseCandidates
-  }).candidates
-    .map(action => ({action, order: actionOrder(action, preferredFamilies)}))
-    .sort(compareOrder)
-  const base = interval(stateValue(state)) ?? {lower: 0, upper: 0}
+function orderActions(state,config,preferredFamilies,limits,observed){
+  const actions=generateActions(state).filter(a=>!(a.support&&limits?.supportBlock)&&
+    !(a.family==='press'&&limits?.pressBlock))
+  const screened=screenActions(actions,{maxCandidates:config.coarseCandidates}).candidates
+  // Plain cover and a gesture have different responses. Reserve both.
+  const modes=['shot','groundPass','loftPass','carry','intercept','press','cover','support','wait','queued']
+  const mode=a=>a.support?'support':a.family
+  const ranks=rootReadiness(observed,actions)
+  const rank=a=>ranks.get(a)??0
+  const ordered=[...new Set([...screened,...actions])].sort((a,b)=>rank(a)-rank(b))
+  const representatives=modes.map(m=>ordered.find(a=>mode(a)===m)).filter(Boolean)
+  const sorted=rows=>rows.map(action=>({action,order:[rank(action),...actionOrder(action,preferredFamilies)]})).sort(compareOrder)
+  return [...sorted(representatives),...sorted(screened.filter(a=>!representatives.includes(a)))].slice(0,config.coarseCandidates)
+}
+
+function createNode(state, depth, path, config, preferredFamilies, observed) {
+  const actions = depth===0 ? orderActions(state, config, preferredFamilies, config.defense, observed) : null
+  const base = depth===0 ? interval(stateValue(state)) : null
   const node = {
     state,
-    key: stateKey(state),
+    key: depth===0?stateKey(state):null,
     depth,
     path,
     actions,
@@ -103,7 +111,7 @@ function createNode(state, depth, path, config, preferredFamilies) {
     entries: [],
     bestValue: base,
     bestEntry: null,
-    closed: !actions.length || depth >= config.maxDepth
+    closed: state.terminal || !state.controlReady || actions?.length===0 || depth >= config.maxDepth
   }
   // Parent links are intentionally non-enumerable so diagnostics can still
   // serialize the retained tree without creating a cycle.
@@ -150,13 +158,14 @@ function attachChildren(entry, node, config, preferredFamilies) {
     if (!branch.state || node.depth + 1 > config.maxDepth) continue
     const child = createNode(branch.state, node.depth + 1,
       [...node.path, entry.action], config, preferredFamilies)
+    child.bestValue = interval(branch.value)
     child.parent = node
     Object.defineProperty(branch, 'childNode', {value: child, writable: true, enumerable: false})
   }
 }
 
 function collectOpen(node, output = []) {
-  if (!node.closed && node.cursor < node.actions.length) output.push(node)
+  if (!node.closed && (!node.actions || node.cursor < node.actions.length)) output.push(node)
   for (const entry of node.entries) {
     for (const branch of entry.result.branches) {
       if (branch.childNode) collectOpen(branch.childNode, output)
@@ -175,37 +184,12 @@ function collectNodes(node, output = []) {
   return output
 }
 
-function rebaseDepth(node, amount, path = []) {
-  node.depth = Math.max(0, node.depth - amount)
-  node.path = path
-  for (const entry of node.entries) {
-    for (const branch of entry.result.branches) {
-      if (branch.childNode) rebaseDepth(branch.childNode, amount, [...path, entry.action])
-    }
-  }
-  return node
-}
-
 function configSignature(config) {
   return JSON.stringify([
     config.maxDepth, config.coarseCandidates, config.halfLife,
     config.assist, config.inputDelay, config.lookahead,
-    config.uncertaintyTicks, config.riskBudget, config.rootBreadth
+    config.uncertaintyTicks, config.riskBudget, config.rootBreadth,config.defense?.pressBlock,config.defense?.supportBlock
   ])
-}
-
-function actionSignature(state, action, config) {
-  return stateKey(state) + '|' + actionKey(action) + '|' + configSignature(config)
-}
-
-function cloneTransition(result) {
-  if (!result || result.stage !== 'predicted') return result
-  // The cached result is a transition template. Child nodes belong to one
-  // tree occurrence only, so branch objects must be copied before attachment.
-  return {
-    ...result,
-    branches: result.branches.map(branch => ({...branch}))
-  }
 }
 
 function bestRoot(root, riskAversion) {
@@ -227,9 +211,8 @@ export function createIncrementalPlanner(config = {}) {
   }
   let root = null
   let rootKey = null
-  let lastFrameKey = null
   let warmFamilies = []
-  let transitionCache = new Map()
+  // Evaluated transitions live in node.entries. Drop them with their root.
   let expansions = 0
   let searchConfigKey = null
 
@@ -248,38 +231,34 @@ export function createIncrementalPlanner(config = {}) {
     let configChanged = false
     if (searchConfigKey !== nextConfigKey) {
       configChanged = searchConfigKey !== null
-      if (searchConfigKey !== null) transitionCache = new Map()
+      if (configChanged) warmFamilies = []
       resetSearch()
       searchConfigKey = nextConfigKey
     }
-    const key = stateKey(context.state)
-    let reused = false
-    if (key !== rootKey) {
-      const prior = root
-      const candidate = prior && collectNodes(prior).find(node =>
-        continuityKey(node.state) === continuityKey(context.state))
-      root = candidate ? rebaseDepth(candidate, candidate.depth) :
-        createNode(context.state, 0, [], cfg, warmFamilies)
-      rootKey = key
-      expansions = 0
-      reused = !!candidate
+    // The live root also probes the untrimmed input bytes used by assist.
+    const key=stateKey(context.state)+'|'+Number(frame.att)+'|'+frame.head.toString('base64')
+    const reused=key===rootKey
+    let hinted=false
+    if(!reused){
+      const observed=continuationKey(context.state)
+      const match=root&&collectNodes(root).find(n=>n.depth>0&&n.bestEntry&&
+        n.state.tick===frame.tick&&continuationKey(n.state)===observed)
+      hinted=!!match
+      const preferred=match?[match.bestEntry.action.family,...warmFamilies]:warmFamilies
+      root=createNode(context.state,0,[],cfg,preferred,frame)
+      rootKey=key
+      expansions=0
     }
-    const currentFrameKey = JSON.stringify([
-      frame.tick, frame.selected, frame.ball, frame.mask, frame.touch,
-      frame.power, frame.angle, frame.mag
-    ])
-    const sameFrame = !configChanged && currentFrameKey === lastFrameKey
-    lastFrameKey = currentFrameKey
-    return {context, cfg, reused: reused || sameFrame}
+    return {context,cfg,reused,hinted}
   }
 
   function improve(frame, extra = {}) {
+    const startedAt = performance.now()
     const started = begin(frame, extra)
     if (started.stage) return started
     const {cfg} = started
     const budget = Math.max(0, Math.floor(extra.maxExpansions ?? cfg.maxExpansions))
     const maxMs = Number.isFinite(extra.maxMs) ? Math.max(0, extra.maxMs) : cfg.maxMs
-    const startedAt = performance.now()
     let used = 0
     while (used < budget && root && performance.now() - startedAt < maxMs) {
       const open = collectOpen(root)
@@ -291,18 +270,14 @@ export function createIncrementalPlanner(config = {}) {
       const rootProbe = root.cursor < root.actions.length &&
         root.entries.length < Math.min(cfg.rootBreadth, root.actions.length)
       const node = rootProbe ? root : open[0]
+      node.actions??=orderActions(node.state,cfg,warmFamilies)
+      if(performance.now()-startedAt>=maxMs)break
       const item = node.actions[node.cursor++]
       if (!item) {
         node.closed = true
         continue
       }
-      const signature = actionSignature(node.state, item.action, cfg)
-      let cached = transitionCache.get(signature)
-      if (!cached) {
-        cached = evaluateStateAction(node.state, item.action, cfg)
-        transitionCache.set(signature, cached)
-      }
-      const result = cloneTransition(cached)
+      const result = evaluateStateAction(node.state,item.action,cfg)
       if (result.stage === 'predicted') {
         const entry = {action: result.action, result, value: interval(result.oneStep)}
         attachChildren(entry, node, cfg, warmFamilies)
@@ -323,7 +298,7 @@ export function createIncrementalPlanner(config = {}) {
       root,
       budget: {used, totalExpansions: expansions, open: collectOpen(root).length,
         elapsedMs: performance.now() - startedAt, maxMs},
-      reusedRoot: started.reused
+      reusedRoot: started.reused, continuationHint: started.hinted
     }
   }
 
@@ -343,12 +318,10 @@ export function createIncrementalPlanner(config = {}) {
     planAsync: improveAsync,
     reset() {
       resetSearch()
-      transitionCache = new Map()
       warmFamilies = []
-      lastFrameKey = null
     },
     get root() { return root },
-    get cacheSize() { return transitionCache.size },
+    get cacheSize() { return root?collectNodes(root).reduce((n,x)=>n+x.entries.length,0):0 },
     get warmFamilies() { return warmFamilies.slice() }
   }
 }

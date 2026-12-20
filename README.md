@@ -1,4 +1,6 @@
-# DLS Lab 1.1
+# DLS Lab 1.8 · tích hợp hai vòng
+
+[Hướng dẫn chạy, kiến trúc và kết quả kiểm thử 1.8](RESULTS-INTEGRATION-1.8.md)
 
 Nhánh tự chơi ngoại tuyến được xây dựng lại theo kiến trúc Pitch Control, cơ hội chiến thuật, vòng đời ý định và điều khiển phản hồi.
 
@@ -15,8 +17,8 @@ Nhánh tự chơi ngoại tuyến được xây dựng lại theo kiến trúc P
 
 Lab 1.0 ở `D:/codex/Projects/qldt/dls-lab-1` được giữ nguyên làm baseline.
 Mở giao diện bằng `npm start`, sau đó chọn `Planner 1.1 · đối chứng` hoặc
-`Incremental · thử nghiệm` ở thanh đầu trang. Replay dùng planner đã chọn.
+`Incremental · hai vòng` ở thanh đầu trang. Replay dùng planner đã chọn.
 Nút `Tự chơi 5 phút` chỉ gửi yêu cầu khi người dùng chủ động bấm và game đang
 ở Exhibition ngoại tuyến.
 
-Lab 1.1 và incremental đều giữ nguyên gameplay, cơ chế bảo vệ và actuator.
+Hai chế độ dùng chung tầng thực thi cảm ứng và các giới hạn an toàn. Gameplay và cơ chế bảo vệ được giữ nguyên.

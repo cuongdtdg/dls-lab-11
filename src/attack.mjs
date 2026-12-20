@@ -10,12 +10,12 @@ import {angle,dist,inside,clamp,reach,canAt,point} from './space.mjs'
 import {threat,lines} from './territory.mjs'
 const xy=b=>[b[0]/Q,b[1]/Q]
 import {project} from './search.mjs'
-export function carry(s){
+export function carry(s,headings){
  const {me,sign}=s,actions=[],span=30,from=me.xy
  const current=angle([0,0],[me.p.vx,me.p.vy])
  const t=Math.max(1,span-me.delay),r=Math.max(me.v,me.r[t]-.5)
  const base=[me.base[1]+me.drift[t]*me.base[3],me.base[2]+me.drift[t]*me.base[4]]
- for(const deg of new Set([current,...[0,30,-30,60,-60,90,-90,135,-135,180].map(x=>x+(sign<0?180:0))])){
+ for(const deg of new Set(headings??[current,...[0,30,-30,60,-60,90,-90,135,-135,180].map(x=>x+(sign<0?180:0))])){
   const rad=deg*Math.PI/180
   const to=[base[0]-Math.sin(rad)*r,base[1]+Math.cos(rad)*r]
   if(!inside(to))continue

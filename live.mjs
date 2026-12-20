@@ -1,17 +1,15 @@
 import {Capture} from './src/capture.mjs'
 import {signature} from './src/runner.mjs'
 import {publish} from './src/dashboard.mjs'
-import {Worker} from 'node:worker_threads'
+import {PlanningLoop} from './src/planning-loop.mjs'
 import fs from 'node:fs'
 import {Offline} from './adapter/offline.mjs'
 import {Monitor} from './engine/core/dls-lab/src/state.mjs'
 import {snapshot,Timeline} from './engine/index.mjs'
 import {event} from './engine/frames.mjs'
 import {ArchitecturalActuator} from './src/actuator-architectural.mjs'
-import {controlIdentity as identity} from './src/control-core.mjs'
 import {N} from './src/replay.mjs'
 import {LIMITS} from './adapter/continuous.mjs'
-import {acceptStrategyPlan,workerBusyForResult} from './src/strategy-gate.mjs'
 const [mode,limit,flag,plannerArg='legacy']=process.argv.slice(2),seconds=Number(limit)
 const planner=plannerArg==='incremental'?'incremental':'legacy'
 if(!['training','offline22'].includes(mode)||!Number.isInteger(seconds)||seconds<1||seconds>900||!['watch','play'].includes(flag))throw Error('node live.mjs training|offline22 1..900 watch|play [legacy|incremental]')
@@ -22,22 +20,28 @@ const logFile=fs.createWriteStream(file(prefix+'.ndjson'),{flags:'wx'})
 const lock=file('session.lock')
 fs.writeFileSync(lock,String(session),{flag:'wx'})
 const capture=new Capture(file(prefix+'.raw'))
-const bridge=new Offline(),monitor=new Monitor(),timeline=new Timeline(),worker=new Worker(new URL('./src/worker.mjs',import.meta.url))
-let reader,hold=Buffer.alloc(0),current,plan,started=0,done=false,lastCheck,busy=false,next,lastView=0,until=0,verified=false,frames=0
+const bridge=new Offline(),monitor=new Monitor(),timeline=new Timeline()
+let reader,hold=Buffer.alloc(0),current,started=0,done=false,lastCheck,lastView=0,verified=false,frames=0
 const start=performance.now(),now=()=>performance.now()
-const stats={session,mode,planner,auto,seconds,active:0,ready:0,frames:0,proposals:0,expired:0,strategyStale:0,skips:0,matched:0,timeout:0,commit:0,shots:0,stages:{},events:{}}
+const stats={session,mode,planner,auto,seconds,active:0,ready:0,frames:0,proposals:0,expired:0,strategyStale:0,strategyResults:0,goals:0,guided:0,accepted:0,skips:0,matched:0,timeout:0,commit:0,shots:0,opponentShots:0,unattributedShots:0,stages:{},events:{}}
 const recent=[]
-let minPlanTime=0,supportSince
+let supportSince
 function log(type,info={}){
+ if(type==='preflight'&&info.blocked)stats.failedPreflight=(stats.failedPreflight??0)+1
+ if(type==='strategy-result'){
+  stats.strategyResults++
+  if(info.accepted)stats.goals++
+  if(info.why==='expired')stats.strategyStale++
+ }
  if(type==='support')supportSince=info.on?info.tick:undefined
  if(type==='rt-closed')supportSince=undefined
- const r={ms:Math.round(now()-start),type,...info}
+ const r={...info,ms:Math.round(now()-start),type}
  if(!logFile.writableEnded)logFile.write(JSON.stringify(r)+'\n')
  if(['commit','rt-matched','rt-timeout','contact','rt-closed','reject','support','support-accepted','withdraw-pressure','commit-end'].includes(type)){
   recent.unshift([r.tick,type,r.kind??r.lane??r.reason??r.code??r.why??r.on]);recent.length=Math.min(recent.length,9)
  }
  if(type==='rt-matched')stats.matched++
- if(type==='commit-end'&&info.why!=='power'||
+ if((type==='commit-end'&&info.why!=='power')||
     type==='rt-matched'&&info.edge==='up'&&info.power>0&&info.readPower!==info.power){
   feedback({epoch:current?.diag.epoch,invalid:{basis:info.basis,key:info.key??info.lane}})
  }
@@ -53,44 +57,20 @@ function log(type,info={}){
 const control=new ArchitecturalActuator(bridge,log)
 function feedback(input){
  log('feedback',{input})
- worker.postMessage(input)
+ loop.feedback(input)
 }
-function work(item){
- busy=true
- const {b,show,...input}=item
- log('dispatch',{input})
- worker.postMessage(item)
-}
-worker.on('error',e=>finish(e.message))
-worker.on('message',r=>{
- if(done)return
- if(r.error){
-  if(r.planner==='incremental'){
-   busy=false;log('strategy-error',{why:r.error})
-   if(next){const item=next;next=null;work(item)}
-   return
-  }
-  return finish(r.error)
- }
- // Keep the mailbox occupied between the fast fallback and the strategic
- // result. The previous inverse assignment released it on the fallback,
- // allowing a new frame to start another slow search before this one ended.
- busy=workerBusyForResult(r.intermediate)
- const candidatePlan=r.plan
- const strategic=!r.intermediate&&r.planner==='incremental'
- const gate=strategic?acceptStrategyPlan(plan,candidatePlan,now(),LIMITS.age):
-  {plan:candidatePlan,accepted:true,reason:'fast'}
- const staleStrategy=strategic&&!gate.accepted
- if(staleStrategy)stats.strategyStale++
- plan=gate.plan
- if(staleStrategy)log('strategy-stale',{tick:candidatePlan.tick,age:gate.elapsed})
+const loop=new PlanningLoop({planner,log,decision,dashboard,fatal:finish,now})
+function decision(r,gate){
+ const plan=r.plan
  stats.proposals++
- if(now()-plan.at>55)stats.expired++
+ if(gate.age>LIMITS.age)stats.expired++
+ if(gate.accepted){stats.accepted++;if(plan.guided)stats.guided++}
  stats.stages[plan.stage]=(stats.stages[plan.stage]??0)+1
  const best=plan.best
  log('decision',{
   index:plan.index,signature:signature(plan),intent:plan.intent,options:r.slate,excluded:r.audit,
-  tick:plan.tick,stage:plan.stage,compute:plan.ms,age:now()-plan.at,
+  tick:plan.tick,stage:plan.stage,compute:plan.ms,age:gate.age,accepted:gate.accepted,
+  blocked:gate.why,job:r.job,source:plan.source,generation:plan.generation,goal:plan.goal,tactic:plan.tactic,declined:plan.declined,n:best?.n,
   kind:best?.kind,id:plan.id,deg:best?.deg,to:best?.to,
   margin:best?.margin,why:best?.reason,key:best?.key,target:best?.receiver,
   regret:best?.regret,slack:best?.slack,cut:plan.cut,follow:best?.follow,
@@ -102,16 +82,14 @@ worker.on('message',r=>{
   second:best?.second,exposed:best?.exposed,maintain:best?.maintain,trajectory:best?.trajectory,
   rejected:plan.field?.rejected
  })
- if(r.view){
-  const payload={...r.view,live:{session,at:Date.now(),status:control.io.active?'play':'watch',stats,recent,execution:control.feedback(),diag:current?.diag}}
+}
+function dashboard(view,gate){
+  const payload={...view,live:{session,gate,planner,at:Date.now(),status:control.io.active?'play':'watch',stats,recent,execution:control.feedback(),diag:current?.diag}}
   if(!publish(file,payload)){
    stats.skippedViews=(stats.skippedViews??0)+1
    if(stats.skippedViews%60===1)log('dashboard-busy',{skipped:stats.skippedViews})
   }
- }
- if(r.intermediate)return
- if(next){const item=next;next=null;work(item)}
-})
+}
 function frame(b){
  const ms=now(),f=snapshot(b),prev=current?.frame
  const index=capture.add(b,ms)
@@ -124,7 +102,7 @@ function frame(b){
  if(control.io.active&&control.io.pending.size)log('echo',{tick:f.tick,mask:f.mask,touch:f.touch,press:f.head[25769],angle:f.angle,mag:f.mag})
  if(f.ok&&f.phase===1&&f.count!==count)return finish('wrong-mode')
  if(f.phase!==1||!f.ok||!f.ground||f.count!==count){
-  control.stop('phase');plan=next=null;timeline.reset();return
+  control.stop('phase');loop.invalidate('phase',true);timeline.reset();return
  }
  if(prev?.tick===f.tick&&prev.phase===f.phase&&!s.changed.length){
   if(auto&&control.io.active)control.tick(s,null)
@@ -141,36 +119,44 @@ function frame(b){
  if(!revision.reset&&event(prev,f)){
   const c=f.code
   stats.events[c]=(stats.events[c]??0)+1
-  if(c===2)stats.shots++
+  if(c===2){
+   const shooter=f.players[f.who]
+   if(!shooter?.active)stats.unattributedShots++
+   else if(shooter.team===us)stats.shots++
+   else stats.opponentShots++
+  }
   log('contact',{tick:f.tick,id:f.who,ours:f.players[f.who]?.team===us,code:c,ball:f.ball.slice(0,6)})
  }
- if(revision.reset){plan=next=null;minPlanTime=ms}
+ if(revision.changes.includes('contact')&&f.code!==8)loop.invalidate('contact')
  if(revision.changes.length)log('change',{tick:f.tick,events:revision.changes})
  if(!started){started=ms;console.log('START',mode,flag)}
  stats.active++
  if(s.ready)stats.ready++
  if(auto&&!control.io.active&&now()<started+seconds*1000-1&&s.ready&&!f.mag&&!f.mask&&!f.power&&!f.touch&&bridge.writable()){
-  control.arm(s,started+seconds*1000);minPlanTime=ms;log('armed',{tick:f.tick})
+  control.arm(s,started+seconds*1000);loop.invalidate('armed');log('armed',{tick:f.tick})
  }
+ const plan=loop.observe(s,revision.reset)
  if(auto&&control.io.active){
   const io=control.io
   if(io.held.has(0)&&io.steered){
    stats.stickSamples=(stats.stickSamples??0)+1
    if(!f.mag)log('zero-held',{tick:f.tick,id:f.selected,age:ms-io.centerTime})
   }
-  control.tick(s,plan?.at>=minPlanTime?plan:null)
+  const before=io.seq
+  control.tick(s,plan)
+  if(plan)log('control-plan',{tick:f.tick,basis:plan.tick,index:plan.index,
+   source:plan.source,goalTick:plan.goal?.tick,submitted:io.seq!==before,seq:io.seq,fresh:!!control.core.last?.fresh,quality:control.core.last?.estimate.quality})
  }
  if(!s.usable)return
- const item={index,b:Buffer.copyBytesFrom(b),at:ms,epoch:s.diag.epoch,identity:identity(f),supportSince,planner,show:ms-lastView>=90}
- if(item.show)lastView=ms
- if(!busy)work(item)
- else{if(next)stats.skips++;item.show||=next?.show;next=item}
+ const show=ms-lastView>=90
+ if(show)lastView=ms
+ if(loop.submit(Buffer.copyBytesFrom(b),index,show,supportSince))stats.skips++
 }
 let timer,checking=false,connecting=true,abort
 async function finish(why){
  if(done)return
  if(connecting){abort=why;return}
- done=true;clearInterval(timer);control.stop(why);reader?.kill();worker.terminate()
+ done=true;clearInterval(timer);control.stop(why);reader?.kill();await loop.close()
  stats.stop=why;stats.elapsed=started?Math.round(now()-started):0
  stats.diag=current?.diag
  try{await bridge.close();stats.cleaned=true}catch(e){stats.cleanupError=e.message;process.exitCode=1}

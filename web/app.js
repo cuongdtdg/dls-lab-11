@@ -92,6 +92,15 @@ function choices(){
  if(v)$('decision').innerHTML='<div class="eyebrow">'+(v.safe&&!v.uncertain?'CÓ CƠ SỞ':v.safe===false?'RỦI RO':'ƯỚC LƯỢNG')+'</div><strong>'+v.kind+(v.receiver!=null?' → '+id(v.receiver):'')+'</strong><p>'+v.reason+'</p>'+fmt(v.deg)+'° · '+(v.key||(v.secondary?'Hỗ trợ':'Joystick'))+(v.n?' · '+v.n+' tick':'')
  $('choices').innerHTML=a.map((x,i)=>'<button class="option '+(i===chosen?'active':'')+'" data-choice="'+i+'"><i>'+(x.key||(x.secondary?'Ⅱ':'↗'))+'</i><div><b>'+x.kind+(x.receiver!=null?' '+id(x.receiver):'')+'</b><small>'+fmt(x.deg)+'° · '+x.reason+'</small></div><span class="'+(x.margin>0?'pos':'neg')+'">'+(x.margin>0?'+':'')+(x.margin??'—')+'</span><span>'+(x.regret==null?'—':x.regret.toFixed(4))+'</span></button>').join('')
  const z=a[chosen],parts=[]
+ const gate=data.live?.gate
+ if(gate)parts.push(gate.accepted?'Đã nhận kế hoạch nhanh · '+fmt(gate.age)+' ms':'Đã loại kế hoạch · '+gate.why)
+ const tactics={finish:'Dứt điểm',drive:'Dẫn bóng',evade:'Thoát áp sát',receive:'Đón bóng',advance:'Triển khai',recycle:'Tổ chức lại',press:'Áp sát',cover:'Bọc lót',support:'Gọi hỗ trợ'}
+ if(p.planner==='incremental'){
+  parts.push((p.guided?'Tính lại từ mục tiêu':'Vòng nhanh tự chọn')+' · '+(tactics[p.tactic]??p.stage))
+  if(p.goal)parts.push('Gợi ý '+p.goal.family+(p.goal.receiver!=null?' → '+id(p.goal.receiver):'')+' · tick '+p.goal.tick+' đến trước '+p.goal.until)
+  if(p.declined)parts.push('Bỏ gợi ý · '+p.declined)
+  if(!data.live)parts.push('Hai vòng trên cùng mẫu phát lại')
+ }
  if(p.intent)parts.push((p.intent.retained?'Tiếp tục · ':'')+p.intent.why+(p.intent.since!=null?' · từ tick '+p.intent.since:''))
  if(z?.space)parts.push('Giá trị '+z.space.value.toFixed(4)+' · phản công '+z.space.loss.toFixed(4)+' · xoay còn '+z.space.turn+' tick · dư sau xoay '+z.space.turnDebt.map((v,i)=>z.slack[i]-z.space.turn).join('/'))
  if(z?.support)parts.push('Áp sát '+z.pressure+' · hỗ trợ '+z.second+' tick · '+z.support.phase)
@@ -103,7 +112,7 @@ function choices(){
   }else parts.push('Δ theo lộ trình '+z.payoff[0].toFixed(4)+' · đổi nhiệm vụ '+z.payoff[1].toFixed(4)+' · vượt '+(z.lines??0)+' người')
   parts.push('Mất cơ hội tối đa '+z.regret.toFixed(4))
  }
- if(z?.shot){
+ if(z?.shot&&z.yaw&&Number.isFinite(z.height)){
   parts.push('Qua vạch x '+z.to[0].toFixed(2)+' · cao '+z.height.toFixed(2)+' · dư góc '+z.yaw.reserve.toFixed(1)+'°')
   parts.push('Thử lệch lệnh '+(z.stress?.filter(r=>r.ok).length??0)+'/'+(z.stress?.length??0)+' · '+(z.narrow?'Sát thủ môn':z.gk?'Có thể bị cản':'Ngoài tầm mẫu'))
  }
@@ -121,7 +130,9 @@ function choices(){
  if(p.checks)parts.push('Thử lệch thời điểm chạm · '+p.checks.accepted+'/'+p.checks.tested+' qua cả hai phía')
  if(p.strategy)parts.push('Đã xét '+p.strategy.visited+' bước tiếp nối')
  if(p.advisor)parts.push('Incremental · '+(p.advisor.tier||'—')+' · '+(p.advisor.expansions??0)+' lượt · '+(p.advisor.open??0)+' node mở · '+(p.advisor.reusedRoot?'giữ cây':'root mới'))
- if(p.search?.interval)parts.push('Khoảng giá trị '+fmt(p.search.interval.lower)+' → '+fmt(p.search.interval.upper))
+ const interval=p.advisor?.interval??p.search?.interval
+ if(interval)parts.push('Khoảng giá trị chiến thuật '+fmt(interval.lower)+' → '+fmt(interval.upper))
+ if(p.advisor?.defense?.supportBlock==='helper-too-late')parts.push('Người hỗ trợ dự kiến đến muộn · '+p.advisor.defense.second+' tick')
  if(p.advisor?.fault)parts.push('Luồng chiến thuật tạm ngưng')
  else if(p.advisor?.age!=null)parts.push('Gợi ý cách '+p.advisor.age+' tick')
  if(p.field?.rejected)parts.push('Loại '+Object.values(p.field.rejected).reduce((n,x)=>n+x,0)+' lệnh')
@@ -137,7 +148,7 @@ function render(d){
  text('tick',d.tick);text('owner',d.owners.map(id).join(', ')||'Tự do');text('selected',id(d.sel));text('cost',fmt(p.ms)+' ms')
   text('stage',stages[p.stage]);text('state',live?(d.connected?'Trực tiếp':d.session?'Chờ pha':'Đã dừng'):'Phát lại')
  text('mode','DLS 27.020   /   '+d.count+' CẦU THỦ   /   PHA '+d.phase)
- if(p?.planner)$('planner').value=p.planner
+ if(live&&d.session&&p?.planner)$('planner').value=p.planner
  if(!live){$('seek').max=d.n-1;$('seek').value=d.i}
  text('counter',live?(d.connected?'Đang nhận':'Khung cuối'):(d.i+1)+' / '+d.n)
  $('stop').hidden=!live||!d.session
@@ -164,6 +175,7 @@ async function load(i,tick){
   if(d.error)throw Error(d.error)
   text('message',d.players?'':'Đang chờ dữ liệu…')
   $('stop').hidden=!live||!d.session
+  $('planner').disabled=live&&!!d.session
   if(d.players)render(d)
   else text('state',d.session?'Chờ pha':'Đã dừng')
  }catch(e){text('message',e.message)}finally{if(request===seq)busy=false}
@@ -171,13 +183,13 @@ async function load(i,tick){
 function pause(){playing=false;text('play','▶')}
 function change(tick){
  pause();chosen=0;const live=$('source').value==='live'
- for(const el of ['play','seek','back','next','speed','horizon','planner'])$(el).disabled=live
+ for(const el of ['play','seek','back','next','speed','horizon'])$(el).disabled=live
  $('stop').hidden=!live
  $('samples').hidden=live||!list.tapes.includes('g6')
  load(0,tick??($('source').value==='j4'?35947:null))
 }
 $('source').onchange=()=>change()
-$('planner').onchange=()=>change()
+$('planner').onchange=()=>{if($('source').value!=='live')load(data?.i??0)}
 $('samples').onclick=e=>{if(e.target.dataset.tick){$('source').value=e.target.dataset.name||'g6';change(Number(e.target.dataset.tick))}}
 $('start').onclick=async()=>{
  $('start').disabled=true;text('message','Đang khởi động phiên ngoại tuyến…')

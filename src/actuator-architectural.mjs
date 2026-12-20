@@ -17,7 +17,7 @@ export class ArchitecturalActuator {
       if(type==='rt-closed'&&this.charge){
         const a=this.charge
         this.charge=null
-        log('commit-end',{tick:data.tick,id:a.id,basis:a.tick,key:a.key,kind:a.kind,elapsed:data.tick-a.start,why:data.reason})
+        log('commit-end',{tick:data.tick,id:a.id,basis:a.tick,index:a.index,source:a.source,goalTick:a.goalTick,key:a.key,kind:a.kind,elapsed:data.tick-a.start,why:data.reason})
       }
       log(type,data)
     },now)
@@ -37,7 +37,7 @@ export class ArchitecturalActuator {
     if(!io.active)return
     if(this.charge){
       const a=this.charge
-      this.log('commit-end',{tick:io.last.frame.tick,id:a.id,basis:a.tick,key:a.key,kind:a.kind,elapsed:io.last.frame.tick-a.start,why})
+      this.log('commit-end',{tick:io.last.frame.tick,id:a.id,basis:a.tick,index:a.index,source:a.source,goalTick:a.goalTick,key:a.key,kind:a.kind,elapsed:io.last.frame.tick-a.start,why})
       this.charge=null
     }
     if(io.pad||io.held.size>Number(io.held.has(0))||io.blocked||io.target?.mask){
@@ -140,12 +140,25 @@ export class ArchitecturalActuator {
       io.until-now>(z.n+this.timing.ticks())*1000/60&&
       (z.latest==null||e.tick<=z.latest)&&z.tick>this.lastSent&&!Object.values(c.queues).some(q=>q.held||q.left)&&
       (f.owners[0]===f.selected||(!f.owners.length&&f.players[f.selected].task===4))
-    if(charge&&(plan.best.shot||plan.best.receiver!=null)){
+    if(charge&&(plan.source||plan.best.shot||plan.best.receiver!=null)){
       const check=recheck(f,plan.best,e.input.angle*360/16384)
       const age=this.now()-s.ms
-      this.log('preflight',{...check,basis:z.tick,tick:e.tick,key:z.key,age})
-      if(age>LIMITS.age||this.now()>=io.until)return
-      if(check.why||this.now()-plan.at>LIMITS.age)charge=false
+      const planAge=this.now()-plan.at
+      const blocked=check.why??(plan.guided&&this.now()>=plan.goal.deadline?'goal-ended':age>LIMITS.age?'sample-expired':planAge>LIMITS.age?'plan-expired':
+        this.now()>=io.until?'session-ended':null)
+      this.log('preflight',{...check,basis:z.tick,tick:e.tick,key:z.key,age,planAge,blocked,
+        source:plan.source,index:plan.index,goalTick:plan.goal?.tick})
+      if(blocked)charge=false
+    }
+    const dispatch=this.now()
+    if(dispatch>=io.until||dispatch-s.ms>LIMITS.age||dispatch-plan.at>LIMITS.age||
+       (plan.guided&&dispatch>=plan.goal.deadline)){
+      this.log('execution-rejected',{tick:e.tick,basis:z?.tick,index:plan.index,why:'deadline'})
+      return
+    }
+    if(charge&&io.until-dispatch<=(z.n+this.timing.ticks())*1000/60){
+      this.log('execution-rejected',{tick:e.tick,basis:z.tick,index:plan.index,why:'release-deadline'})
+      charge=false
     }
     const pressure=z?.mode==='press'&&this.fallback==null&&!io.pad&&!c.support&&
       e.tick-io.padUp>=2&&f.mag>0&&(available||io.held.has(2))
@@ -156,10 +169,10 @@ export class ArchitecturalActuator {
     io.update(s,'architectural')
     if(!io.active)return
     if(charge&&io.held.has(mask===4?3:mask)){
-      this.charge={...z,start:e.tick}
+      this.charge={...z,start:e.tick,index:plan.index,source:plan.source,goalTick:plan.goal?.tick}
       this.forecast=predictEdge(e,z,'down')
       this.lastSent=e.tick
-      this.log('commit',{...z,tick:e.tick,basis:z.tick,due:c.due,forecast:this.forecast})
+      this.log('commit',{...z,source:plan.source,index:plan.index,goalTick:plan.goal?.tick,tick:e.tick,basis:z.tick,due:c.due,forecast:this.forecast})
     }
     if(wantPad&&!io.pad&&io.steered){
       this.supportSeen=false

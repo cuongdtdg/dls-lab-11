@@ -54,9 +54,10 @@ export class Pilot {
  }
  // The tactical objective can survive an actor switch. A command cannot.
  target(id){return this.route?.receiver===id?this.route.follow:null}
- pick(f,rows){
+ pick(f,rows,guidedMode=false){
   const i=this.intent,top=rows[0]
-  const old=i&&rows.find(z=>z.safe&&(i.key?z.retested:
+  const old=i&&rows.find(z=>z.safe&&(!guidedMode||(!z.dominated&&
+    (!i.key||z.receiver===i.receiver&&z.shot===i.shot&&(!z.cycle||top.cycle))))&&(i.key?z.retested:
     z.kind===i.kind&&!z.key&&Math.abs(delta(z.deg,i.deg))<1))
   let z=top,why=i?'Mục tiêu cũ không còn khả thi':'Mở phương án'
   if(old&&(!top.shot||old.shot)){

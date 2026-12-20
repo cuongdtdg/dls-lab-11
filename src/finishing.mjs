@@ -1,7 +1,25 @@
 import {angle,clamp,dist} from './space.mjs'
 import {windowAt} from './territory.mjs'
 import {Q,firstRisk} from '../engine/index.mjs'
-import {free} from '../engine/core/scratch/DLS27-forecast-167/engine.mjs'
+import {command} from '../engine/core/scratch/DLS27-contact-167/model.mjs'
+import {MAX_POWER} from './forward-state-14.mjs'
+import {shotParams,shotBall,correct,free} from '../engine/core/scratch/DLS27-forecast-167/engine.mjs'
+
+// Shared inverse of the nominal flight. The caller supplies its own
+// release clock. Neither the source angle nor the previous power is reused.
+export function nominalShot(p,origin,keeper,sign,target,ground,release){
+ const deg=angle(origin.map(x=>x/Q),target)
+ const theta=correct(p,origin,command(deg),keeper,sign).angle
+ let best=null
+ for(let n=1;n<=MAX_POWER;n++){
+  const b=shotBall(origin,p,theta,shotParams(p,n,true),{size:p.u.readUInt16LE(120)})
+  const line=free(b,ground)
+  if(!line.gate||line.c[1]*sign<=0)continue
+  const time=release(n)+(line.h??180)
+  if(!best||time<best.time)best={family:'shot',target,deg,n,key:'A',time}
+ }
+ return best
+}
 
 export const goalMargin=c=>Math.min(4-Math.abs(c[0])/Q,(0x15554-c[2])/Q)
 export const delta=(a,b)=>((a-b+540)%360+360)%360-180
@@ -47,6 +65,7 @@ export function stressShot(s,z,probe,expired){
  const results=[]
  for(const [d,n] of [[-4,0],[4,0],[0,-1],[0,1]]){
   if(expired())break
+  if(z.n+n<1||z.n+n>MAX_POWER)continue
   const o=probe({...z,deg:z.deg+d,n:z.n+n})
   const hit=frame(s,o)
   results.push({d,n,ok:hit.ok,gap:hit.gap,keeper:o.gk?.possible,core:o.gk?.narrow})
@@ -55,6 +74,15 @@ export function stressShot(s,z,probe,expired){
  z.robust=results.length===4&&results.every(r=>r.ok)
  z.minGap=z.robust?Math.min(z.frameGap,...results.map(r=>r.gap)):null
  if(!z.robust)z.uncertain=true
+}
+
+// Use one eligibility test for tactical ordering and fast re-planning.
+// Final DOWN separately checks the trajectory at the observed stick angle.
+export function shotIssue(s,z,probe,incoming){
+ stressShot(s,z,probe,()=>false)
+ if(!z.robust&&(!z.nearGoal||incoming))return 'fragile-frame'
+ if(z.gk&&(z.stress.every(x=>x.core)||z.yaw.reserve<0&&!z.nearGoal))return 'keeper-envelope'
+ return null
 }
 
 // Test launch uncertainty separately from command tolerances. Angular margin

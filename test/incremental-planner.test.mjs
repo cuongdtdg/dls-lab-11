@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {load, read} from '../research/validation/data.mjs'
 import {createDecisionContext, forwardAction, generateActions, evaluateStateAction} from '../src/decision-core-14.mjs'
-import {createIncrementalPlanner, stateKey} from '../src/incremental-planner-16.mjs'
+import {createIncrementalPlanner, stateKey, continuationKey} from '../src/incremental-planner-16.mjs'
 
 const rows = load('corpus').selected.slice(0, 3)
 const frames = rows.map(read)
@@ -33,15 +33,21 @@ test('incremental planner improves the retained tree across slices', () => {
   assert(planner.cacheSize >= 2)
 })
 
-test('incremental planner can adopt an observed descendant when exact state matches', () => {
-  const planner = createIncrementalPlanner({maxDepth: 2, coarseCandidates: 8})
-  const first = planner.plan(frames[1], {maxExpansions: 1})
-  const branch = first.root?.entries?.[0]?.result?.branches?.find(item => item.state)
-  if (!branch) return
-  // The decoded replay frame is used as a control test for a new observation.
-  // A different frame must never be silently treated as the same root.
-  const next = planner.plan(frames[2], {maxExpansions: 1})
-  assert.equal(typeof next.reusedRoot, 'boolean')
+test('relative time is irrelevant to physical matching but no simulated root is adopted', () => {
+  const planner=createIncrementalPlanner()
+  const first=planner.plan(frames[1],{maxExpansions:1})
+  const measured=first.root.state
+  const shifted={...measured,time:15}
+  assert.equal(continuationKey(measured),continuationKey(shifted))
+  assert.notEqual(stateKey(measured),stateKey(shifted))
+  const f=frames[1],players=f.players.slice()
+  players[f.selected]={...players[f.selected],energy:players[f.selected].energy-1}
+  const next=planner.plan({...f,players},{maxExpansions:0})
+  assert.equal(next.reusedRoot,false)
+  assert.equal(next.root.parent,null)
+  assert.equal(next.root.entries.length,0)
+  assert.equal(next.root.state.time,0)
+  assert.equal(first.root.entries.length,1)
 })
 
 test('async slices preserve the same deterministic action', async () => {

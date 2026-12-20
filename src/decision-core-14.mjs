@@ -3,14 +3,14 @@
 import {Q,step} from '../engine/index.mjs'
 import {initialState,view,race,pos,projectedXY,pressureOrder,units,fork,react,refresh,
  observationIssue,LAST_TICK,NO_ETA,REVIEW,CONTROL_SPEED} from './forward-state-14.mjs'
-import {keyOf,activeKeys,loftProposal,flatProposal,armTick,BUFFER_TICKS,MAX_POWER} from './forward-kick-14.mjs'
+import {keyOf,activeKeys,loftProposal,flatProposal,armTick,BUFFER_TICKS} from './forward-kick-14.mjs'
 import {simulateResponse} from './forward-events-14.mjs'
 import {inside,angle,dist,reach,xy,canAt,point} from './space.mjs'
 import {pressure} from '../engine/core/scratch/DLS27-reactions-167/pressure.mjs'
 import {windowAt,threat} from './territory.mjs'
 import {strength} from './passing.mjs'
 import {controlMarginBounds} from '../research/decision-model-13.mjs'
-import {shotParams,shotBall,correct,free} from '../engine/core/scratch/DLS27-forecast-167/engine.mjs'
+import {nominalShot} from './finishing.mjs'
 import {command} from '../engine/core/scratch/DLS27-contact-167/model.mjs'
 
 export {initialState,observationIssue}
@@ -258,17 +258,9 @@ function shots(s,ctx,own=true){
  if(!g)return []
  const choices=[]
  for(const x of new Set([window.aim,g.xy[0]>0?-3:3,g.xy[0]>0?3:-3])){
-  const target=[x,57*sign],deg=angle(from,target),a=command(deg)
-  const theta=correct(p,O,a,g.xy.map(u=>Math.round(u*Q)),sign).angle
-  let best=null
-  for(let n=1;n<=MAX_POWER;n++){
-   const b=shotBall(O,p,theta,shotParams(p,n,true),{size:p.u.readUInt16LE(120)})
-   const line=free(b,s.ground)
-   if(!line.gate||line.c[1]*sign<=0)continue
-   const t=(ctx.candidate?.k??(own?armTick(s,{n}):Math.max(1,p.latency,p.delay)))+(line.h??180)
-   if(!best||t<best.t)best={t,n}
-  }
-  if(best)choices.push({family:'shot',target,deg,n:best.n,key:'A',time:best.t})
+  const best=nominalShot(p,O,g.xy.map(u=>Math.round(u*Q)),sign,[x,57*sign],s.ground,
+   n=>ctx.candidate?.k??(own?armTick(s,{n}):Math.max(1,p.latency,p.delay)))
+  if(best)choices.push(best)
  }
  return choices
 }

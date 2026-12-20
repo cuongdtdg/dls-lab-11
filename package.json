@@ -4,6 +4,7 @@
   "scripts":{
     "start":"node server.mjs --open",
     "replay":"node server.mjs --replay",
+    "check:continuous":"node test/continuous-replay.mjs",
     "test":"node --test test/*.test.mjs",
     "compare":"node test/compare.mjs",
     "stream":"node test/stream.mjs",

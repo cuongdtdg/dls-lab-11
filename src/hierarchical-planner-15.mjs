@@ -28,6 +28,8 @@ function actionKey(action) {
     action?.n ?? null,
     rounded(action?.deg),
     action?.receiver ?? null,
+    action?.marker ?? null,
+    !!action?.support,
     action?.arrive ?? null,
     action?.duration ?? null,
     action?.reason ?? null,

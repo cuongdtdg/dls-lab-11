@@ -1,23 +1,23 @@
-import {parentPort} from 'node:worker_threads'
+import {parentPort,workerData} from 'node:worker_threads'
 import {Runner} from './runner.mjs'
-const fastRunner=new Runner(),strategyRunner=new Runner()
+import {snapshot} from '../engine/index.mjs'
+import {view} from './view.mjs'
+
+// Worker roles are immutable. Feedback never completes a snapshot job.
+const strategy=workerData?.role==='strategy'
+const runner=new Runner()
 parentPort.on('message',msg=>{
+ const {job,generation,show}=msg
  try{
-  if(msg.planner==='incremental'&&msg.b){
-   // Publish a fresh legacy plan before doing the slower strategic pass.
-   // The parent keeps this plan active while the second pass is computed.
-   const fast=fastRunner.consume({...msg,planner:'legacy'})
-   if(fast)parentPort.postMessage({...fast,intermediate:true,planner:'legacy'})
-   setImmediate(()=>{
-    try{
-     const result=strategyRunner.consume({...msg,planner:'incremental'})
-     if(result)parentPort.postMessage({...result,intermediate:false,planner:'incremental'})
-    }catch(e){parentPort.postMessage({error:e.message,planner:'incremental'})}
-   })
-  }else{
-   const result=fastRunner.consume(msg)
-   if(!msg.b&&(msg.commit||msg.invalid))strategyRunner.consume(msg)
-   if(result)parentPort.postMessage(result)
+  if(!msg.b){runner.consume(msg);return}
+  const result=runner.consume({...msg,show:false,planner:strategy?'incremental':'legacy'})
+  const {plan}=result
+  plan.generation=generation
+  parentPort.postMessage({...result,job,generation})
+  // Send control first. Pitch rendering cannot age a completed command.
+  if(show&&!strategy){
+   try{parentPort.postMessage({job,generation,view:view(snapshot(Buffer.from(msg.b)),plan)})}
+   catch(e){parentPort.postMessage({job,generation,viewError:e.message})}
   }
- }catch(e){parentPort.postMessage({error:e.message})}
+ }catch(e){parentPort.postMessage(msg.b?{job,generation,error:e.message}:{feedbackError:e.message})}
 })

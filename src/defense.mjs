@@ -22,7 +22,7 @@ function closeDown(a,path,wait){
 
 // Compare pressure against the identical cover without support. Do not
 // count the same helper both on his original assignment and at the ball.
-export function defend(s,owner,since,pilot){
+function pressureWindow(s,owner,since){
  const {me,f,sign}=s,goal=[0,-57*sign],support=supportPhase(f,since)
  const trace=Array.from({length:46},(_,j)=>forecast(owner,j))
  // Also cover the case where the carrier elects to keep running.
@@ -35,6 +35,20 @@ export function defend(s,owner,since,pilot){
  const candidates=friends.map(a=>({a,t:closeDown(a,trace,support.wait)})).sort((a,b)=>a.t-b.t)
  const help=candidates.find(q=>q.a.p.slot===report)??candidates[0]
  const second=help?.t??391,helper=help?.a
+ const supportBlock=!helper||!me.p.slot?'helper-unavailable':
+  second>=horizon?'helper-too-late':support.phase==='unconfirmed'?'helper-unconfirmed':null
+ const pressBlock=!me.p.slot||pressure>17?'pressure-too-late':null
+ return {supportBlock,pressBlock,trace,pressure,support,second,helper,report,friends,goal}
+}
+// Shared root constraints, evaluated independently on each worker's snapshot.
+// A simulated successor cannot inherit the measured helper response time.
+export function defenseLimits(s,owner,since){
+ const {pressBlock,supportBlock,pressure,second}=pressureWindow(s,owner,since)
+ return {pressBlock,supportBlock,pressure,second}
+}
+export function defend(s,owner,since,pilot,goalHint){
+ const {me,f}=s
+ const {pressBlock,supportBlock,trace,pressure,support,second,helper,report,friends,goal}=pressureWindow(s,owner,since)
  const from=trace[15],gap=Math.min(dist(from,goal)/2,.5+15*owner.v)
  const screen=point(from,goal,gap)
  const threats=[{id:owner.id,kind:'trục sút',to:point(from,goal,Math.min(dist(from,goal),owner.v*30)),launch:30,time:30}]
@@ -88,13 +102,13 @@ export function defend(s,owner,since,pilot){
   const to=inside(target)?target:screen
   const cover=row(to,x,'cover')
   actions.push(cover)
-  if(helper&&me.p.slot&&second<horizon&&support.phase!=='unconfirmed'){
+  if(!supportBlock){
    const aux=row(to,x,'support')
    aux.benefit=aux.payoff.map((p,i)=>p-cover.payoff[i])
    if(aux.benefit.some(b=>b>0)&&Math.min(...aux.payoff)>=Math.min(...cover.payoff))actions.push(aux)
   }
  }
- if(me.p.slot&&pressure<=17)actions.push(row(trace[pressure],threats.find(q=>q.id===owner.id&&!q.run),'press'))
+ if(!pressBlock)actions.push(row(trace[pressure],threats.find(q=>q.id===owner.id&&!q.run),'press'))
  choose(actions)
  const total=z=>z.payoff.reduce((a,b)=>a+b,0)
  actions.sort((a,b)=>a.regret-b.regret||b.floor-a.floor||total(b)-total(a))
@@ -103,7 +117,21 @@ export function defend(s,owner,since,pilot){
   const i=actions.findIndex(q=>q.mode===prev.mode&&q.marker===prev.marker&&q.regret<=best.regret&&q.floor>=best.floor&&total(q)>=total(best))
   if(i>0)actions.unshift(...actions.splice(i,1))
  }
+ // Recompute the threat, helper cost and steering on this frame. Never
+ // translate ordinary cover into a gesture or switch the named marker.
+ let guided=false,declined
+ if(goalHint&&['press','cover'].includes(goalHint.family)){
+  const mode=goalHint.family==='press'?'press':goalHint.support?'support':'cover'
+  const i=actions.findIndex(a=>a.mode===mode&&a.marker===goalHint.marker&&
+    a.floor>=actions[0].floor&&a.safe)
+  if(i>=0){actions.unshift(...actions.splice(i,1));guided=true}
+  else{
+   const same=actions.filter(a=>a.mode===mode&&a.marker===goalHint.marker)
+   declined=mode==='support'&&supportBlock?supportBlock:mode==='press'&&pressBlock?pressBlock:
+    !same.length?'no-matching-defense':!same.some(a=>a.safe)?'mark-too-late':'coverage-loss'
+  }
+ }
  const z=actions[0]
  pilot.press={mode:z.mode,marker:z.marker,owner:owner.id,id:me.id}
- return {actions,threats:threats.map(({path,...x})=>x),intent:{phase:z.mode,why:z.reason}}
+ return {actions,guided,declined,tactic:z.mode,threats:threats.map(({path,...x})=>x),intent:{phase:z.mode,why:z.reason}}
 }

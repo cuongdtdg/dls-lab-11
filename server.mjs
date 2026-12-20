@@ -6,10 +6,12 @@ import {Tape,tapes} from './src/replay.mjs'
 import {snapshot} from './engine/index.mjs'
 import {view} from './src/view.mjs'
 import {decide} from './src/planner.mjs'
+import {issueGoal} from './src/strategy-gate.mjs'
 import {Runner} from './src/runner.mjs'
 import {controlIdentity} from './src/control-core.mjs'
 if(process.argv.includes('--replay'))process.env.LAB_DEMO='1'
-const port=Number(process.env.PORT||(process.env.LAB_DEMO==='1'?5091:5090)),host='127.0.0.1:'+port
+const port=Number(process.env.PORT||(process.env.LAB_DEMO==='1'?5091:5090))
+let host
 const token=randomBytes(20).toString('hex'),file=x=>new URL('./evidence/'+x,import.meta.url)
 const data=new Map()
 const replayRunners=new Map()
@@ -64,11 +66,18 @@ const server=http.createServer((req,res)=>{
    if(i<0)i=0
    const planner=q.get('planner')==='incremental'?'incremental':'legacy'
    if(planner==='incremental'){
-    const key=name+'|incremental',runner=replayRunners.get(key)??new Runner()
-    replayRunners.set(key,runner)
+    // Replay shows same-observation guidance, not a live timing measurement.
     const b=t.bytes(i),f=snapshot(b)
-    const result=runner.consume({b,at:performance.now(),identity:controlIdentity(f),epoch:0,show:true,index:i,planner})
-    return send({...result.view,i,n:t.n,name,planner})
+    let pair=replayRunners.get(name)
+    if(!pair||i!==pair.index+1)pair={slow:new Runner(),fast:new Runner()}
+    pair.index=i
+    replayRunners.set(name,pair)
+    const input={b,at:performance.now(),identity:controlIdentity(f),epoch:0,index:i,generation:0}
+    const strategy=pair.slow.consume({...input,planner}).plan
+    const goal=issueGoal(strategy,0)
+    const {plan}=pair.fast.consume({...input,guidedMode:true,goal})
+    plan.advisor=strategy.advisor
+    return send({...view(f,plan,q.get('h')==='30'?30:0),i,n:t.n,name,planner})
    }
    const f=t.at(i),plan=decide(f,{budget:Infinity})
    return send({...view(f,plan,q.get('h')==='30'?30:0),i,n:t.n,name,planner})
@@ -77,7 +86,8 @@ const server=http.createServer((req,res)=>{
  }catch(e){send({error:e.message},400)}
 })
 server.listen(port,'127.0.0.1',()=>{
- console.log('DLS Lab 1.0 · http://'+host)
+ host='127.0.0.1:'+server.address().port
+ console.log('DLS Lab 1.8 · http://'+host)
  if(process.argv.includes('--open'))spawn('explorer.exe',['http://'+host],{windowsHide:true,detached:true,stdio:'ignore'}).unref()
 })
 
