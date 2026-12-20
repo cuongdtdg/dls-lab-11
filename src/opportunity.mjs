@@ -113,7 +113,10 @@ export function evaluate(s,z,base,history){
  const travel=z.receiver!=null?t-z.when:0
  // Credit rotation during flight. Pose delay and facing cost are charged
  // once, here, and kept even if there is a promising continuation.
- const turn=z.receiver==null?0:Math.max(0,z.turnTicks-travel)
+ // Steering actions pay the engine's real turn time too. This keeps a
+ // tactical target from winning solely because it is geometrically close
+ // when reaching it would require an abrupt joystick reversal.
+ const turn=z.receiver==null?Math.max(0,z.turnTicks??0):Math.max(0,z.turnTicks-travel)
  const turnDebt=slack.map(m=>Math.max(0,turn-Math.max(0,m)))
  const lost=valueAt(s,z.lossAt??at,t,false)
  z.safe=slack.every(m=>m>0)

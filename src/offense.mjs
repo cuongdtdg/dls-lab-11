@@ -135,7 +135,13 @@ export function prioritize(rows,goal,s){
  if(goal?.family==='carry'&&goal.point&&!shots.length){
   const toward=angle(s.base,goal.point)
   const error=z=>Math.abs(delta(toward,angle(s.base,z.to)))
-  guided=frontier.filter(z=>!z.key&&!z.intercept&&error(z)<90).sort((a,b)=>error(a)-error(b))[0]
+  const candidates=frontier.filter(z=>!z.key&&!z.intercept&&error(z)<90)
+  // The goal remains tactical guidance. Its heading is no longer sent
+  // directly to the stick. An engine turn tick has the same cost as the
+  // corresponding angular deviation, so a nearby incumbent wins ties.
+  const score=z=>error(z)+(z.turnTicks??0)*360*64/16384
+  guided=candidates.sort((a,b)=>score(a)-score(b)||
+    (a.turnTicks??0)-(b.turnTicks??0)||error(a)-error(b))[0]
  }
  const best=guided??frontier[0]??pool[0]
  rows.unshift(...rows.splice(rows.indexOf(best),1))
@@ -229,6 +235,15 @@ export function attack(s,incoming,chase,pilot,quick=false,goal=null){
  const legal=moves.filter(z=>z.safe&&!z.dominated)
  const rest=moves.filter(z=>!legal.includes(z))
  const actions=[...shots,...choose(legal),...choose(rest)]
+ if(!actions.length){
+  pilot.intent=null
+  return {actions:[],guided:false,tactic:'wait',declined:'no-feasible-action',
+   intent:{phase:'wait',why:'Không có ứng viên'},rejected,audit,contested,tried,
+   checks:incoming?checks:null,baseValue:base,
+   finishing:{terminal:false,viable:0,quality:'closed'},
+   strategy:{visited:0,depth:0,roots:0,history:pilot.history.map(x=>x.id),
+    outlets:s.outlets.map(x=>({id:x.id,at:x.at,free:x.free}))}}
+ }
  const preferred=quick?prioritize(actions,goal,s):null
  // Do not let alignment hysteresis resurrect a blocked or dominated pass.
  const intent=pilot.pick(f,actions,quick)

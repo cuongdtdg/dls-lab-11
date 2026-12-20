@@ -13,6 +13,7 @@ import {project} from './search.mjs'
 export function carry(s,headings){
  const {me,sign}=s,actions=[],span=30,from=me.xy
  const current=angle([0,0],[me.p.vx,me.p.vy])
+ const stick=Number.isFinite(s.f?.angle)&&s.f?.mag>0?s.f.angle*360/16384:current
  const t=Math.max(1,span-me.delay),r=Math.max(me.v,me.r[t]-.5)
  const base=[me.base[1]+me.drift[t]*me.base[3],me.base[2]+me.drift[t]*me.base[4]]
  for(const deg of new Set(headings??[current,...[0,30,-30,60,-60,90,-90,135,-135,180].map(x=>x+(sign<0?180:0))])){
@@ -30,8 +31,10 @@ export function carry(s,headings){
   }
   const immediate=threat(s,to,span)
   const pulled=threat(s,to,span,true,marker)-immediate
+  const steerAngle=Math.abs(((deg-stick+540)%360+360)%360-180)
+  const turnTicks=Math.ceil(steerAngle*16384/(360*64))
   actions.push({kind:'Dẫn bóng',deg,to,time:span,when:span,margin:m,opening:alt,immediate,
-    uncertain:alt<=0,lines:lines(s,from,to,span),marker,pulled,
+    uncertain:alt<=0,lines:lines(s,from,to,span),marker,pulled,steerAngle,turnTicks,
     reason:m<=0?'Có thể bị chặn bởi #'+marker:'Thoát hướng kèm #'+marker})
  }
  return actions

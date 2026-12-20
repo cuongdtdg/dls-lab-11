@@ -56,9 +56,23 @@ export class Pilot {
  target(id){return this.route?.receiver===id?this.route.follow:null}
  pick(f,rows,guidedMode=false){
   const i=this.intent,top=rows[0]
-  const old=i&&rows.find(z=>z.safe&&(!guidedMode||(!z.dominated&&
+  if(!top){
+   this.intent=null
+   return {phase:'wait',since:f.tick,until:f.tick,why:'Không có ứng viên',
+    retained:false,goal:null,previous:i?.kind}
+  }
+  const exact=i&&rows.find(z=>z.safe&&(!guidedMode||(!z.dominated&&
     (!i.key||z.receiver===i.receiver&&z.shot===i.shot&&(!z.cycle||top.cycle))))&&(i.key?z.retested:
     z.kind===i.kind&&!z.key&&Math.abs(delta(z.deg,i.deg))<1))
+  // Keep a viable carry lane when the tactical target changes. The nearest
+  // candidate may be 30 degrees away because carry() uses a finite heading
+  // lattice. Replacing it is allowed only when the new candidate's
+  // turn-adjusted payoff is actually better.
+  const carry=(!i?.key&&i?.kind==='Dẫn bóng')?
+   rows.filter(z=>z.safe&&!z.key&&z.kind==='Dẫn bóng'&&
+    Math.abs(delta(z.deg,i.deg))<=45)
+    .sort((a,b)=>Math.abs(delta(a.deg,i.deg))-Math.abs(delta(b.deg,i.deg)))[0]:null
+  const old=exact??carry
   let z=top,why=i?'Mục tiêu cũ không còn khả thi':'Mở phương án'
   if(old&&(!top.shot||old.shot)){
    const angle=f.angle*360/16384

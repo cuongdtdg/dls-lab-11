@@ -140,7 +140,8 @@ export class ArchitecturalActuator {
       io.until-now>(z.n+this.timing.ticks())*1000/60&&
       (z.latest==null||e.tick<=z.latest)&&z.tick>this.lastSent&&!Object.values(c.queues).some(q=>q.held||q.left)&&
       (f.owners[0]===f.selected||(!f.owners.length&&f.players[f.selected].task===4))
-    if(charge&&(plan.source||plan.best.shot||plan.best.receiver!=null)){
+    const best=plan?.best
+    if(charge&&best&&(plan?.source||best.shot||best.receiver!=null)){
       const check=recheck(f,plan.best,e.input.angle*360/16384)
       const age=this.now()-s.ms
       const planAge=this.now()-plan.at
@@ -151,6 +152,10 @@ export class ArchitecturalActuator {
       if(blocked)charge=false
     }
     const dispatch=this.now()
+    if(charge&&!best){
+      this.log('execution-rejected',{tick:e.tick,basis:z?.tick,index:plan?.index,why:'missing-action'})
+      charge=false
+    }
     if(dispatch>=io.until||dispatch-s.ms>LIMITS.age||dispatch-plan.at>LIMITS.age||
        (plan.guided&&dispatch>=plan.goal.deadline)){
       this.log('execution-rejected',{tick:e.tick,basis:z?.tick,index:plan.index,why:'deadline'})
